@@ -1,0 +1,67 @@
+{
+ "id": "0001_kb_ext",
+ "applied": "2026-12-03T18:18:55Z",
+ "base_file": "MyFuture1.htm (user upload)",
+ "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
+ "result_sha1": "052ebbd3a0720112f29ec049cdc2a9dd51447a97",
+ "base_bytes": 3810269,
+ "result_bytes": 6205753,
+ "ext_payload_b64_bytes": 2374996,
+ "ext_version": "kb-ext-1",
+ "ext_rules": 6666,
+ "base_rules": 2419,
+ "library_file_bytes": 12028788,
+ "patches": [
+  {
+   "patch": "insert extension payload + module after the KB loader",
+   "anchor_sha1": "1b540e589af9",
+   "anchor_preview": "  window.__kbReady = window.GD_loadKB();\n})();\n</script>"
+  },
+  {
+   "patch": "records with a repo source path + verse + translation count as cited",
+   "anchor_sha1": "8d17a7ae7052",
+   "anchor_preview": "r.cited = !!(r.verse && r.translation && r.sourceUrl);"
+  },
+  {
+   "patch": "multilingual ranking (falls back to the original scorer if the extension is absent)",
+   "anchor_sha1": "8f68e4411397",
+   "anchor_preview": "  if (terms.length) {\n    const scored = pool.map(r => {"
+  },
+  {
+   "patch": "labels for the new subjects",
+   "anchor_sha1": "4e65316b26c6",
+   "anchor_preview": "subjectLabel: (s) => (SUBJECT_LABELS[s] || s),"
+  },
+  {
+   "patch": "knowledge cards: full citation incl. page for extension records",
+   "anchor_sha1": "a6d567e01e8a",
+   "anchor_preview": "const src = r.cited ? `${r.sourceGrantha} ${r.chapter}.${r.verse}` : `${r.sourceGrantha}`;"
+  },
+  {
+   "patch": "knowledge cards: show the repo path instead of an empty link",
+   "anchor_sha1": "fdef694bf09f",
+   "anchor_preview": "<a href=\"${esc(r.sourceUrl)}\" target=\"_blank\" rel=\"noopener\">${esc(r.sourceUrl)}</a>` : (("
+  },
+  {
+   "patch": "search box hint mentions the supported scripts",
+   "anchor_sha1": "c824f54a584b",
+   "anchor_preview": "placeholder=\"${( 'word, phrase, verse number…' )}\""
+  },
+  {
+   "patch": "classical citations under each detected yoga",
+   "anchor_sha1": "3a1edf678289",
+   "anchor_preview": "<div class=\"hint\">Source: ${esc(y.src || 'Classical texts')}</div></div></details>`;"
+  },
+  {
+   "patch": "mount point for the library / nakshatra panel",
+   "anchor_sha1": "a64023aa97f9",
+   "anchor_preview": "<div id=\"kbsec\"></div></section>"
+  },
+  {
+   "patch": "render the panel together with the knowledge UI",
+   "anchor_sha1": "41167e30da1e",
+   "anchor_preview": "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${s"
+  }
+ ],
+ "rollback": "python knowledge-base/pipeline/integrate_app.py --revert  (or use the untouched original upload)"
+}
