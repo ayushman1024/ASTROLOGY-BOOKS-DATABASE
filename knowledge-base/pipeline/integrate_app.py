@@ -33,6 +33,7 @@ ORIG = APP / "MyFuture1.orig.htm"
 OUT = APP / "MyFuture1.htm"
 LIB_OUT = APP / "MyFuture.library.js"
 MODULE = KB / "app-integration" / "kb_ext_module.js"
+MODULE_YT = KB / "app-integration" / "yoga_timeline_module.js"
 ORIG_SHA1 = "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3"
 MIG = DATA / "migrations"
 MIG.mkdir(parents=True, exist_ok=True)
@@ -72,9 +73,10 @@ def compact_ext(ext):
     return {k: v for k, v in ext.items() if k != "rules"} | {"rules": rules, "verificationNotes": notes}
 
 
-def patches(module_js, payload_b64):
+def patches(module_js, payload_b64, yt_js):
     ins = ('\n<script id="gd-kb-ext-payload">window.GD_KB_EXT_GZ = "' + payload_b64 + '";</script>\n'
-           '<script id="gd-kb-ext-module">\n' + module_js + '\n</script>')
+           '<script id="gd-kb-ext-module">\n' + module_js + '\n</script>\n'
+           '<script id="gd-yoga-timeline-module">\n' + yt_js + '\n</script>')
     return [
         ("insert extension payload + module after the KB loader",
          "  window.__kbReady = window.GD_loadKB();\n})();\n</script>",
@@ -108,6 +110,23 @@ def patches(module_js, payload_b64):
          "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${st.chapters} ${w.ch}`;\n  }\n}",
          "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${st.chapters} ${w.ch}`;\n  }\n"
          "  if (window.GDKBX) window.GDKBX.renderPanel();\n}"),
+        # ---- 0002: yoga timeline, chart evidence, prediction journal (GDYT) ----
+        ("yoga timeline above the detected yogas",
+         "$('yogas').innerHTML = core + encyclopediaYogaPanel(ch);",
+         "$('yogas').innerHTML = (window.GDYT ? window.GDYT.timelineHTML(ch, ref) : '') + core + encyclopediaYogaPanel(ch);"
+         " if (window.GDYT) window.GDYT.bindTimeline();"),
+        ("mount point for chart evidence + journal in the Ask tab",
+         '<div id="ask"></div></section>',
+         '<div id="ask"></div></section>\n  <section data-tab="ask" id="s-gdevidence"><div class="head"><h2>What the books say about this chart</h2>'
+         '<p>Verses whose stated placements are true for this chart, the detected yogas linked to a life area, and a prediction '
+         'journal. Rule-based and cited; no probabilities.</p></div><div id="gdEvidence"></div></section>'),
+        ("render chart evidence with the Ask tab",
+         "  const clr = $('askClear'); if (clr) clr.addEventListener('click', () => { askTurns = []; renderAskUI(); });",
+         "  if (window.GDYT) window.GDYT.renderEvidence(ch, ref);\n"
+         "  const clr = $('askClear'); if (clr) clr.addEventListener('click', () => { askTurns = []; renderAskUI(); });"),
+        ("evidence follows the life area of the last question",
+         "const res = window.Jy.ask.ask(ch, q, ref);",
+         "const res = window.Jy.ask.ask(ch, q, ref); if (window.GDYT && res && res.areaKey) window.GDYT.setArea(res.areaKey);"),
     ]
 
 
@@ -123,8 +142,9 @@ def main():
     ext = json.load(open(WORK / "build" / "kb_ext.json", encoding="utf-8"))
     payload = b64gz(compact_ext(ext))
     module_js = MODULE.read_text("utf-8")
+    yt_js = MODULE_YT.read_text("utf-8")
     applied = []
-    for desc, old, new in patches(module_js, payload):
+    for desc, old, new in patches(module_js, payload, yt_js):
         n = html.count(old)
         if n != 1:
             sys.exit(f"anchor for '{desc}' matched {n} times (expected 1) - nothing written")
@@ -140,7 +160,10 @@ def main():
            "base_file": "MyFuture1.htm (user upload)", "base_sha1": ORIG_SHA1, "result_sha1": sha1(out_b),
            "base_bytes": len(orig_b), "result_bytes": len(out_b), "ext_payload_b64_bytes": len(payload),
            "ext_version": ext["version"], "ext_rules": ext["ruleCount"], "base_rules": ext["baseRuleCount"],
-           "library_file_bytes": LIB_OUT.stat().st_size, "patches": applied,
+           "library_file_bytes": LIB_OUT.stat().st_size,
+           "modules": {"kb_ext_module.js": sha1(module_js.encode())[:12], "yoga_timeline_module.js": sha1(yt_js.encode())[:12]},
+           "includes": ["0001 knowledge-base extension (GDKBX)", "0002 yoga timeline, chart evidence, prediction journal (GDYT)"],
+           "patches": applied,
            "rollback": "python knowledge-base/pipeline/integrate_app.py --revert  (or use the untouched original upload)"}
     dump_json(MIG / "0001_kb_ext.json", rec)
     print(json.dumps({k: v for k, v in rec.items() if k != "patches"}, indent=1))

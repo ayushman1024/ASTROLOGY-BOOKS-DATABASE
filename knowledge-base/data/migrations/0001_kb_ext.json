@@ -1,16 +1,24 @@
 {
  "id": "0001_kb_ext",
- "applied": "2026-12-03T18:18:55Z",
+ "applied": "2026-12-03T19:18:09Z",
  "base_file": "MyFuture1.htm (user upload)",
  "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
- "result_sha1": "052ebbd3a0720112f29ec049cdc2a9dd51447a97",
+ "result_sha1": "726d29a912d88b56eee79a38fb944b16a6851611",
  "base_bytes": 3810269,
- "result_bytes": 6205753,
- "ext_payload_b64_bytes": 2374996,
+ "result_bytes": 6321517,
+ "ext_payload_b64_bytes": 2456264,
  "ext_version": "kb-ext-1",
  "ext_rules": 6666,
  "base_rules": 2419,
  "library_file_bytes": 12028788,
+ "modules": {
+  "kb_ext_module.js": "bb2e1e03405d",
+  "yoga_timeline_module.js": "e7e7efeb837b"
+ },
+ "includes": [
+  "0001 knowledge-base extension (GDKBX)",
+  "0002 yoga timeline, chart evidence, prediction journal (GDYT)"
+ ],
  "patches": [
   {
    "patch": "insert extension payload + module after the KB loader",
@@ -61,6 +69,26 @@
    "patch": "render the panel together with the knowledge UI",
    "anchor_sha1": "41167e30da1e",
    "anchor_preview": "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${s"
+  },
+  {
+   "patch": "yoga timeline above the detected yogas",
+   "anchor_sha1": "5d3c5b5066b3",
+   "anchor_preview": "$('yogas').innerHTML = core + encyclopediaYogaPanel(ch);"
+  },
+  {
+   "patch": "mount point for chart evidence + journal in the Ask tab",
+   "anchor_sha1": "af12eae3669e",
+   "anchor_preview": "<div id=\"ask\"></div></section>"
+  },
+  {
+   "patch": "render chart evidence with the Ask tab",
+   "anchor_sha1": "d1970ee94ad8",
+   "anchor_preview": "  const clr = $('askClear'); if (clr) clr.addEventListener('click', () => { askTurns = [];"
+  },
+  {
+   "patch": "evidence follows the life area of the last question",
+   "anchor_sha1": "73a2e54acf22",
+   "anchor_preview": "const res = window.Jy.ask.ask(ch, q, ref);"
   }
  ],
  "rollback": "python knowledge-base/pipeline/integrate_app.py --revert  (or use the untouched original upload)"

@@ -23,6 +23,7 @@ search to it.
 | Structured rules → app KB | **Done for 14 classical sources.** 6,666 new verse-level rules, 643 passages excluded with reasons. The existing 2,419 rules are untouched. Total: **9,085 rules**. |
 | Reference library (RAG corpus) | **Done** from the text layers: 184 documents, 17,410 passages. Optional sidecar file. |
 | App integration | **Done and regression-tested.** See §5 and §7. |
+| Yoga timeline, chart evidence, prediction journal (`GDYT`) | **Done and tested.** See §5b. |
 | Drive-only scans (3 × "लग्न फलभाग") | **Blocked.** See §8. |
 
 ## 2. Layout
@@ -40,10 +41,14 @@ knowledge-base/
     segment.py        phase 4a: chapters / verses / pages → kb_work/passages/
     sources.py        bibliographic registry (taken from each book's own front matter)
     build_kb.py       phase 5/6: validate, build rules + library, manifest, reports, import log
+    conditions.py     explicit placement conditions read from verse wording (planet in house,
+                      house lord in house, planet in sign), with offsets and keyword tone
     integrate_app.py  phase 6/7: inject the extension into the app (and --revert)
   app-integration/kb_ext_module.js   the GDKBX module injected into the app
+  app-integration/yoga_timeline_module.js   GDYT: yoga timeline, chart evidence, journal
   tests/app_regression.mjs           original vs patched app, headless (jsdom)
-  tests/selftest_compare.mjs         runs the app's own 234-test GDSelfTest on a file
+  tests/selftest_compare.mjs         runs the app's own GDSelfTest suite on a file
+  tests/gdyt_test.mjs                GDYT checks on the app's sample chart
   data/inventory/      source inventory (CSV + JSON)
   data/reports/        build_validation.json, yoga_parallels.json
   data/logs/           import_log.jsonl (one line per build), ocr_log.jsonl
@@ -90,6 +95,11 @@ copyright`) and add the following fields:
 | `formationStatus` (yogas) | `formation-stated`: a Definition was read (B. V. Raman). `formation-in-verse`: the verse names the yoga and states a condition. `yoga-named-no-condition` and `yoga-context`: not used as formation rules. |
 | `results`, `remarks` | Raman's "Results" and "Remarks", verbatim. |
 | `parallelRuleIds[]` | Rules in other sources that name the same yoga. They are kept separate and never merged. |
+| `chartClauses[]` | Explicit placement conditions read from the verse wording (see §5b). Each clause has `c` (conditions: `ph` planet in house, `lh` house lord in house, `ps` planet in sign; houses counted from the Lagna only), `o` (character offsets of the sentence), `x` (1 = the sentence also states aspects, dignity, strength etc. that are not checked) and `tp`/`tn` (positive and negative result words: a keyword signal only). |
+
+The app's own 2,419 rules are **not** modified. Their clauses are shipped
+separately as `baseClauses` (ruleId → clauses, plus a hash of the
+translation they were read from).
 
 Rule ids are deterministic: `<SOURCEKEY>-<chapter or S<section>>-<verse>`,
 for example `SARAVALI-30-7` or `RAMAN-300-1-158`. Prefixes cannot collide
@@ -157,6 +167,65 @@ Exact counts are in `data/reports/build_validation.json`.
   --revert`, or simply keep using the original upload. Migration record:
   `data/migrations/0001_kb_ext.json`.
 
+## 5b. Yoga timeline, chart evidence and prediction journal (`GDYT`)
+
+This part is presentation only. It reads values the app has already computed
+(`ch.yogas`, `ch.vim`, `Jy.subPeriods`, `ch.planets[i].house/sign`,
+`Jy.houseLord`) and changes no calculation, detection rule or score.
+
+* **Yoga timeline** (top of *Predictions → Yogas and doshas*):
+  * A mahadasha bar with yoga and dosha counts.
+  * The running MD/AD, with three lists:
+    * yogas where both period lords form the yoga;
+    * yogas active through the MD lord;
+    * yogas touched only through the AD lord.
+  * Pattern (Nabhasa-type) yogas, listed as acting throughout life.
+  * The next 10 windows where both period lords form a yoga.
+  * A per-mahadasha breakdown.
+
+  The timing rule is the one `rateYogas()` already uses. The panel quotes the
+  verses that state it: BPHS-ALT 33.94-99, Saravali 41.74, Phaladeepika 20.54
+  and Raman 300 #2. It also quotes the recorded exception that Nabhasa yogas
+  act throughout life: BPHS-ALT 35.50, Saravali 21.20-21 and Raman 300 #88.
+  The test checks that the windows are identical to the app's own
+  `y.timing.best` for every yoga.
+* **What the books say about this chart** (*Ask* tab, below the existing
+  Ask panel):
+  * **Life areas** come from the app's `Jy.ask.AREAS` (houses + karakas).
+  * **Chart facts:** house signs, occupants and lords, karakas, and how the
+    running MD/AD lords link to the area.
+  * **Detected yogas** linked to the area by lordship or karaka. The
+    "supports"/"opposes" label is the app's own yoga/dosha category. The next
+    activation window is shown for each.
+  * **Verses** whose explicitly stated placements are *all* true in this
+    chart. They are grouped by result wording (supportive, adverse, mixed or
+    none), with the matched phrase highlighted. A warning appears when the
+    sentence states further conditions that are not checked.
+
+  No probabilities: counts are counts of verses. When a question is asked in
+  the existing Ask box, the panel follows the question's life area.
+* **Prediction journal:** "+ journal" buttons on verses, yogas and timeline
+  windows, plus free entries. Each entry has a date window, an outcome
+  (pending / came true / partly / did not happen) and a note. It is stored in
+  `MyFutureStorage` slot `gdJournal`, mirrored to localStorage
+  `myfuture.gdJournal`, and has JSON export/import (merge by id). The app's
+  own backup file only contains its built-in slots, so use the journal's
+  Export button. The journal is never read by any rule or calculation.
+* **Yoga cards** now separate *Formation and results* verses from
+  *Cancellation and weakening* statements. The latter are found by wording
+  (cancel, bhanga, nullify, …), must name the yoga in the same sentence, and
+  are not evaluated against the chart.
+
+**Condition extraction** (`conditions.py`, run by `build_kb.py`):
+* Coverage: 1,254 extension rules (1,960 clauses) and 192 base rules (194
+  clauses).
+* Rejected on purpose:
+  * houses counted from anything but the Lagna ("7th from the Moon");
+  * divisional positions ("in Aries Navamsa");
+  * time divisions ("first 1/3 part of the day");
+  * worked example charts ("Chart No. …").
+* The self-test cases run with `python conditions.py`.
+
 ## 6. Running the pipeline
 
 ```
@@ -191,8 +260,20 @@ Last run: all checks true. Rules went from 2,419 to 9,085 (cited 1,424 → ~8,08
   all of them to match. Previously any single word matched. For example,
   "Jupiter 7th house" returned 500 noisy hits before and now returns 121.
 
-`tests/selftest_compare.mjs` runs the app's own `GDSelfTest` (234 tests)
-on both files so their outcomes can be compared.
+`tests/selftest_compare.mjs` runs the app's own `GDSelfTest` suite (50
+tests in this build; it takes ~26 min in jsdom) on a file.
+* Original: 47/50. Knowledge-base build: 47/50, with identical per-test
+  outcomes.
+* The 3 failures are the same in both. They need what jsdom lacks: computed
+  CSS colours, `fetch`, and page layout.
+
+`tests/gdyt_test.mjs` checks the GDYT module on the app's sample chart:
+* the timeline renders, and its windows equal the app's `y.timing.best`;
+* every condition behind every verse shown, in all 14 life areas, holds when
+  re-checked against the chart;
+* journal add, outcome and persistence work;
+* the existing Ask answers still work, and the evidence follows the
+  question's area.
 
 ## 8. Known limitations (exact)
 

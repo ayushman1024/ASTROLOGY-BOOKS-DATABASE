@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:18:51Z",
+ "generated": "2026-12-03T19:12:14Z",
  "rules_built": 6666,
  "by_source": {
   "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)": 1595,
@@ -120,6 +120,19 @@
  "with_planets": 3952,
  "with_houses": 2774,
  "yogas_with_parallel_sources": 76,
+ "chart_conditions": {
+  "ext_rules_with_clauses": 1254,
+  "ext_clauses": 1960,
+  "ext_clauses_with_unchecked_extra_conditions": 878,
+  "ext_condition_kinds": {
+   "ph": 1391,
+   "lh": 331,
+   "ps": 560
+  },
+  "base_rules_with_clauses": 192,
+  "base_clauses": 194,
+  "note": "ph = planet in house, lh = lord of house in house, ps = planet in sign; houses counted from the Lagna only. Aspects/dignity/strength are not parsed; x=1 marks clauses whose sentence states them."
+ },
  "library": {
   "docs": 184,
   "passages": 17410

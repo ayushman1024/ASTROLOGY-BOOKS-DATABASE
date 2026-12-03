@@ -35,6 +35,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import DATA, WORK, dump_json, fold, skeleton  # noqa: E402
 from lexicon import entities  # noqa: E402
+import conditions  # noqa: E402
 from sources import REGISTRY, meta_for, NOT_STATED  # noqa: E402
 import common  # noqa: E402
 
@@ -306,6 +307,18 @@ def main():
         if rel:
             r["parallelRuleIds"] = sorted(rel)[:40]
 
+    # ---- explicit placement conditions read from the verse wording (see conditions.py) ----
+    for r in rules:
+        cl = conditions.extract(r["translation"])
+        if cl:
+            r["chartClauses"] = cl
+    # the app's own rules are NOT modified: their clauses travel in a separate map keyed by ruleId
+    base_clauses = {}
+    for r in existing["rules"]:
+        cl = conditions.extract(r.get("translation"))
+        if cl:
+            base_clauses[r["ruleId"]] = {"c": cl, "h": hashlib.sha1((r.get("translation") or "").encode()).hexdigest()[:12]}
+
     # ---- lexicon + transliteration tables for the in-app multilingual search ----
     lex = [{"id": e["id"], "type": e["type"], "en": e["en"], "sa": e["sa"], "hi": e["hi"], "mr": e["mr"], "iast": e["iast"],
             "aliases": e["aliases"], **({"index": e["index"]} if "index" in e else {}),
@@ -316,7 +329,8 @@ def main():
     ext = {"version": EXT_VERSION, "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "schemaVersion": 1,
            "baseRuleCount": len(existing["rules"]), "ruleCount": len(rules), "sources": sources,
            "verificationLevels": {k: v for k, v in VERIFICATION_LEVELS.items() if v},
-           "subjectLabels": NEW_SUBJECT_LABELS, "lexicon": lex, "translit": translit, "rules": rules}
+           "subjectLabels": NEW_SUBJECT_LABELS, "lexicon": lex, "translit": translit, "rules": rules,
+           "baseClauses": base_clauses}
     json.dump(ext, open(BUILD / "kb_ext.json", "w", encoding="utf-8"), ensure_ascii=False)
     json.dump({"version": EXT_VERSION, "docs": lib_docs, "passages": lib_pass},
               open(BUILD / "library.json", "w", encoding="utf-8"), ensure_ascii=False)
@@ -346,7 +360,16 @@ def main():
            "with_original_devanagari": sum(1 for r in rules if r["originalText"]),
            "chapter_from_heading": sum(1 for r in rules if r["chapterDetected"]),
            "with_planets": sum(1 for r in rules if r["planets"]), "with_houses": sum(1 for r in rules if r["houses"]),
-           "yogas_with_parallel_sources": len(parallels), "library": {"docs": len(lib_docs), "passages": len(lib_pass)},
+           "yogas_with_parallel_sources": len(parallels),
+           "chart_conditions": {
+               "ext_rules_with_clauses": sum(1 for r in rules if r.get("chartClauses")),
+               "ext_clauses": sum(len(r.get("chartClauses") or []) for r in rules),
+               "ext_clauses_with_unchecked_extra_conditions": sum(c["x"] for r in rules for c in r.get("chartClauses") or []),
+               "ext_condition_kinds": Counter(k["k"] for r in rules for c in r.get("chartClauses") or [] for k in c["c"]),
+               "base_rules_with_clauses": len(base_clauses),
+               "base_clauses": sum(len(v["c"]) for v in base_clauses.values()),
+               "note": "ph = planet in house, lh = lord of house in house, ps = planet in sign; houses counted from the "
+                       "Lagna only. Aspects/dignity/strength are not parsed; x=1 marks clauses whose sentence states them."}, "library": {"docs": len(lib_docs), "passages": len(lib_pass)},
            "checks": {"no_ruleId_collision_with_existing": True, "existing_rules_modified": 0,
                       "all_rules_have_source_path": all(r["sourcePath"] for r in rules),
                       "all_rules_have_page": all(r["sourcePages"] for r in rules),

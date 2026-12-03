@@ -168,11 +168,41 @@ X.yogaCites = function (name, limit) {
   return root.GD_KB.rules.filter(r => r.subject === 'yoga' && r.ext && yogaEnts.some(id => hasEntity(r, id)))
     .map(r => ({ r, k: about(r) + (r.interpretation ? 1 : 0) })).sort((a, b) => b.k - a.k).map(o => o.r).slice(0, limit || 6);
 };
+/* Statements in the books that weaken or cancel a yoga. Found by wording only;
+   they are listed for reading and are NOT evaluated against the chart. */
+const CANCEL = /\b(cancel(?:s|led|lation|ling)?|bhanga|nullif(?:y|ied|ies)|annul(?:s|led)?|neutrali[sz](?:e|es|ed)|counteract(?:s|ed)?|ineffective|no\s+effect|(?:will|would|does|do)\s+not\s+(?:produce|give|operate|materiali[sz]e|fructify|hold)|is\s+lost|spoil(?:s|ed|t)?|destroy(?:s|ed)?\s+the\s+(?:yoga|good)|becomes?\s+(?:weak|useless|futile|void)|rendered\s+(?:void|useless|ineffective))\b/i;
+X.yogaCancellations = function (name, limit) {
+  if (!X.ready || !root.GD_KB) return [];
+  const x = expand(String(name || '').replace(/\(.*?\)/g, ''));
+  const yogaEnts = x.entities.filter(id => id.startsWith('yoga:'));
+  if (!yogaEnts.length) return [];
+  const folds = yogaEnts.flatMap(id => (byEnt.get(id) || { _folds: [] })._folds);
+  const out = [];
+  for (const r of root.GD_KB.rules) {
+    if (out.length >= (limit || 6)) break;
+    if (!r.ext || (r.garbleScore || 0) > 0.12 || !yogaEnts.some(id => hasEntity(r, id)) || !CANCEL.test(r.translation || '')) continue;
+    const t = r.translation, m = CANCEL.exec(t);
+    const a = Math.max(0, t.lastIndexOf('.', m.index - 1) + 1), b0 = t.indexOf('.', m.index + m[0].length);
+    const b = b0 < 0 ? t.length : Math.min(t.length, b0 + 1, a + 500);
+    const sentence = t.slice(a, b).trim(), f = ' ' + fold(sentence) + ' ';
+    // OCR/legacy-font garble inside the sentence (e.g. 'HaEqHaE*Tsa {flFqf'): skip rather than show noise
+    if ((sentence.match(/[{}\\\u20ac<>|~*]/g) || []).length >= 2 || (sentence.match(/\b\w*[a-z][A-Z]\w*\b/g) || []).length >= 2) continue;
+    // the cancelling sentence itself must name this yoga (or say "this yoga")
+    if (!folds.some(x => f.indexOf(' ' + x + ' ') >= 0) && !/\b(?:this|the|said|above)\s+yoga\b/i.test(sentence)) continue;
+    out.push({ r, sentence, word: m[0] });
+  }
+  return out;
+};
+const FORM_LABEL = { 'formation-stated': 'definition stated', 'formation-in-verse': 'formation stated in the verse',
+  'yoga-named-no-condition': 'yoga named, no condition stated', 'yoga-context': 'mentions the yoga', 'no-definition-read': 'definition not readable' };
 X.yogaCitesHTML = function (name) {
-  const rs = X.yogaCites(name, 6);
-  if (!rs.length) return '';
-  return `<details><summary><b>Classical sources (${rs.length})</b> <span class="hint">verbatim, from your library</span></summary><div class="in" style="padding:10px;display:grid;gap:8px">${rs.map(r =>
-    `<div><div class="hint"><b>${esc(cite(r))}</b> · ${esc(r.verification)}</div><div style="font-size:13px">${esc((r.interpretation || r.translation || '').slice(0, 700))}</div>${r.results ? `<div class="hint">Results: ${esc(r.results.slice(0, 300))}</div>` : ''}</div>`).join('')}<div class="hint">Parallel statements from different books are listed separately and are not merged; wording may differ between sources.</div></div></details>`;
+  const rs = X.yogaCites(name, 6), cx = X.yogaCancellations(name, 6);
+  if (!rs.length && !cx.length) return '';
+  const form = rs.length ? `<div class="hint" style="margin-bottom:2px"><b>Formation and results</b></div>${rs.map(r =>
+    `<div><div class="hint"><b>${esc(cite(r))}</b> · ${esc(FORM_LABEL[r.formationStatus] || r.verification)}</div><div style="font-size:13px">${esc((r.interpretation || r.translation || '').slice(0, 700))}</div>${r.results ? `<div class="hint">Results: ${esc(r.results.slice(0, 300))}</div>` : ''}</div>`).join('')}` : '';
+  const canc = cx.length ? `<div class="hint" style="margin:6px 0 2px"><b>Cancellation and weakening, as the books state it</b> (found by wording such as “${esc(cx[0].word)}”; not checked against this chart)</div>${cx.map(c =>
+    `<div><div class="hint"><b>${esc(cite(c.r))}</b></div><div style="font-size:13px">${esc(c.sentence)}</div></div>`).join('')}` : '';
+  return `<details><summary><b>Classical sources (${rs.length + cx.length})</b> <span class="hint">verbatim, from your library${cx.length ? ' · incl. ' + cx.length + ' on cancellation' : ''}</span></summary><div class="in" style="padding:10px;display:grid;gap:8px">${form}${canc}<div class="hint">Parallel statements from different books are listed separately and are not merged; wording may differ between sources.</div></div></details>`;
 };
 
 /* --------------------------------------------------- reference library ---- */
@@ -323,6 +353,7 @@ async function mergeExt(base) {
     ruleCount: base.rules.length + add.length, extMerged: ext.version, extBuilt: ext.built
   });
   X.extRules = add.length; X.sources = ext.sources; X.subjectLabels = ext.subjectLabels || {};
+  X.baseClauses = ext.baseClauses || {};   // placement clauses for the app's own rules; the rules themselves are untouched
   root.GD_KB = merged;
   X.ready = true;
   if (root.Jy && root.Jy.kb && root.Jy.kb.reindex) root.Jy.kb.reindex();
