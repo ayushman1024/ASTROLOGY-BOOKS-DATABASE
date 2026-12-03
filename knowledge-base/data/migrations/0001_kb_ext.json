@@ -1,11 +1,11 @@
 {
  "id": "0001_kb_ext",
- "applied": "2026-12-03T20:06:54Z",
+ "applied": "2026-12-03T20:44:50Z",
  "base_file": "MyFuture1.htm (user upload)",
  "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
- "result_sha1": "00e2352332271ab96d8ef986287e862c72ca34a5",
+ "result_sha1": "11107b523d6dbddd3190ffe5f0df1aa2cbba7aed",
  "base_bytes": 3810269,
- "result_bytes": 6670830,
+ "result_bytes": 6675688,
  "ext_payload_b64_bytes": 2456264,
  "ext_version": "kb-ext-1",
  "ext_rules": 6666,
@@ -14,14 +14,15 @@
  "modules": {
   "kb_ext_module.js": "bb2e1e03405d",
   "yoga_timeline_module.js": "e7e7efeb837b",
-  "yoga_encyclopedia_module.js": "c25d96c323cb"
+  "yoga_encyclopedia_module.js": "fbc9cc57cef0"
  },
  "yoga_encyclopedia_rules": 306,
- "yoga_encyclopedia_payload_bytes": 315871,
+ "yoga_encyclopedia_payload_bytes": 315893,
  "includes": [
   "0001 knowledge-base extension (GDKBX)",
   "0002 yoga timeline, chart evidence, prediction journal (GDYT)",
-  "0003 encyclopedia yoga engine (GDYE); Yoga Library page removed from navigation"
+  "0003 encyclopedia yoga engine (GDYE); Yoga Library page removed from navigation",
+  "0004 encyclopedia yogas on the summary, dashboard, text report and predictions chip bar; panel moved to the top of Yogas"
  ],
  "patches": [
   {
@@ -103,6 +104,21 @@
    "patch": "Yoga Library listed in the app's own hidden-section list (no chip, no route)",
    "anchor_sha1": "597b90f1f88b",
    "anchor_preview": "window.MF_HIDDEN_SECTIONS = [];"
+  },
+  {
+   "patch": "summary page: encyclopedia yogas under 'Notable combinations'",
+   "anchor_sha1": "1078419855d2",
+   "anchor_preview": "<div class=\"chips\">${ym || '<span class=\"hint\">None detected</span>'}</div></div>"
+  },
+  {
+   "patch": "dashboard: encyclopedia yoga count chip",
+   "anchor_sha1": "12ef5a34f6cc",
+   "anchor_preview": "${chip(( 'Yogas' ), String(yogasGood.length), yogasGood.slice(0,3).map(y=>y.name).join(', "
+  },
+  {
+   "patch": "text report: encyclopedia yogas section",
+   "anchor_sha1": "fa6cdeeb0293",
+   "anchor_preview": "hr('Yogas and doshas'); ch.yogas.forEach(y => L.push(`- ${y.name}: ${y.why}`));"
   },
   {
    "patch": "stop repainting the hidden Yoga Library on every tick",

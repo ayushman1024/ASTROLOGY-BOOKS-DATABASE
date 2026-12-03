@@ -110,18 +110,29 @@ GOOD_WORD = re.compile(r"bhanga|cancel|protect|nashana|mochana|release|escape|ac
 BAD_WORD = re.compile(r"arishta|dosha|daridra|roga|bandhana|nashta|mrityu|maraka|balarishta|kemadruma|shatru|vilamb|"
                       r"preta|pishacha|rakshasa|unmada|kshaya|vyadhi|insan|disease|death|dies|prison|jail|poverty|loss|"
                       r"humiliat|widow|divorce|impoten|sorrow|suffer|danger|accident|leprosy|blind|deaf|murder|retard|mental|deform|"
-                      r"possess|insanity|madness|crime|criminal|thief|theft|enemies|enmity|cruel|ruin|downfall|disgrace", re.I)
+                      r"possess|insanity|madness|crime|criminal|thief|theft|enemies|enmity|cruel|ruin|downfall|disgrace|"
+                      r"vishakanya|\bsarpa yoga|\bshoola", re.I)
+
+
+BAD_RESULT_START = re.compile(r"^\W*(?:very |extremely |early |sudden |untimely |violent )*(?:miserable|short life|cruel|harsh|"
+                              r"(?:wife|husband|spouse|father|mother|child|children) (?:dies|die)|death|dies|poverty|imprison|jail|disease|illness|loss of|losses|"
+                              r"widow|divorce|insan|madness|blind|deaf|suffer|sorrow|misery|humiliat|disgrace|ruin|downfall|danger|accident|"
+                              r"no (?:children|wealth|marriage)|denial|delay|childless|separation|enmity|crime|theft|debt)", re.I)
 
 
 def tone_of(e, results):
+    """good/bad from the book's own structure first (group ranges, part), then the entry name,
+    then only a clearly negative FIRST result (\"Victory over enemies\" must not count as bad)."""
     n = e["n"]
-    txt = e["name"] + " " + " ".join(results[:3])
     if any(a <= n <= b for a, b in GOOD_RANGES) or GOOD_WORD.search(e["name"]):
         return "good"
-    if any(a <= n <= b for a, b in BAD_RANGES) or BAD_WORD.search(txt):
+    if any(a <= n <= b for a, b in BAD_RANGES) or BAD_WORD.search(e["name"]):
+        return "bad"
+    if e.get("part") in (5, 9):          # Arishta; Bandhana/Roga
+        return "bad"
+    if results and BAD_RESULT_START.search(results[0]):
         return "bad"
     return "good"
-
 
 def level_of(label):
     if not label:

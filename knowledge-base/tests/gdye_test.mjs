@@ -96,6 +96,35 @@ checks.every_detection_has_strength_cancel_timing = S.detected.length > 0 && S.d
 info.detected = S.detected.map(x => `${x.r.id} ${x.r.name} [${x.level}${x.cancelled ? ', cancel' : ''}${x.general.length ? ', weakened' : ''}] D${x.held.join('/D')} · ${x.forming.map(p => w.Jy.PL[p]).join('+') || 'pattern'}${x.timing.now && (x.timing.now.mdIn || x.timing.now.adIn) ? ' · ACTIVE' : ''}`);
 info.legacy_matches = (() => { try { return w.eval('typeof encyclopediaYogaScan') === 'function' ? w.eval('encyclopediaYogaScan')(ch).matches.map(r => r.ruleId) : 'not global'; } catch (e) { return String(e).slice(0, 80); } })();
 info.timing_counts = { mdWindows: S.detected.reduce((s, x) => s + ((x.timing.mds || []).length), 0), strongWindows: S.detected.reduce((s, x) => s + ((x.timing.both || []).length), 0) };
+// 4. visible everywhere the app lists yogas (migration 0004)
+{
+  const y = d.getElementById('yogas');
+  checks.encyclopedia_panel_first_in_yogas = !!y.firstElementChild && y.firstElementChild.id === 'gdyeEnc';
+  const sm = d.getElementById('gdyeSummary');
+  const pills = sm ? sm.querySelectorAll('[data-goto="s-yogas"]') : [];
+  checks.summary_shows_encyclopedia_yogas = !!sm && d.getElementById('summary').contains(sm) && pills.length > 0;
+  info.summary_pills = Array.from(pills).map(p => p.textContent);
+  const byName = new Map(S.detected.map(x => [x.r.name, x]));
+  checks.summary_tags_match_scan = pills.length > 0 && Array.from(pills).every(p => {
+    const x = byName.get(p.textContent.split(' · ')[0]); if (!x || x.cancelled) return false;
+    return /weakened/.test(p.textContent) === x.general.length > 0 && p.classList.contains(x.tone === 'bad' ? 'bad' : 'good');
+  });
+  checks.gajakesari_is_favourable = S.detected.filter(x => /Gaja Kesari Yoga|Harsha Yoga/.test(x.r.name)).every(x => x.tone === 'good');
+  const dash = d.getElementById('dashsec');
+  checks.dashboard_chip = !!dash && /Encyclopedia yogas/.test(dash.textContent) && dash.textContent.includes(String(S.detected.length));
+  const rep = w.GDesk.reportText();
+  checks.report_lists_encyclopedia_yogas = /Encyclopedia yogas \(automatic detection\)/i.test(rep) && S.detected.every(x => rep.includes(x.r.name));
+  w.showTab('predictions', true); await new Promise(r => setTimeout(r, 800));
+  const chip = d.querySelector('#predict [data-goto="s-yogas"]');
+  checks.predictions_chip_bar_has_encyclopedia_yogas = !!chip && /Encyclopedia yogas/.test(chip.textContent);
+  // click a summary pill from another tab -> lands on the Yogas section
+  w.showTab('chart', true); await new Promise(r => setTimeout(r, 800));
+  const p0 = d.querySelector('#gdyeSummary [data-goto="s-yogas"]');
+  if (p0) { p0.click(); await new Promise(r => setTimeout(r, 1200)); }
+  const ys = d.getElementById('s-yogas');
+  checks.summary_pill_navigates_to_yogas = !!p0 && d.body.dataset.tab === 'predictions' && ys.classList.contains('secshow');
+  info.after_click = { tab: d.body.dataset.tab, shown: (d.querySelector('section.secshow[data-tab="predictions"]') || {}).id };
+}
 info.js_errors = errors.slice(0, 5);
 checks.no_js_errors = errors.length === 0;
 const ok = Object.values(checks).every(Boolean);

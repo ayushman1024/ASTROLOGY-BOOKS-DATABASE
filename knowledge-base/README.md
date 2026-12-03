@@ -257,8 +257,20 @@ $PY knowledge-base/pipeline/integrate_app.py       # embeds it (migration 0003)
 cannot read exactly makes the entry *not machine-readable*. A partial rule is
 never used, because that would create false positives. Each node keeps its source line (`src`).
 
-**In the app** (Predictions → Yogas, below the core yoga cards and the GDYT
-timeline), `yoga_encyclopedia_module.js` does the following for every chart:
+**Where it shows in the app** (migration 0004; one cached scan per chart feeds every view):
+* **Predictions → Yogas:** the encyclopedia panel is now **first**, with a "new" banner. The
+  app's core yogas and the GDYT timeline follow under a "Core yogas" heading. Before 0004
+  the panel sat at the bottom, in the place of the app's older "encyclopedia scan", so it
+  was easy to miss.
+* **Predictions chip bar:** an "Encyclopedia yogas" chip replaces the removed "Yoga library" chip.
+* **Chart summary:** a "From the Yoga Encyclopedia — N of 306" row of pills sits under "Notable
+  combinations". Favourable yogas are green, difficult ones red, each tagged with Maha/Strong
+  and "weakened". Clicking a pill opens Predictions → Yogas.
+* **Dashboard:** an "Encyclopedia yogas" chip shows the count and the top three.
+* **Copy report as text:** an "ENCYCLOPEDIA YOGAS (AUTOMATIC DETECTION)" section.
+* Scores and probabilities are unchanged. They still use only the app's core `ch.yogas`.
+
+`yoga_encyclopedia_module.js` does the following for every chart:
 1. Tests all 306 rules in D1.
 2. Re-tests each match in 15 vargas (D2–D60) when the formation depends on
    placements. Strength follows the book's Appendix D: Ordinary = Rasi only;
@@ -280,8 +292,12 @@ Payload (`<script type="application/json" id="gd-yoga-enc-data">`): `rules[]`
 holds `id, n, nTo, name, part, page, group, basis, c, tone, results, timing,
 strength[{text,level,c}], cancel[{text,c}], formationNotes, variants, planets,
 lords, vargas`. `undetectable[]` holds `id, n, nTo, name, part, page, status, why`.
-`tone` comes from the book's own group heading ranges (for example "Balarishta Bhanga" = good)
-and from the entry wording.
+`tone` comes, in order, from:
+1. the book's own group heading ranges (for example "Balarishta Bhanga" = good);
+2. the entry name;
+3. the part (Arishta and Bandhana/Roga default to difficult);
+4. only a clearly negative *first* result.
+Result wording such as "Victory over enemies" therefore no longer marks Harsha or Gaja Kesari as difficult.
 
 **Yoga Library removed** (the user's request: "not usable"). Migration 0003:
 * removes its predictions sub-nav chip and its page-map entry;
@@ -334,7 +350,8 @@ tests in this build; it takes ~26 min in jsdom) on a file.
 * The 3 failures are the same in both. They need what jsdom lacks: computed
   CSS colours, `fetch`, and page layout.
 
-`tests/gdye_test.mjs` (13 checks, all true in the last run) covers:
+`tests/gdye_test.mjs` (21 checks, all true in the last run) covers:
+* that the results show in each place listed above, including that clicking a summary pill lands on Yogas;
 * the GDYE panel and its filters;
 * the Yoga Library being hidden and absent from every navigation path;
 * an independent re-implementation of 9 classical entries on 40 generated charts, with 0 disagreements;

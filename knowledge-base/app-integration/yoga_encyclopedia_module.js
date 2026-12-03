@@ -235,6 +235,55 @@ function facts(n, C) {
 const normName = s => String(s || '').toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-z]+/g, ' ').replace(/\byoga\b/g, ' ').replace(/\s+/g, '').trim();
 
 /* ------------------------------------------------------------- scan ------ */
+const SCANS = new WeakMap();
+/* one scan per chart object and reference day; every view (panel, summary, dashboard, report) shares it */
+E.scanCached = function (ch, ref) {
+  if (!ch || typeof ch !== 'object') return null;
+  const day = Math.floor((ref == null ? Date.now() : ref) / 864e5);
+  const hit = SCANS.get(ch);
+  if (hit && hit.day === day && hit.n === (ch.yogas || []).length) return hit.S;
+  const S = E.scan(ch, ref == null ? Date.now() : ref);
+  if (S) SCANS.set(ch, { day, n: (ch.yogas || []).length, S });
+  return S;
+};
+const LV = { maha: 3, strong: 2, ordinary: 1 };
+function ranked(S, tone) {
+  return S.detected.filter(d => d.tone === tone && !d.cancelled)
+    .sort((a, b) => (LV[b.level] - LV[a.level]) || (a.general.length ? 1 : 0) - (b.general.length ? 1 : 0) || a.r.n - b.r.n);
+}
+function lvShort(d) { return d.level === 'maha' ? 'Maha' : d.level === 'strong' ? 'Strong' : ''; }
+/* Summary page: a row of pills under "Notable combinations" */
+E.summaryHTML = function (ch, ref) {
+  try {
+    const S = E.scanCached(ch, ref); if (!S) return '';
+    const g = ranked(S, 'good'), b = ranked(S, 'bad');
+    const pillOf = (d, cls) => `<button type="button" class="pill ${cls}" data-goto="s-yogas" title="${esc((d.r.results || [])[0] || '')}" style="cursor:pointer;border:0">${esc(d.r.name)}${lvShort(d) ? ' · ' + lvShort(d) : ''}${d.general.length ? ' · weakened' : ''}</button>`;
+    return `<div id="gdyeSummary"><div class="hint" style="margin-bottom:4px">From the Yoga Encyclopedia — ${S.detected.length} of ${S.rules} checkable yogas formed in this chart</div>
+      <div class="chips">${g.length ? g.slice(0, 10).map(d => pillOf(d, 'good')).join(' ') : '<span class="hint">No favourable encyclopedia yoga formed</span>'}${g.length > 10 ? ` <span class="hint">+${g.length - 10} more</span>` : ''}</div>
+      ${b.length ? `<div class="chips" style="margin-top:4px">${b.slice(0, 6).map(d => pillOf(d, 'bad')).join(' ')}${b.length > 6 ? ` <span class="hint">+${b.length - 6} more</span>` : ''}</div>` : ''}</div>`;
+  } catch (e) { if (root.GDDiag) root.GDDiag.note('gdye.summary', e); return ''; }
+};
+/* Dashboard chip: [label, value, sub] */
+E.chipInfo = function (ch, ref) {
+  try {
+    const S = E.scanCached(ch, ref); if (!S) return null;
+    const g = ranked(S, 'good');
+    return ['Encyclopedia yogas', String(S.detected.length), g.slice(0, 3).map(d => d.r.name).join(', ')];
+  } catch (e) { return null; }
+};
+/* Plain-text report lines */
+E.reportLines = function (ch, ref) {
+  try {
+    const S = E.scanCached(ch, ref); if (!S) return [];
+    const L = [`${S.detected.length} of ${S.rules} machine-checkable entries of "${BOOK}" are formed (D1, strength from ${VARGAS.length} vargas):`];
+    S.detected.forEach(d => {
+      const tags = [d.level, d.tone === 'bad' ? 'difficult' : null, d.cancelled ? 'cancelled' : d.general.length ? 'weakened' : null].filter(Boolean).join(', ');
+      L.push(`- ${d.r.name} [${tags}] (entry ${d.r.nTo ? d.r.n + '-' + d.r.nTo : d.r.n}, p.${d.r.page}): ${(d.r.results || [])[0] || ''}`);
+    });
+    return L;
+  } catch (e) { return []; }
+};
+
 E.scan = function (ch, ref) {
   const D = E.data(); if (!D || !ch || !ch.planets) return null;
   const cache = {};
@@ -367,7 +416,7 @@ function card(d, ref) {
 
 E.panelHTML = function (ch, ref) {
   try {
-    const S = E.scan(ch, ref); if (!S) return '';
+    const S = E.scanCached(ch, ref); if (!S) return '';
     const D = S.data, det = S.detected;
     const by = {}; det.forEach(d => (by[d.r.part] = by[d.r.part] || []).push(d));
     const nAct = det.filter(d => d.timing.now && (d.timing.now.mdIn || d.timing.now.adIn)).length;
@@ -380,7 +429,8 @@ E.panelHTML = function (ch, ref) {
       return `<details><summary>${esc(PARTS[p])} <span class="hint">(${xs.length})</span></summary><div class="in" style="padding:8px"><ul style="margin:0 0 0 18px;columns:2;column-gap:24px">${xs.map(u => `<li><b>${esc(u.nTo ? u.n + '–' + u.nTo : u.n)}</b> ${esc(u.name)} <span class="hint">p.${esc(u.page)} · ${u.status === 'no-formation-in-book' ? 'book gives no formation' : esc((u.why || 'formation not machine-readable'))}</span></li>`).join('')}</ul></div></details>`;
     }).join('');
     return `<div class="card" id="gdyeEnc" style="margin-top:16px">
-      <h3 style="margin:0 0 6px">Encyclopedia yogas — automatic detection</h3>
+      <h3 style="margin:0 0 6px">Encyclopedia yogas — ${det.length} found in this chart <span class="pill accent">new</span></h3>
+      <div class="warnbox" style="margin:0 0 8px">New in this build: every yoga below was detected automatically from the attached PDF (<i>${esc(BOOK)}</i>) for this chart, with strength (D1 + ${VARGAS.length} divisional charts), cancellations and dasha periods. It replaces the old “encyclopedia scan” and the Yoga Library page. The app’s own core yogas follow further down.</div>
       <p class="hint" style="margin:0 0 8px">${esc(BOOK)}: the title page claims ${D.claimed} yogas; the PDF prints ${D.entriesInBook} headed entries and range headings (the other numbers appear only inside ranges such as “804–850”, without individual formations). <b>${S.rules}</b> entries have a formation that the engine can check exactly; all of them were tested against this chart in D1, and every match was re-tested in ${VARGAS.length} divisional charts for strength. <b>${det.length}</b> are formed in this chart (${nLvl('maha')} Maha, ${nLvl('strong')} Strong, ${nLvl('ordinary')} Ordinary; ${nAct} active in the running dasha). Formation lines that could not be read exactly are never guessed — those entries are listed at the bottom.</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 6px">
         <label class="hint">Part <select id="gdyePart"><option value="">all</option>${Object.keys(by).sort((a, b) => a - b).map(p => `<option value="${p}">${esc(PARTS[p] || p)}</option>`).join('')}</select></label>
@@ -412,6 +462,21 @@ E.bind = function () {
   };
   ['gdyePart', 'gdyeTone', 'gdyeLevel', 'gdyeAct'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('change', apply); });
 };
+/* summary pills jump to the Yogas section through the app's own tab + section-rail buttons */
+E.gotoYogas = function () {
+  const tb = document.querySelector('#tabbar [data-tab="predictions"]');
+  if (tb && document.body.dataset.tab !== 'predictions') tb.click();
+  setTimeout(() => {
+    const rb = document.querySelector('#secRail [data-goto="s-yogas"], #secIndex [data-goto="s-yogas"]');
+    if (rb) rb.click();
+    setTimeout(() => { const el = document.getElementById('gdyeEnc'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'start' }); }, 60);
+  }, 60);
+};
+if (typeof document !== 'undefined') document.addEventListener('click', e => {
+  const b = e.target && e.target.closest && e.target.closest('#gdyeSummary [data-goto]');
+  if (!b) return;
+  e.preventDefault(); E.gotoYogas();
+});
 /* test hooks */
 E._ev = (node, ch, v) => { const cache = {}; const X = { ctx: w => (cache[w] = cache[w] || ctx(ch, w)), hasYoga: () => false }; const C = X.ctx(v || 1); C.X = X; return ev(node, C, X); };
 })(window);
