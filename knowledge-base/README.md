@@ -262,7 +262,7 @@ Last run: all checks true. Rules went from 2,419 to 9,085 (cited 1,424 → ~8,08
 
 `tests/selftest_compare.mjs` runs the app's own `GDSelfTest` suite (50
 tests in this build; it takes ~26 min in jsdom) on a file.
-* Original: 47/50. Knowledge-base build: 47/50, with identical per-test
+* Original: 47/50. Knowledge-base build and final build (with GDYT): 47/50 each, with identical per-test
   outcomes.
 * The 3 failures are the same in both. They need what jsdom lacks: computed
   CSS colours, `fetch`, and page layout.
