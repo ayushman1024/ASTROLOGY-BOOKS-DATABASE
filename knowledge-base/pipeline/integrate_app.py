@@ -34,6 +34,8 @@ OUT = APP / "MyFuture1.htm"
 LIB_OUT = APP / "MyFuture.library.js"
 MODULE = KB / "app-integration" / "kb_ext_module.js"
 MODULE_YT = KB / "app-integration" / "yoga_timeline_module.js"
+MODULE_YE = KB / "app-integration" / "yoga_encyclopedia_module.js"
+YOGA_RULES = WORK / "build" / "yoga_rules.json"
 ORIG_SHA1 = "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3"
 MIG = DATA / "migrations"
 MIG.mkdir(parents=True, exist_ok=True)
@@ -73,10 +75,14 @@ def compact_ext(ext):
     return {k: v for k, v in ext.items() if k != "rules"} | {"rules": rules, "verificationNotes": notes}
 
 
-def patches(module_js, payload_b64, yt_js):
+def patches(module_js, payload_b64, yt_js, ye_js="", ye_json=""):
     ins = ('\n<script id="gd-kb-ext-payload">window.GD_KB_EXT_GZ = "' + payload_b64 + '";</script>\n'
            '<script id="gd-kb-ext-module">\n' + module_js + '\n</script>\n'
            '<script id="gd-yoga-timeline-module">\n' + yt_js + '\n</script>')
+    if ye_js:
+        ins += ('\n<script type="application/json" id="gd-yoga-enc-data">' + ye_json + '</script>\n'
+                '<script id="gd-yoga-enc-module">\n' + ye_js + '\n</script>\n'
+                '<style id="gd-yoga-lib-removed">#s-yogas-lib{display:none!important}</style>')
     return [
         ("insert extension payload + module after the KB loader",
          "  window.__kbReady = window.GD_loadKB();\n})();\n</script>",
@@ -111,10 +117,30 @@ def patches(module_js, payload_b64, yt_js):
          "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${st.chapters} ${w.ch}`;\n  }\n"
          "  if (window.GDKBX) window.GDKBX.renderPanel();\n}"),
         # ---- 0002: yoga timeline, chart evidence, prediction journal (GDYT) ----
-        ("yoga timeline above the detected yogas",
+        ("yoga timeline above the detected yogas; encyclopedia panel = automatic detection (GDYE), old panel as fallback",
          "$('yogas').innerHTML = core + encyclopediaYogaPanel(ch);",
-         "$('yogas').innerHTML = (window.GDYT ? window.GDYT.timelineHTML(ch, ref) : '') + core + encyclopediaYogaPanel(ch);"
-         " if (window.GDYT) window.GDYT.bindTimeline();"),
+         "$('yogas').innerHTML = (window.GDYT ? window.GDYT.timelineHTML(ch, ref) : '') + core + "
+         "((window.GDYE && window.GDYE.panelHTML(ch, ref, encyclopediaYogaScan)) || encyclopediaYogaPanel(ch));"
+         " if (window.GDYT) window.GDYT.bindTimeline(); if (window.GDYE) window.GDYE.bind();"),
+        # ---- 0003: encyclopedia yoga engine (GDYE) replaces the Yoga Library page ----
+        ("core-yoga note points to the new encyclopedia detection",
+         "This is separate from the encyclopedia scan below, which checks supported formation patterns from 995 source headings and ranges. Only explicitly coded patterns are auto-evaluated; unsupported patterns are not guessed.",
+         "This is separate from the automatic encyclopedia detection below, which tests every machine-readable formation printed in The Complete Encyclopedia of Astrological Yogas; formations that cannot be read exactly are listed, not guessed."),
+        ("Yoga Library removed from the section navigation (user request; data and painter kept)",
+         "['s-calib', 'Calibration', null], ['s-yogas-lib', 'Yoga library', null], ",
+         "['s-calib', 'Calibration', null], "),
+        ("Yoga Library removed from the page map (user request)",
+         "        { id: 's-yogas-lib', label: 'Classical Yoga Reference Library', subs: [] },\n",
+         ""),
+        ("Yoga Library section marked removed (hidden; markup kept so --revert is trivial)",
+         '<section data-tab="predictions" id="s-yogas-lib">',
+         '<section data-tab="predictions" id="s-yogas-lib" hidden data-gd-removed="yoga-library: replaced by automatic encyclopedia detection in Detected Yogas">'),
+        ("Yoga Library listed in the app's own hidden-section list (no chip, no route)",
+         "window.MF_HIDDEN_SECTIONS = [];",
+         "window.MF_HIDDEN_SECTIONS = ['s-yogas-lib'];   /* Yoga Library removed at the user's request (GDYE) */"),
+        ("stop repainting the hidden Yoga Library on every tick",
+         "      if (typeof yogasLibUI === 'function') yogasLibUI();\n      if (typeof renderTransitStatic",
+         "      /* Yoga Library page removed (GDYE) - painter kept for GDesk.yogasLibUI */\n      if (typeof renderTransitStatic"),
         ("mount point for chart evidence + journal in the Ask tab",
          '<div id="ask"></div></section>',
          '<div id="ask"></div></section>\n  <section data-tab="ask" id="s-gdevidence"><div class="head"><h2>What the books say about this chart</h2>'
@@ -143,8 +169,11 @@ def main():
     payload = b64gz(compact_ext(ext))
     module_js = MODULE.read_text("utf-8")
     yt_js = MODULE_YT.read_text("utf-8")
+    ye_js = MODULE_YE.read_text("utf-8")
+    yrules = json.load(open(YOGA_RULES, encoding="utf-8"))
+    ye_json = json.dumps(yrules, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     applied = []
-    for desc, old, new in patches(module_js, payload, yt_js):
+    for desc, old, new in patches(module_js, payload, yt_js, ye_js, ye_json):
         n = html.count(old)
         if n != 1:
             sys.exit(f"anchor for '{desc}' matched {n} times (expected 1) - nothing written")
@@ -161,8 +190,11 @@ def main():
            "base_bytes": len(orig_b), "result_bytes": len(out_b), "ext_payload_b64_bytes": len(payload),
            "ext_version": ext["version"], "ext_rules": ext["ruleCount"], "base_rules": ext["baseRuleCount"],
            "library_file_bytes": LIB_OUT.stat().st_size,
-           "modules": {"kb_ext_module.js": sha1(module_js.encode())[:12], "yoga_timeline_module.js": sha1(yt_js.encode())[:12]},
-           "includes": ["0001 knowledge-base extension (GDKBX)", "0002 yoga timeline, chart evidence, prediction journal (GDYT)"],
+           "modules": {"kb_ext_module.js": sha1(module_js.encode())[:12], "yoga_timeline_module.js": sha1(yt_js.encode())[:12],
+                       "yoga_encyclopedia_module.js": sha1(ye_js.encode())[:12]},
+           "yoga_encyclopedia_rules": len(yrules["rules"]), "yoga_encyclopedia_payload_bytes": len(ye_json.encode()),
+           "includes": ["0001 knowledge-base extension (GDKBX)", "0002 yoga timeline, chart evidence, prediction journal (GDYT)",
+                        "0003 encyclopedia yoga engine (GDYE); Yoga Library page removed from navigation"],
            "patches": applied,
            "rollback": "python knowledge-base/pipeline/integrate_app.py --revert  (or use the untouched original upload)"}
     dump_json(MIG / "0001_kb_ext.json", rec)

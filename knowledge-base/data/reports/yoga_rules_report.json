@@ -1,0 +1,147 @@
+{
+ "source": "The Complete Encyclopedia of Astrological Yogas.pdf",
+ "claimed_on_title_page": 3412,
+ "entries_in_book_text": 998,
+ "entry_numbers_with_any_text_or_range": 3321,
+ "numbers_1_3412_never_mentioned": 91,
+ "by_status": {
+  "auto-detected": 306,
+  "no-formation-in-book": 474,
+  "formation-not-machine-readable": 218
+ },
+ "by_part": {
+  "1": {
+   "auto-detected": 15,
+   "no-formation-in-book": 2,
+   "formation-not-machine-readable": 14
+  },
+  "2": {
+   "formation-not-machine-readable": 32,
+   "auto-detected": 35,
+   "no-formation-in-book": 12
+  },
+  "3": {
+   "auto-detected": 24,
+   "formation-not-machine-readable": 24,
+   "no-formation-in-book": 2
+  },
+  "4": {
+   "auto-detected": 64,
+   "formation-not-machine-readable": 32,
+   "no-formation-in-book": 18
+  },
+  "5": {
+   "no-formation-in-book": 77,
+   "formation-not-machine-readable": 49,
+   "auto-detected": 49
+  },
+  "6": {
+   "auto-detected": 22,
+   "formation-not-machine-readable": 6,
+   "no-formation-in-book": 9
+  },
+  "7": {
+   "auto-detected": 28,
+   "no-formation-in-book": 81,
+   "formation-not-machine-readable": 5
+  },
+  "8": {
+   "formation-not-machine-readable": 8,
+   "auto-detected": 19,
+   "no-formation-in-book": 89
+  },
+  "9": {
+   "auto-detected": 25,
+   "no-formation-in-book": 86,
+   "formation-not-machine-readable": 5
+  },
+  "10": {
+   "no-formation-in-book": 98,
+   "auto-detected": 25,
+   "formation-not-machine-readable": 43
+  }
+ },
+ "auto_detected_using_divisional_charts": 3,
+ "auto_detected_with_compiled_cancellations": 6,
+ "auto_detected_with_compiled_strength_upgrades": 9,
+ "formation_basis": {
+  "formation-section": 202,
+  "unlabelled-lines": 76,
+  "range-variant-lines": 4,
+  "heading": 24
+ },
+ "top_failure_reasons": [
+  [
+   "no recognisable subject/predicate",
+   116
+  ],
+  [
+   "subject not recognised: '…'",
+   67
+  ],
+  [
+   "vague or unsupported qualifier ('…')",
+   32
+  ],
+  [
+   "KP cusp sub-lord conditions are not evaluated by this engine",
+   23
+  ],
+  [
+   "cannot read the place '…'",
+   10
+  ],
+  [
+   "condition without a subject, and the previous line names none",
+   9
+  ],
+  [
+   "counting quantifier ('…'/'…'/'…') is not expanded",
+   6
+  ],
+  [
+   "predicate not recognised: '…'",
+   5
+  ],
+  [
+   "aspect without a stated target",
+   4
+  ],
+  [
+   "'…' does not match the planets named in the previous lines",
+   2
+  ],
+  [
+   "cannot read the aspect target ('…')",
+   2
+  ],
+  [
+   "'…' without a target in this or the previous line",
+   1
+  ],
+  [
+   "houses counted from '…' are not supported",
+   1
+  ],
+  [
+   "cannot read the place '…'s own sign'",
+   1
+  ],
+  [
+   "cannot read the target of '…' ('…')",
+   1
+  ],
+  [
+   "cannot read the planet joined with ('…')",
+   1
+  ],
+  [
+   "refers to an unspecified yoga ('…')",
+   1
+  ],
+  [
+   "upagraha (Gulika/Mandi etc.) positions are not part of this check",
+   1
+  ]
+ ]
+}

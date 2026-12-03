@@ -1,11 +1,11 @@
 {
  "id": "0001_kb_ext",
- "applied": "2026-12-03T19:18:09Z",
+ "applied": "2026-12-03T20:06:54Z",
  "base_file": "MyFuture1.htm (user upload)",
  "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
- "result_sha1": "726d29a912d88b56eee79a38fb944b16a6851611",
+ "result_sha1": "00e2352332271ab96d8ef986287e862c72ca34a5",
  "base_bytes": 3810269,
- "result_bytes": 6321517,
+ "result_bytes": 6670830,
  "ext_payload_b64_bytes": 2456264,
  "ext_version": "kb-ext-1",
  "ext_rules": 6666,
@@ -13,11 +13,15 @@
  "library_file_bytes": 12028788,
  "modules": {
   "kb_ext_module.js": "bb2e1e03405d",
-  "yoga_timeline_module.js": "e7e7efeb837b"
+  "yoga_timeline_module.js": "e7e7efeb837b",
+  "yoga_encyclopedia_module.js": "c25d96c323cb"
  },
+ "yoga_encyclopedia_rules": 306,
+ "yoga_encyclopedia_payload_bytes": 315871,
  "includes": [
   "0001 knowledge-base extension (GDKBX)",
-  "0002 yoga timeline, chart evidence, prediction journal (GDYT)"
+  "0002 yoga timeline, chart evidence, prediction journal (GDYT)",
+  "0003 encyclopedia yoga engine (GDYE); Yoga Library page removed from navigation"
  ],
  "patches": [
   {
@@ -71,9 +75,39 @@
    "anchor_preview": "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${s"
   },
   {
-   "patch": "yoga timeline above the detected yogas",
+   "patch": "yoga timeline above the detected yogas; encyclopedia panel = automatic detection (GDYE), old panel as fallback",
    "anchor_sha1": "5d3c5b5066b3",
    "anchor_preview": "$('yogas').innerHTML = core + encyclopediaYogaPanel(ch);"
+  },
+  {
+   "patch": "core-yoga note points to the new encyclopedia detection",
+   "anchor_sha1": "1a4472cf7cde",
+   "anchor_preview": "This is separate from the encyclopedia scan below, which checks supported formation patter"
+  },
+  {
+   "patch": "Yoga Library removed from the section navigation (user request; data and painter kept)",
+   "anchor_sha1": "fb7fcf21dcca",
+   "anchor_preview": "['s-calib', 'Calibration', null], ['s-yogas-lib', 'Yoga library', null], "
+  },
+  {
+   "patch": "Yoga Library removed from the page map (user request)",
+   "anchor_sha1": "24c660f3e972",
+   "anchor_preview": "        { id: 's-yogas-lib', label: 'Classical Yoga Reference Library', subs: [] },\n"
+  },
+  {
+   "patch": "Yoga Library section marked removed (hidden; markup kept so --revert is trivial)",
+   "anchor_sha1": "22c76b55ced2",
+   "anchor_preview": "<section data-tab=\"predictions\" id=\"s-yogas-lib\">"
+  },
+  {
+   "patch": "Yoga Library listed in the app's own hidden-section list (no chip, no route)",
+   "anchor_sha1": "597b90f1f88b",
+   "anchor_preview": "window.MF_HIDDEN_SECTIONS = [];"
+  },
+  {
+   "patch": "stop repainting the hidden Yoga Library on every tick",
+   "anchor_sha1": "098ee580f835",
+   "anchor_preview": "      if (typeof yogasLibUI === 'function') yogasLibUI();\n      if (typeof renderTransitSt"
   },
   {
    "patch": "mount point for chart evidence + journal in the Ask tab",
