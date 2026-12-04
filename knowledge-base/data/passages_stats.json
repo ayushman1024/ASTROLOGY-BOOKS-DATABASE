@@ -1,0 +1,3760 @@
+{
+ "generated_by": "knowledge-base/pipeline/segment.py",
+ "docs": {
+  "12-houses-of-zodiac-from-bphs-html-4f7136ab": {
+   "path": "#Articles/12-houses-of-zodiac-from-bphs.html.pdf",
+   "source_key": null,
+   "passages": 46,
+   "verse_passages": 27,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 7,
+    "general": 3,
+    "house": 6,
+    "house-lord": 3,
+    "karakatva": 1,
+    "longevity": 4,
+    "planet-nature": 12,
+    "remedy": 4,
+    "strength": 2,
+    "yoga": 4
+   }
+  },
+  "12reading-remedy-3e6622f3": {
+   "path": "#Articles/12Reading Remedy.pdf",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "remedy": 2,
+    "yoga": 1
+   }
+  },
+  "1st-house-express-star-teller-e4bf83b5": {
+   "path": "#Articles/1st house_express star teller.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "4-step-theory-901a6432": {
+   "path": "#Articles/4 Step Theory.pdf",
+   "source_key": null,
+   "passages": 4,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 2,
+    "karakatva": 1
+   }
+  },
+  "53-secretsofshastiamsa11bcpbw-53afb56d": {
+   "path": "#Articles/53-SecretsofShastiamsa11BCPBW.pdf",
+   "source_key": null,
+   "passages": 11,
+   "verse_passages": 10,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 2,
+    "female": 1,
+    "longevity": 1,
+    "planet-nature": 4,
+    "yoga": 2
+   }
+  },
+  "74-thesignificanceofbirthnumberinhorosco-e852ffa2": {
+   "path": "#Articles/74-TheSignificanceOfBirthNumberInHoroscopesBW.pdf",
+   "source_key": null,
+   "passages": 18,
+   "verse_passages": 16,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 10,
+    "house": 1,
+    "karakatva": 3,
+    "planet-nature": 2,
+    "remedy": 1,
+    "strength": 1
+   }
+  },
+  "anovelapproachtothediagnosisofcancerthro-6a93bc4e": {
+   "path": "#Articles/ANovelApproachToTheDiagnosisOfCancerThroughMedicalAstrologyBW.pdf",
+   "source_key": null,
+   "passages": 47,
+   "verse_passages": 44,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "dasha": 12,
+    "general": 2,
+    "house": 12,
+    "house-lord": 4,
+    "karakatva": 1,
+    "planet-nature": 7,
+    "remedy": 1,
+    "varga": 7,
+    "yoga": 1
+   }
+  },
+  "advance-use-of-jaimini-char-dasha-by-kn--a0d2e4c4": {
+   "path": "#Articles/Advance Use of Jaimini Char Dasha by KN Rao Sir..pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "anastrobiographicalsketchofdrbvramanbykn-1d0bf451": {
+   "path": "#Articles/AnAstrobiographicalSketchofDrBVRamanByKNRaoPart1BW.pdf",
+   "source_key": null,
+   "passages": 22,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 1,
+    "general": 6,
+    "house": 1,
+    "karakatva": 1,
+    "planet-nature": 4,
+    "prashna": 1,
+    "remedy": 1,
+    "varga": 1,
+    "yoga": 5
+   }
+  },
+  "astrology-kp-system-c065b7b2": {
+   "path": "#Articles/Astrology-KP-System.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 6,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "general": 4,
+    "longevity": 1,
+    "remedy": 1
+   }
+  },
+  "auspiciousyogabyoppaliwalbw-d8927254": {
+   "path": "#Articles/AuspiciousYogaByOPPaliwalBW.pdf",
+   "source_key": null,
+   "passages": 10,
+   "verse_passages": 8,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 3,
+    "varga": 2,
+    "yoga": 5
+   }
+  },
+  "bv-raman-notable-horoscopes-a7641da2": {
+   "path": "#Articles/BV Raman Notable Horoscopes.pdf",
+   "source_key": null,
+   "passages": 40,
+   "verse_passages": 19,
+   "chapters": 2,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 14,
+    "house": 3,
+    "nakshatra": 1,
+    "planet-nature": 4,
+    "strength": 1,
+    "varga": 5,
+    "yoga": 12
+   }
+  },
+  "bhrighu-nadijyotisham-1bw-ef037448": {
+   "path": "#Articles/Bhrighu NadiJyotisham-1BW.pdf",
+   "source_key": null,
+   "passages": 15,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "arudha": 1,
+    "ashtakavarga": 1,
+    "dasha": 2,
+    "general": 1,
+    "house": 3,
+    "house-lord": 1,
+    "planet-nature": 1,
+    "wealth": 2,
+    "yoga": 3
+   }
+  },
+  "bhrighuchakrapadathi-1-9cc6cff3": {
+   "path": "#Articles/BhrighuChakraPadathi-1.pdf",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 10,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 1,
+    "dasha": 2,
+    "house": 7,
+    "longevity": 1,
+    "planet-nature": 1
+   }
+  },
+  "bhrighuchakrapaddathi-3vimshottaridasabw-f1a73571": {
+   "path": "#Articles/BhrighuChakraPaddathi-3VimshottariDasaBW.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 6,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "dasha": 1,
+    "general": 2,
+    "planet-nature": 1,
+    "yoga": 2
+   }
+  },
+  "birth-time-rectification-the-chandra-nav-fb2551c7": {
+   "path": "#Articles/Birth Time Rectification – The Chandra Navamsa Paddathi (System) – Part 1 & 2 – Jyotish – The Divine Science(0).pdf",
+   "source_key": null,
+   "passages": 15,
+   "verse_passages": 1,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 1,
+    "planet-nature": 1,
+    "varga": 10,
+    "yoga": 2
+   }
+  },
+  "birth-time-rectification-the-chandra-nav-07b5c6be": {
+   "path": "#Articles/Birth Time Rectification – The Chandra Navamsa Paddathi (System) – Part 1 & 2 – Jyotish – The Divine Science.pdf",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "varga": 1
+   }
+  },
+  "bringingexcellenceinstudiesbw-cf0aab32": {
+   "path": "#Articles/BringingExcellenceinStudiesBW.pdf",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 6,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "general": 7,
+    "remedy": 1
+   }
+  },
+  "correct-vedicreport-ayushman-4-55-fe7d183c": {
+   "path": "#Articles/CORRECT_VedicReport_AYUSHMAN_4_55.pdf",
+   "source_key": null,
+   "passages": 55,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 3,
+    "aspect": 6,
+    "dasha": 11,
+    "female": 1,
+    "general": 3,
+    "house": 6,
+    "longevity": 1,
+    "prashna": 7,
+    "remedy": 3,
+    "varga": 2,
+    "wealth": 1,
+    "yoga": 11
+   }
+  },
+  "cancellation-of-manglik-dosh-63ab6c4d": {
+   "path": "#Articles/Cancellation of Manglik Dosh.pdf",
+   "source_key": null,
+   "passages": 11,
+   "verse_passages": 10,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "house": 2,
+    "planet-nature": 1,
+    "yoga": 8
+   }
+  },
+  "charadashapart1bw-720aa328": {
+   "path": "#Articles/CharaDashaPart1BW.pdf",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 5,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 5,
+    "general": 2,
+    "karakatva": 2,
+    "longevity": 1,
+    "planet-nature": 1,
+    "yoga": 1
+   }
+  },
+  "d10-dasama-mahatphalam-d6d0254b": {
+   "path": "#Articles/D10 Dasama_mahatphalam.pdf",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 14,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 3,
+    "general": 2,
+    "house": 6,
+    "house-lord": 1,
+    "planet-nature": 3,
+    "yoga": 1
+   }
+  },
+  "dasamsa-loss-and-gain-in-career-f225b61e": {
+   "path": "#Articles/Dasamsa-Loss and Gain in Career.pptx",
+   "source_key": null,
+   "passages": 23,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "dasha": 12,
+    "house": 1,
+    "house-lord": 1,
+    "varga": 1,
+    "yoga": 7
+   }
+  },
+  "dasha-lagna-key-accurate-predictions-d0f82358": {
+   "path": "#Articles/Dasha_lagna_key_accurate_predictions.pdf",
+   "source_key": null,
+   "passages": 35,
+   "verse_passages": 12,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 13,
+    "general": 12,
+    "yoga": 10
+   }
+  },
+  "dashamsha-2-96821cb7": {
+   "path": "#Articles/Dashamsha_2.pdf",
+   "source_key": null,
+   "passages": 8,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "house-lord": 2,
+    "strength": 2,
+    "yoga": 4
+   }
+  },
+  "debilitatedneechaplanetslifesinteresting-97dc0242": {
+   "path": "#Articles/DebilitatedNeechaPlanetsLifesInterestingChallengeBW.pdf",
+   "source_key": null,
+   "passages": 11,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "general": 1,
+    "planet-nature": 3,
+    "strength": 2,
+    "yoga": 4
+   }
+  },
+  "dhanu-vijaya-jyothisha-prakaasham-a85b882b": {
+   "path": "#Articles/Dhanu Vijaya- Jyothisha Prakaasham.pdf",
+   "source_key": null,
+   "passages": 43,
+   "verse_passages": 40,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "general": 28,
+    "house": 1,
+    "house-lord": 3,
+    "longevity": 1,
+    "nakshatra": 1,
+    "planet-nature": 1,
+    "spirituality": 1,
+    "strength": 2,
+    "yoga": 5
+   }
+  },
+  "dharma-karma-rev-4df4e09d": {
+   "path": "#Articles/Dharma_Karma _Rev.pdf",
+   "source_key": null,
+   "passages": 29,
+   "verse_passages": 25,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 2,
+    "house": 12,
+    "house-lord": 1,
+    "planet-nature": 1,
+    "transit": 2,
+    "varga": 1,
+    "yoga": 8
+   }
+  },
+  "divisionalcharts-hank-29d29f31": {
+   "path": "#Articles/DivisionalCharts-hank.pdf",
+   "source_key": null,
+   "passages": 31,
+   "verse_passages": 30,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 12,
+    "general": 10,
+    "house": 4,
+    "planet-nature": 2,
+    "varga": 2,
+    "yoga": 1
+   }
+  },
+  "essence-of-prashna-techniques-7d842645": {
+   "path": "#Articles/Essence_of_Prashna_Techniques.pdf",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 7,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 3,
+    "house": 3,
+    "prashna": 5,
+    "yoga": 1
+   }
+  },
+  "fateandfortunepartiibw-4c0269ae": {
+   "path": "#Articles/FateandFortunePartIIBW.pdf",
+   "source_key": null,
+   "passages": 18,
+   "verse_passages": 16,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "general": 1,
+    "house": 2,
+    "house-lord": 1,
+    "karakatva": 1,
+    "planet-nature": 2,
+    "varga": 2,
+    "wealth": 6,
+    "yoga": 2
+   }
+  },
+  "gandanthacasestudiesbw-3dbf4052": {
+   "path": "#Articles/GandanthaCasestudiesBW.pdf",
+   "source_key": null,
+   "passages": 18,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 3,
+    "dasha": 11,
+    "house": 1,
+    "karakatva": 1,
+    "nakshatra": 1,
+    "transit": 1
+   }
+  },
+  "gossip-and-grahas-56d91846": {
+   "path": "#Articles/Gossip and Grahas.pdf",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "house": 1,
+    "planet-nature": 1
+   }
+  },
+  "graha-yuddha-00b7297d": {
+   "path": "#Articles/Graha_Yuddha.pdf",
+   "source_key": null,
+   "passages": 33,
+   "verse_passages": 30,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 1,
+    "general": 14,
+    "house": 1,
+    "karakatva": 1,
+    "planet-nature": 9,
+    "prashna": 1,
+    "varga": 1,
+    "yoga": 4
+   }
+  },
+  "hora-chart-methods-d49c5b84": {
+   "path": "#Articles/Hora chart methods.pdf",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "varga": 5,
+    "yoga": 3
+   }
+  },
+  "horary-astrology-the-6th-reader-3-cd6c32d7": {
+   "path": "#Articles/Horary Astrology the 6th Reader 3.doc",
+   "source_key": null,
+   "passages": 48,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 4,
+    "dasha": 8,
+    "female": 2,
+    "house-lord": 1,
+    "karakatva": 3,
+    "longevity": 3,
+    "nakshatra": 24,
+    "strength": 1,
+    "wealth": 1,
+    "yoga": 1
+   }
+  },
+  "horoscope-ofsaints-131ca5cb": {
+   "path": "#Articles/Horoscope ofSaints.pdf",
+   "source_key": null,
+   "passages": 6,
+   "verse_passages": 5,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "house": 1,
+    "planet-nature": 2,
+    "yoga": 1
+   }
+  },
+  "jaimini-chara-dasha-in-astrology-6bee9a03": {
+   "path": "#Articles/Jaimini Chara Dasha in Astrology.doc",
+   "source_key": null,
+   "passages": 10,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 6,
+    "house": 2,
+    "karakatva": 1
+   }
+  },
+  "jyotish-and-free-will-sanjay-rath-f663012e": {
+   "path": "#Articles/Jyotish and free will (Sanjay Rath).doc",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 9,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 9,
+    "house": 1,
+    "longevity": 1,
+    "planet-nature": 1,
+    "prashna": 1,
+    "remedy": 1,
+    "varga": 1,
+    "yoga": 1
+   }
+  },
+  "jyotisha-chandrika-jaimini-notes-16184606": {
+   "path": "#Articles/Jyotisha Chandrika  jaimini NOTES.pdf",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 6,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "general": 3,
+    "house": 1,
+    "karakatva": 1,
+    "varga": 2,
+    "yoga": 4
+   }
+  },
+  "k-p-reader-3-predictive-stellar-astro-f1bce416": {
+   "path": "#Articles/K.P reader-3 Predictive-stellar-astro.pdf",
+   "source_key": null,
+   "passages": 222,
+   "verse_passages": 218,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 5,
+    "dasha": 7,
+    "female": 4,
+    "general": 94,
+    "house": 28,
+    "karakatva": 5,
+    "longevity": 4,
+    "nakshatra": 2,
+    "planet-nature": 45,
+    "remedy": 2,
+    "varga": 1,
+    "wealth": 1,
+    "yoga": 24
+   }
+  },
+  "kanadrishibhatnagar-amemoirbyknraobw-1-615fbb91": {
+   "path": "#Articles/KanadRishiBhatnagar-AMemoirByKNRaoBW(1).pdf",
+   "source_key": null,
+   "passages": 34,
+   "verse_passages": 30,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "female": 1,
+    "general": 8,
+    "house": 9,
+    "house-lord": 2,
+    "karakatva": 3,
+    "longevity": 1,
+    "muhurta": 1,
+    "planet-nature": 3,
+    "remedy": 1,
+    "transit": 1,
+    "yoga": 3
+   }
+  },
+  "karmayoga-d557893f": {
+   "path": "#Articles/KarmaYoga.pdf",
+   "source_key": null,
+   "passages": 90,
+   "verse_passages": 0,
+   "chapters": 8,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 2,
+    "general": 9,
+    "planet-nature": 3,
+    "remedy": 1,
+    "yoga": 75
+   }
+  },
+  "lecture-note-on-krishnamurti-paddhati-f764d7a1": {
+   "path": "#Articles/Lecture-Note-on-Krishnamurti-Paddhati.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 4,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "house": 1,
+    "karakatva": 1,
+    "nakshatra": 1,
+    "prashna": 1,
+    "remedy": 1
+   }
+  },
+  "marvel-of-vedic-astrology-blind-chart-an-cc92bea0": {
+   "path": "#Articles/Marvel of Vedic Astrology Blind Chart Analysis.pdf",
+   "source_key": null,
+   "passages": 49,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 11,
+    "dasha": 2,
+    "female": 4,
+    "general": 4,
+    "house": 1,
+    "karakatva": 5,
+    "longevity": 4,
+    "planet-nature": 7,
+    "transit": 8,
+    "yoga": 3
+   }
+  },
+  "neechabhangarajayoga-anewlook-e57cc2fd": {
+   "path": "#Articles/NeechaBhangaRajayoga-ANewLook.pdf",
+   "source_key": null,
+   "passages": 6,
+   "verse_passages": 5,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "yoga": 5
+   }
+  },
+  "notesmarkingsonyogisdestinyandwheeloftim-354009aa": {
+   "path": "#Articles/NotesMarkingsonYogisDestinyAndWheelOfTimePart1BW.pdf",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 1,
+    "house": 2,
+    "karakatva": 1,
+    "planet-nature": 2,
+    "remedy": 1,
+    "varga": 3,
+    "yoga": 3
+   }
+  },
+  "people-s-astrological-magazine-2015q4-65765dda": {
+   "path": "#Articles/People's Astrological Magazine-2015Q4.pdf",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "general": 1,
+    "wealth": 1
+   }
+  },
+  "planet-in-vedic-literature-4e29a25f": {
+   "path": "#Articles/Planet in vedic literature.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "planetary-war-vedic-astrology-dd6e159c": {
+   "path": "#Articles/Planetary War - Vedic Astrology.pdf",
+   "source_key": null,
+   "passages": 6,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "avastha": 1,
+    "general": 1,
+    "planet-nature": 3,
+    "yoga": 1
+   }
+  },
+  "predicting-with-kp-horary-20100324-19313-7782816e": {
+   "path": "#Articles/Predicting with KP Horary-20100324-193133.pdf",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 12,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 7,
+    "house": 2,
+    "karakatva": 1,
+    "prashna": 4
+   }
+  },
+  "raghav-yadviyam-6cd6055b": {
+   "path": "#Articles/Raghav-yadviyam.pdf",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 7,
+    "house": 5,
+    "planet-nature": 2
+   }
+  },
+  "rareyogasofjyotishsangraha-1bw-85ff9760": {
+   "path": "#Articles/RareYogasOfJyotishSangraha-1BW.pdf",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 14,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "house": 6,
+    "house-lord": 2,
+    "planet-nature": 1,
+    "remedy": 1,
+    "varga": 1,
+    "yoga": 4
+   }
+  },
+  "rasi-characteristics-9de66ec4": {
+   "path": "#Articles/Rasi-Characteristics.pdf",
+   "source_key": null,
+   "passages": 47,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "female": 1,
+    "general": 3,
+    "nakshatra": 1,
+    "planet-nature": 12,
+    "remedy": 26,
+    "wealth": 2,
+    "yoga": 1
+   }
+  },
+  "sbh-13-sukra-niti-english-translation-19-2d5b5bf1": {
+   "path": "#Articles/SBH 13 - Sukra Niti English Translation 1924.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "sanketanidhi-79314b1f": {
+   "path": "#Articles/Sanketanidhi.pdf",
+   "source_key": null,
+   "passages": 364,
+   "verse_passages": 362,
+   "chapters": 9,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 36,
+    "avastha": 15,
+    "female": 10,
+    "general": 34,
+    "house": 114,
+    "house-lord": 19,
+    "karakatva": 2,
+    "longevity": 12,
+    "nakshatra": 1,
+    "planet-nature": 35,
+    "prashna": 19,
+    "remedy": 3,
+    "strength": 5,
+    "varga": 30,
+    "wealth": 13,
+    "yoga": 15
+   }
+  },
+  "saptarishisfacebookresearchgrouptechniqu-bfa6abad": {
+   "path": "#Articles/SaptarishisFacebookResearchGroupTechnique2BW.pdf",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "general": 2,
+    "house": 3,
+    "remedy": 1,
+    "yoga": 2
+   }
+  },
+  "saralvastushastra-hindi-7bcd93c1": {
+   "path": "#Articles/SaralVastuShastra-Hindi.pdf",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "general": 2,
+    "planet-nature": 1
+   }
+  },
+  "shastyamsa-d60-932b0910": {
+   "path": "#Articles/Shastyamsa-D60.pdf",
+   "source_key": null,
+   "passages": 6,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 4,
+    "general": 1,
+    "yoga": 1
+   }
+  },
+  "shukra-characterstics-da810b21": {
+   "path": "#Articles/Shukra characterstics.pdf",
+   "source_key": null,
+   "passages": 10,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 2,
+    "planet-nature": 2,
+    "strength": 2,
+    "upagraha": 3,
+    "wealth": 1
+   }
+  },
+  "sign-lord-star-lord-sub-lord-sub-sub-lor-37818ffc": {
+   "path": "#Articles/Sign lord,star lord,sub lord ,sub sub lord.......pdf",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 2,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 2,
+    "karakatva": 3,
+    "nakshatra": 5,
+    "transit": 1
+   }
+  },
+  "significance-of-nakshatras-1371dc98": {
+   "path": "#Articles/Significance-of-nakshatras.pdf",
+   "source_key": null,
+   "passages": 171,
+   "verse_passages": 132,
+   "chapters": 1,
+   "low_quality": 1,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 1,
+    "general": 129,
+    "muhurta": 1,
+    "nakshatra": 20,
+    "planet-nature": 4,
+    "remedy": 7,
+    "spirituality": 1,
+    "strength": 1,
+    "wealth": 1,
+    "yoga": 6
+   }
+  },
+  "sukarnadi-2-2bfd0970": {
+   "path": "#Articles/SukarNadi-2.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 1,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 3,
+    "planet-nature": 1,
+    "varga": 1,
+    "wealth": 2
+   }
+  },
+  "vakri-grahas-dcc8133d": {
+   "path": "#Articles/Vakri_grahas.pdf",
+   "source_key": null,
+   "passages": 5,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 1,
+    "strength": 1,
+    "transit": 1,
+    "yoga": 1
+   }
+  },
+  "vrash-lagn-ka-faladesh-astrology-11c597fe": {
+   "path": "#Articles/Vrash-Lagn-Ka-Faladesh-Astrology.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "vrishabha-vijaya-jyothisha-prakaasham-2849d888": {
+   "path": "#Articles/Vrishabha Vijaya Jyothisha Prakaasham.pdf",
+   "source_key": null,
+   "passages": 29,
+   "verse_passages": 18,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 6,
+    "house": 1,
+    "house-lord": 7,
+    "karakatva": 1,
+    "muhurta": 1,
+    "planet-nature": 3,
+    "prashna": 1,
+    "remedy": 2,
+    "strength": 3,
+    "varga": 1,
+    "yoga": 2
+   }
+  },
+  "western-astrology-planets-in-signs-and-h-043fe832": {
+   "path": "#Articles/Western Astrology - Planets in Signs and Houses.pdf",
+   "source_key": null,
+   "passages": 77,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 4,
+    "female": 2,
+    "general": 3,
+    "house": 39,
+    "longevity": 1,
+    "planet-nature": 23,
+    "remedy": 4,
+    "wealth": 1
+   }
+  },
+  "yashodharmehta-sresearchinastrologybw-10404f0b": {
+   "path": "#Articles/YashodharMehtasResearchinAstrologyBW.pdf",
+   "source_key": null,
+   "passages": 18,
+   "verse_passages": 4,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "female": 1,
+    "general": 1,
+    "house": 2,
+    "house-lord": 2,
+    "planet-nature": 3,
+    "yoga": 8
+   }
+  },
+  "a4-debilitated-planets-great-parashara-e-cfdc7e72": {
+   "path": "#Articles/a4_debilitated_planets_great_parashara_exception_s.pdf",
+   "source_key": null,
+   "passages": 10,
+   "verse_passages": 2,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "house": 1,
+    "planet-nature": 1,
+    "yoga": 7
+   }
+  },
+  "all-copy-404235f4": {
+   "path": "#Articles/all - Copy.pdf",
+   "source_key": null,
+   "passages": 1,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1
+   }
+  },
+  "article-php-f4e95729": {
+   "path": "#Articles/article.php.pdf",
+   "source_key": null,
+   "passages": 5,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 5
+   }
+  },
+  "arudha-pada-8ab0b4f3": {
+   "path": "#Articles/arudha-pada.pdf",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 1,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "general": 1,
+    "yoga": 1
+   }
+  },
+  "aspects-in-vedic-astrology-24154ced": {
+   "path": "#Articles/aspects-in-vedic-astrology.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "asthamangal-prashnam-adef07e7": {
+   "path": "#Articles/asthamangal prashnam.pdf",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 2,
+    "dasha": 1,
+    "house": 2,
+    "prashna": 5,
+    "remedy": 4,
+    "varga": 2
+   }
+  },
+  "drekkanna-e2a8f804": {
+   "path": "#Articles/drekkanna.pdf",
+   "source_key": null,
+   "passages": 43,
+   "verse_passages": 34,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "general": 33,
+    "longevity": 1,
+    "planet-nature": 1,
+    "varga": 4,
+    "yoga": 3
+   }
+  },
+  "foreign-travel-html-24e46839": {
+   "path": "#Articles/foreign-travel.html.pdf",
+   "source_key": null,
+   "passages": 22,
+   "verse_passages": 20,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 7,
+    "general": 1,
+    "house": 5,
+    "house-lord": 1,
+    "planet-nature": 4,
+    "yoga": 3
+   }
+  },
+  "glossary-of-astrology-terms-2014-cunning-12a8a11c": {
+   "path": "#Articles/glossary-of-astrology-terms-2014-cunningham.pdf",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 5,
+    "house": 3,
+    "planet-nature": 1,
+    "remedy": 3,
+    "strength": 1
+   }
+  },
+  "jaimini-astrology-ddaa87b4": {
+   "path": "#Articles/jaimini_astrology.doc",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 7,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 3,
+    "general": 1,
+    "karakatva": 6,
+    "planet-nature": 1,
+    "varga": 1,
+    "yoga": 1
+   }
+  },
+  "jaimini-astrology-7f65cb69": {
+   "path": "#Articles/jaimini_astrology.pdf",
+   "source_key": null,
+   "passages": 19,
+   "verse_passages": 11,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "aspect": 1,
+    "dasha": 1,
+    "house": 1,
+    "karakatva": 7,
+    "planet-nature": 2,
+    "strength": 1,
+    "yoga": 5
+   }
+  },
+  "karmic-astrology-6c7ae62f": {
+   "path": "#Articles/karmic_astrology.pdf",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "general": 1,
+    "house": 3,
+    "longevity": 1,
+    "planet-nature": 6,
+    "remedy": 1
+   }
+  },
+  "kp-system-raghunath-0daa7850": {
+   "path": "#Articles/kp system_raghunath.pdf",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 5,
+    "general": 2,
+    "house": 2,
+    "nakshatra": 4,
+    "strength": 1
+   }
+  },
+  "navamsa-cs-patel-39ed4c11": {
+   "path": "#Articles/navamsa cs patel.pdf",
+   "source_key": null,
+   "passages": 28,
+   "verse_passages": 27,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 9,
+    "house": 8,
+    "nakshatra": 1,
+    "planet-nature": 3,
+    "varga": 4,
+    "yoga": 3
+   }
+  },
+  "new-techniques-of-prediction-6b394043": {
+   "path": "#Articles/new-techniques-of-prediction.pdf",
+   "source_key": null,
+   "passages": 659,
+   "verse_passages": 506,
+   "chapters": 7,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 11,
+    "dasha": 95,
+    "female": 17,
+    "general": 239,
+    "house": 37,
+    "house-lord": 3,
+    "karakatva": 4,
+    "longevity": 7,
+    "nakshatra": 27,
+    "planet-nature": 67,
+    "remedy": 4,
+    "strength": 6,
+    "transit": 11,
+    "varga": 14,
+    "wealth": 1,
+    "yoga": 116
+   }
+  },
+  "nodes-0cecaea1": {
+   "path": "#Articles/nodes.pdf",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 1,
+    "house": 2,
+    "karakatva": 1,
+    "planet-nature": 3,
+    "prashna": 1,
+    "yoga": 2
+   }
+  },
+  "notes-navamsa-pushkar-navamsa-343e284d": {
+   "path": "#Articles/notes_navamsa_pushkar_navamsa.pdf",
+   "source_key": null,
+   "passages": 8,
+   "verse_passages": 5,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "nakshatra": 1,
+    "varga": 4,
+    "yoga": 1
+   }
+  },
+  "parivartana-yoga-b2c65ba9": {
+   "path": "#Articles/parivartana-yoga.pdf",
+   "source_key": null,
+   "passages": 45,
+   "verse_passages": 44,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "general": 6,
+    "house": 2,
+    "karakatva": 3,
+    "planet-nature": 2,
+    "yoga": 31
+   }
+  },
+  "philosophy-astrology-570e0334": {
+   "path": "#Articles/philosophy-astrology.pdf",
+   "source_key": null,
+   "passages": 37,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 23,
+    "house": 3,
+    "karakatva": 1,
+    "longevity": 3,
+    "planet-nature": 3,
+    "remedy": 1,
+    "spirituality": 1,
+    "wealth": 1,
+    "yoga": 1
+   }
+  },
+  "prashna-finding-lost-articles-using-hora-6c621507": {
+   "path": "#Articles/prashna-FINDING LOST ARTICLES USING HORARY ASTROLOGY.doc",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 6,
+    "house": 1,
+    "planet-nature": 1,
+    "prashna": 1
+   }
+  },
+  "prashna-tantra-5aa7029a": {
+   "path": "#Articles/prashna-tantra.pdf",
+   "source_key": null,
+   "passages": 357,
+   "verse_passages": 356,
+   "chapters": 4,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 19,
+    "female": 3,
+    "general": 34,
+    "house": 140,
+    "house-lord": 64,
+    "karakatva": 6,
+    "longevity": 1,
+    "planet-nature": 42,
+    "prashna": 19,
+    "remedy": 1,
+    "varga": 4,
+    "wealth": 3,
+    "yoga": 21
+   }
+  },
+  "raj-bhanga-315deb1b": {
+   "path": "#Articles/raj-bhanga.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 6,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "karakatva": 1,
+    "varga": 1,
+    "yoga": 5
+   }
+  },
+  "readme-bdda08ac": {
+   "path": "#Articles/readme.md",
+   "source_key": null,
+   "passages": 1,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1
+   }
+  },
+  "role-of-saturn-in-career-and-profession--31935e61": {
+   "path": "#Articles/role-of-saturn-in-career-and-profession.action.pdf",
+   "source_key": null,
+   "passages": 4,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 1,
+    "house": 1,
+    "wealth": 1
+   }
+  },
+  "saptavarga-phala-in-astrology-6ccc2836": {
+   "path": "#Articles/saptavarga-phala-in-astrology.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "sub-sub-table-ae583e92": {
+   "path": "#Articles/sub sub table.pdf",
+   "source_key": null,
+   "passages": 50,
+   "verse_passages": 49,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 50
+   }
+  },
+  "varbrhs-e0a161b8": {
+   "path": "#Articles/varbrhs.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "yogas-1e69b457": {
+   "path": "#Articles/yogas.html",
+   "source_key": null,
+   "passages": 111,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 2,
+    "wealth": 1,
+    "yoga": 108
+   }
+  },
+  "300-important-combinations-4d59d737": {
+   "path": "Books by Authors/BV Raman/300 Important Combinations.pdf",
+   "source_key": "RAMAN-300",
+   "passages": 165,
+   "verse_passages": 151,
+   "chapters": 1,
+   "low_quality": 5,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 5,
+    "longevity": 2,
+    "remedy": 2,
+    "strength": 1,
+    "varga": 1,
+    "wealth": 1,
+    "yoga": 153
+   }
+  },
+  "a-manual-of-hindu-astrology-by-bv-raman-14f0335f": {
+   "path": "Books by Authors/BV Raman/A Manual of Hindu Astrology by BV Raman.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "astrology-for-beginners-bv-raman-3eec4d4d": {
+   "path": "Books by Authors/BV Raman/Astrology for Beginners Bv Raman.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "bhava-and-graha-balas-1996-0053155e": {
+   "path": "Books by Authors/BV Raman/Bhava and Graha Balas 1996.pdf",
+   "source_key": null,
+   "passages": 84,
+   "verse_passages": 28,
+   "chapters": 8,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "dasha": 3,
+    "general": 11,
+    "house": 4,
+    "longevity": 1,
+    "planet-nature": 4,
+    "strength": 48,
+    "varga": 6,
+    "yoga": 7
+   }
+  },
+  "bhavartha-ratnakara-by-b-v-raman-7f8227f2": {
+   "path": "Books by Authors/BV Raman/Bhavartha Ratnakara by B V Raman.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "hindu-vedic-astrology-01-8ae90ab7": {
+   "path": "Books by Authors/BV Raman/Hindu Vedic Astrology 01.pdf",
+   "source_key": null,
+   "passages": 30,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 1,
+    "general": 4,
+    "house-lord": 1,
+    "karakatva": 1,
+    "longevity": 1,
+    "muhurta": 1,
+    "nakshatra": 1,
+    "planet-nature": 9,
+    "remedy": 2,
+    "spirituality": 1,
+    "transit": 1,
+    "yoga": 5
+   }
+  },
+  "how-to-judge-horoscope-1-ea74ed6c": {
+   "path": "Books by Authors/BV Raman/How to judge horoscope  1.pdf",
+   "source_key": null,
+   "passages": 29,
+   "verse_passages": 20,
+   "chapters": 2,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "dasha": 2,
+    "general": 8,
+    "house": 2,
+    "karakatva": 4,
+    "longevity": 1,
+    "planet-nature": 2,
+    "strength": 1,
+    "yoga": 9
+   }
+  },
+  "how-to-judge-horoscope-2-5e0c9015": {
+   "path": "Books by Authors/BV Raman/How to judge horoscope 2.pdf",
+   "source_key": null,
+   "passages": 20,
+   "verse_passages": 10,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "female": 3,
+    "general": 1,
+    "house": 5,
+    "longevity": 1,
+    "planet-nature": 4,
+    "remedy": 1,
+    "varga": 1,
+    "yoga": 3
+   }
+  },
+  "my-experiences-in-astrology-b-v-raman-4a321f09": {
+   "path": "Books by Authors/BV Raman/My Experiences in Astrology B.V Raman.pdf",
+   "source_key": null,
+   "passages": 160,
+   "verse_passages": 2,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 7,
+    "dasha": 12,
+    "female": 3,
+    "general": 23,
+    "house": 13,
+    "house-lord": 7,
+    "karakatva": 5,
+    "longevity": 6,
+    "nakshatra": 2,
+    "planet-nature": 22,
+    "prashna": 2,
+    "remedy": 12,
+    "varga": 3,
+    "yoga": 42
+   }
+  },
+  "scientific-hindu-astrology-34ed6e9a": {
+   "path": "Books by Authors/BV Raman/Scientific-hindu-astrology.pdf",
+   "source_key": null,
+   "passages": 74,
+   "verse_passages": 69,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 12,
+    "general": 28,
+    "house": 3,
+    "longevity": 1,
+    "nakshatra": 1,
+    "planet-nature": 8,
+    "varga": 8,
+    "wealth": 1,
+    "yoga": 12
+   }
+  },
+  "bhrigu-nandi-nadi-rules-01687d51": {
+   "path": "Books by Authors/Bhrigu/Bhrigu Nandi Nadi rules.pdf",
+   "source_key": null,
+   "passages": 19,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "general": 3,
+    "house": 2,
+    "house-lord": 1,
+    "karakatva": 3,
+    "planet-nature": 3,
+    "remedy": 4,
+    "strength": 1,
+    "yoga": 1
+   }
+  },
+  "bhrigu-prashna-nadi-r-g-rao-1bd70139": {
+   "path": "Books by Authors/Bhrigu/Bhrigu Prashna Nadi - R.G. Rao.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "bhrigu-saral-paddhati-bsp-rules-4156589b": {
+   "path": "Books by Authors/Bhrigu/Bhrigu Saral Paddhati (BSP) RULES.pdf",
+   "source_key": null,
+   "passages": 4,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "house": 1,
+    "yoga": 3
+   }
+  },
+  "book-bhrigu-samhita-t-m-rao-36564991": {
+   "path": "Books by Authors/Bhrigu/Book. Bhrigu Samhita T.M.Rao.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "essence-of-nadi-astrology-rao-r-g-2590ac26": {
+   "path": "Books by Authors/Bhrigu/Essence of Nadi Astrology Rao R.G..pdf",
+   "source_key": null,
+   "passages": 227,
+   "verse_passages": 30,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 6,
+    "female": 75,
+    "general": 26,
+    "house": 11,
+    "karakatva": 13,
+    "planet-nature": 57,
+    "remedy": 16,
+    "spirituality": 1,
+    "transit": 6,
+    "wealth": 2,
+    "yoga": 14
+   }
+  },
+  "brighu-nadi-sangraha-30d2699b": {
+   "path": "Books by Authors/Bhrigu/brighu-nadi-sangraha.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "a-manual-of-jaimini-astrology-iranganti--e69b89c9": {
+   "path": "Books by Authors/Jaimini/A Manual of Jaimini Astrology_Iranganti Rangacharya 2009.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "jaiminisutras-1-9c579799": {
+   "path": "Books by Authors/Jaimini/JAIMINISUTRAS (1).pdf",
+   "source_key": null,
+   "passages": 100,
+   "verse_passages": 6,
+   "chapters": 2,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 12,
+    "aspect": 6,
+    "dasha": 15,
+    "female": 4,
+    "general": 3,
+    "house": 2,
+    "longevity": 9,
+    "remedy": 1,
+    "spirituality": 1,
+    "strength": 3,
+    "upagraha": 2,
+    "varga": 19,
+    "yoga": 23
+   }
+  },
+  "jaiminischaradasaspredictions-bb87bc79": {
+   "path": "Books by Authors/Jaimini/JaiminisCharaDasasPredictions.pdf",
+   "source_key": null,
+   "passages": 5,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 2,
+    "general": 1,
+    "yoga": 2
+   }
+  },
+  "sp-jaminicharadasaknraobw1-81147f7f": {
+   "path": "Books by Authors/Jaimini/SP-jaminicharadasaknraoBW1.pdf",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 10,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 6,
+    "general": 3,
+    "karakatva": 2,
+    "planet-nature": 3
+   }
+  },
+  "tamperingwithspecialarudharulesofbphsbw-9e4e72f9": {
+   "path": "Books by Authors/Jaimini/TamperingWithSpecialArudhaRulesOfBPHSBW.pdf",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "arudha": 5,
+    "house": 3,
+    "yoga": 1
+   }
+  },
+  "the-enigma-ofarudha-part1-bphs-ebdb745c": {
+   "path": "Books by Authors/Jaimini/The Enigma OfArudha-Part1-BPHS.pdf",
+   "source_key": null,
+   "passages": 11,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 7,
+    "dasha": 1,
+    "female": 1,
+    "general": 2
+   }
+  },
+  "the-significance-of-jaimni-karakas-6525b034": {
+   "path": "Books by Authors/Jaimini/The Significance of Jaimni Karakas.pdf",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 11,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "karakatva": 7,
+    "planet-nature": 2,
+    "remedy": 1,
+    "varga": 1,
+    "wealth": 1
+   }
+  },
+  "jaimini-maharishis-upadesa-sutras-2bf8a62a": {
+   "path": "Books by Authors/Jaimini/jaimini-maharishis-upadesa-sutras.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "an-insight-about-astrology-and-kp-astrol-cfb19a76": {
+   "path": "Books by Authors/KN rao/An-insight-about-Astrology-and-KP-Astrology.pdf",
+   "source_key": null,
+   "passages": 10,
+   "verse_passages": 3,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 3,
+    "house": 2,
+    "longevity": 1,
+    "remedy": 2,
+    "varga": 1
+   }
+  },
+  "kn-rao-s-astrology-lessons-e924aff0": {
+   "path": "Books by Authors/KN rao/KN-RAO-S-Astrology-Lessons.pdf",
+   "source_key": null,
+   "passages": 239,
+   "verse_passages": 238,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 10,
+    "general": 137,
+    "house": 36,
+    "nakshatra": 4,
+    "planet-nature": 33,
+    "prashna": 1,
+    "remedy": 2,
+    "transit": 1,
+    "varga": 3,
+    "yoga": 11
+   }
+  },
+  "karma-and-rebirth-in-astro-8fe4551c": {
+   "path": "Books by Authors/KN rao/Karma-and-Rebirth-in-Astro.pdf",
+   "source_key": null,
+   "passages": 339,
+   "verse_passages": 325,
+   "chapters": 3,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 7,
+    "dasha": 14,
+    "female": 3,
+    "general": 145,
+    "house": 32,
+    "house-lord": 47,
+    "karakatva": 3,
+    "longevity": 8,
+    "muhurta": 2,
+    "nakshatra": 1,
+    "planet-nature": 47,
+    "remedy": 2,
+    "transit": 2,
+    "varga": 2,
+    "yoga": 23
+   }
+  },
+  "learn-successful-predictive-techniques-o-7799e698": {
+   "path": "Books by Authors/KN rao/Learn Successful Predictive Techniques of Hindu Astrology.pdf",
+   "source_key": null,
+   "passages": 201,
+   "verse_passages": 192,
+   "chapters": 0,
+   "low_quality": 1,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 9,
+    "dasha": 22,
+    "female": 3,
+    "general": 65,
+    "house": 21,
+    "house-lord": 13,
+    "karakatva": 3,
+    "longevity": 2,
+    "planet-nature": 36,
+    "remedy": 2,
+    "spirituality": 1,
+    "transit": 1,
+    "varga": 5,
+    "yoga": 18
+   }
+  },
+  "pac-dares-kn-rao-781f2139": {
+   "path": "Books by Authors/KN rao/PAC DARES kn rao.pdf",
+   "source_key": null,
+   "passages": 239,
+   "verse_passages": 238,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 10,
+    "general": 137,
+    "house": 36,
+    "nakshatra": 4,
+    "planet-nature": 33,
+    "prashna": 1,
+    "remedy": 2,
+    "transit": 1,
+    "varga": 3,
+    "yoga": 11
+   }
+  },
+  "planets-and-education-vol1-singh-kn-rao--0d361b4c": {
+   "path": "Books by Authors/KN rao/Planets_and_Education vol1 Singh-KN.Rao.pdf.pdf",
+   "source_key": null,
+   "passages": 29,
+   "verse_passages": 25,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "dasha": 6,
+    "general": 1,
+    "house": 10,
+    "house-lord": 1,
+    "karakatva": 1,
+    "planet-nature": 2,
+    "remedy": 2,
+    "yoga": 6
+   }
+  },
+  "kupdf-net-kn-rao-astrology-and-timing-of-c0d7a1ba": {
+   "path": "Books by Authors/KN rao/kupdf.net_kn-rao-astrology-and-timing-of-marriage-2008.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "chappanna-or-prasana-sastra-b-suryanarai-0a5885ec": {
+   "path": "Books by Authors/b Suryanarayan rao/Chappanna or Prasana Sastra - B Suryanarain Rao 1946.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "jataka-chandrika-tr-suryanarayana-rao-19-6ae52879": {
+   "path": "Books by Authors/b Suryanarayan rao/Jataka chandrika - Tr Suryanarayana Rao (1900).pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "sarvartha-cintamani-91bfc335": {
+   "path": "Books by Authors/b Suryanarayan rao/Sarvartha-Cintamani.pdf",
+   "source_key": null,
+   "passages": 869,
+   "verse_passages": 687,
+   "chapters": 9,
+   "low_quality": 21,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 33,
+    "dasha": 13,
+    "female": 10,
+    "general": 88,
+    "house": 257,
+    "house-lord": 128,
+    "karakatva": 3,
+    "longevity": 14,
+    "nakshatra": 2,
+    "planet-nature": 138,
+    "prashna": 1,
+    "remedy": 18,
+    "spirituality": 1,
+    "strength": 17,
+    "transit": 1,
+    "upagraha": 1,
+    "varga": 50,
+    "wealth": 25,
+    "yoga": 69
+   }
+  },
+  "bphs-1-678c79ce": {
+   "path": "Classics books/BPHS 1.HTM",
+   "source_key": "BPHS-ALT",
+   "passages": 1609,
+   "verse_passages": 1595,
+   "chapters": 97,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 1,
+    "ashtakavarga": 8,
+    "aspect": 37,
+    "avastha": 12,
+    "dasha": 386,
+    "female": 47,
+    "general": 191,
+    "house": 386,
+    "house-lord": 17,
+    "karakatva": 28,
+    "longevity": 57,
+    "muhurta": 1,
+    "nakshatra": 2,
+    "planet-nature": 103,
+    "prashna": 2,
+    "remedy": 71,
+    "strength": 28,
+    "transit": 5,
+    "upagraha": 2,
+    "varga": 13,
+    "wealth": 31,
+    "yoga": 181
+   }
+  },
+  "bphs-santhanam-vol-1-8ce8b773": {
+   "path": "Classics books/BPHS-Santhanam-Vol-1.pdf",
+   "source_key": null,
+   "passages": 667,
+   "verse_passages": 338,
+   "chapters": 41,
+   "low_quality": 27,
+   "ocr_passages": 1,
+   "subjects": {
+    "arudha": 11,
+    "ashtakavarga": 1,
+    "aspect": 24,
+    "avastha": 22,
+    "dasha": 12,
+    "female": 8,
+    "general": 123,
+    "house": 81,
+    "house-lord": 53,
+    "karakatva": 24,
+    "longevity": 26,
+    "muhurta": 1,
+    "nakshatra": 3,
+    "planet-nature": 33,
+    "prashna": 2,
+    "remedy": 7,
+    "strength": 19,
+    "transit": 1,
+    "upagraha": 18,
+    "varga": 50,
+    "wealth": 21,
+    "yoga": 127
+   }
+  },
+  "bphs-santhanam-vol-2-5c02fa3d": {
+   "path": "Classics books/BPHS-Santhanam-Vol-2.pdf",
+   "source_key": null,
+   "passages": 628,
+   "verse_passages": 295,
+   "chapters": 45,
+   "low_quality": 42,
+   "ocr_passages": 4,
+   "subjects": {
+    "ashtakavarga": 23,
+    "aspect": 2,
+    "dasha": 299,
+    "female": 39,
+    "general": 83,
+    "house": 11,
+    "house-lord": 6,
+    "longevity": 3,
+    "planet-nature": 34,
+    "prashna": 1,
+    "remedy": 41,
+    "spirituality": 2,
+    "strength": 2,
+    "varga": 24,
+    "wealth": 10,
+    "yoga": 48
+   }
+  },
+  "book-encyclopedia-of-vedic-astro-dasha-s-cf4d1052": {
+   "path": "Classics books/Book. Encyclopedia of vedic astro - dasha systems.pdf",
+   "source_key": "ADAWAL-DASA",
+   "passages": 472,
+   "verse_passages": 159,
+   "chapters": 4,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 2,
+    "avastha": 19,
+    "dasha": 183,
+    "female": 2,
+    "general": 32,
+    "house": 26,
+    "house-lord": 3,
+    "karakatva": 1,
+    "longevity": 15,
+    "nakshatra": 1,
+    "planet-nature": 55,
+    "remedy": 38,
+    "strength": 2,
+    "varga": 7,
+    "wealth": 29,
+    "yoga": 56
+   }
+  },
+  "deva-keralam-a968807a": {
+   "path": "Classics books/Deva-keralam.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "devakeralam-part-2-by-santhanam-chandrak-eac7d4d1": {
+   "path": "Classics books/Devakeralam-part-2-By-Santhanam-Chandrakala-nadi.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "doctrines-of-suka-nadi-1-4962db55": {
+   "path": "Classics books/Doctrines of Suka Nadi(1).pdf",
+   "source_key": "SUKA-NADI",
+   "passages": 664,
+   "verse_passages": 659,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 39,
+    "dasha": 5,
+    "female": 7,
+    "general": 17,
+    "house": 73,
+    "house-lord": 324,
+    "longevity": 13,
+    "planet-nature": 82,
+    "remedy": 2,
+    "strength": 3,
+    "transit": 3,
+    "upagraha": 2,
+    "varga": 5,
+    "wealth": 3,
+    "yoga": 85
+   }
+  },
+  "gayatri-jyotish-094dafe9": {
+   "path": "Classics books/Gayatri Jyotish.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "jaiminisutrascompleteeng-474a777a": {
+   "path": "Classics books/JaiminiSutrasCompleteEng.pdf",
+   "source_key": null,
+   "passages": 89,
+   "verse_passages": 8,
+   "chapters": 2,
+   "low_quality": 1,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 12,
+    "aspect": 6,
+    "dasha": 11,
+    "female": 1,
+    "general": 13,
+    "house": 2,
+    "longevity": 3,
+    "planet-nature": 2,
+    "remedy": 3,
+    "strength": 1,
+    "upagraha": 1,
+    "varga": 15,
+    "yoga": 19
+   }
+  },
+  "jatak-alankaar-sanskrit-714e44ff": {
+   "path": "Classics books/Jatak Alankaar (Sanskrit).pdf",
+   "source_key": null,
+   "passages": 1,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "general": 1
+   }
+  },
+  "jatak-nirnay-1-f747195a": {
+   "path": "Classics books/Jatak Nirnay 1.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "jatak-nirnay-2-a5f94dc7": {
+   "path": "Classics books/Jatak Nirnay 2.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "jataka-alankara-71902091": {
+   "path": "Classics books/Jataka Alankara.doc",
+   "source_key": null,
+   "passages": 102,
+   "verse_passages": 101,
+   "chapters": 7,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 11,
+    "dasha": 1,
+    "female": 2,
+    "general": 17,
+    "house": 24,
+    "house-lord": 20,
+    "longevity": 15,
+    "planet-nature": 5,
+    "remedy": 2,
+    "strength": 1,
+    "wealth": 1,
+    "yoga": 3
+   }
+  },
+  "jataka-parijata-vol-1-1df7aad2": {
+   "path": "Classics books/Jataka-Parijata-Vol-1.pdf",
+   "source_key": "JATAKA-PARIJATA-1",
+   "passages": 91,
+   "verse_passages": 43,
+   "chapters": 5,
+   "low_quality": 2,
+   "ocr_passages": 5,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 3,
+    "general": 8,
+    "house": 10,
+    "longevity": 10,
+    "planet-nature": 22,
+    "strength": 3,
+    "upagraha": 2,
+    "varga": 20,
+    "wealth": 1,
+    "yoga": 11
+   }
+  },
+  "jataka-parijata-vol-2-6756a431": {
+   "path": "Classics books/Jataka-Parijata-Vol-2.pdf",
+   "source_key": "JATAKA-PARIJATA-2",
+   "passages": 54,
+   "verse_passages": 50,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 5,
+   "subjects": {
+    "ashtakavarga": 5,
+    "aspect": 2,
+    "dasha": 1,
+    "general": 5,
+    "house": 6,
+    "house-lord": 1,
+    "planet-nature": 4,
+    "strength": 3,
+    "upagraha": 2,
+    "varga": 5,
+    "wealth": 1,
+    "yoga": 19
+   }
+  },
+  "jataka-parijata-vol-3-55fdcd7b": {
+   "path": "Classics books/Jataka-Parijata-Vol-3.pdf",
+   "source_key": "JATAKA-PARIJATA-3",
+   "passages": 98,
+   "verse_passages": 70,
+   "chapters": 3,
+   "low_quality": 2,
+   "ocr_passages": 3,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 9,
+    "general": 4,
+    "house": 5,
+    "house-lord": 8,
+    "planet-nature": 5,
+    "strength": 4,
+    "upagraha": 1,
+    "varga": 7,
+    "wealth": 36,
+    "yoga": 17
+   }
+  },
+  "kalyana-varmas-saravali-a1a459c3": {
+   "path": "Classics books/Kalyana Varmas Saravali.pdf",
+   "source_key": "SARAVALI",
+   "passages": 1430,
+   "verse_passages": 1407,
+   "chapters": 55,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 17,
+    "aspect": 82,
+    "avastha": 1,
+    "dasha": 74,
+    "female": 58,
+    "general": 117,
+    "house": 201,
+    "house-lord": 2,
+    "karakatva": 4,
+    "longevity": 63,
+    "muhurta": 1,
+    "planet-nature": 389,
+    "prashna": 4,
+    "remedy": 13,
+    "sign-nature": 27,
+    "spirituality": 37,
+    "strength": 16,
+    "upagraha": 1,
+    "varga": 16,
+    "wealth": 38,
+    "yoga": 269
+   }
+  },
+  "lal-kitab-vol-1-1952-e835e7b1": {
+   "path": "Classics books/Lal kitabh/lal-kitab-vol-1-1952.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "lal-kitab-vol-2-1952-c3fb9557": {
+   "path": "Classics books/Lal kitabh/lal-kitab-vol-2-1952.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "lal-kitab-vol-3-1952-d50e276f": {
+   "path": "Classics books/Lal kitabh/lal-kitab-vol-3-1952.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "mantreswara-phaladeeplka-21812fb2": {
+   "path": "Classics books/Mantreswara_Phaladeeplka.pdf",
+   "source_key": "PHALADEEPIKA",
+   "passages": 793,
+   "verse_passages": 743,
+   "chapters": 28,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 55,
+    "aspect": 31,
+    "dasha": 211,
+    "female": 16,
+    "general": 37,
+    "house": 56,
+    "house-lord": 44,
+    "karakatva": 3,
+    "longevity": 57,
+    "nakshatra": 30,
+    "planet-nature": 37,
+    "remedy": 5,
+    "spirituality": 3,
+    "strength": 32,
+    "transit": 6,
+    "upagraha": 32,
+    "varga": 33,
+    "wealth": 8,
+    "yoga": 97
+   }
+  },
+  "prasna-marga-354f7c8a": {
+   "path": "Classics books/PRASNA MARGA.doc",
+   "source_key": "PRASNA-MARGA",
+   "passages": 921,
+   "verse_passages": 904,
+   "chapters": 4,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 24,
+    "ashtakavarga": 2,
+    "aspect": 24,
+    "avastha": 1,
+    "dasha": 13,
+    "female": 10,
+    "general": 343,
+    "house": 96,
+    "house-lord": 29,
+    "karakatva": 16,
+    "longevity": 34,
+    "nakshatra": 22,
+    "planet-nature": 108,
+    "prashna": 36,
+    "remedy": 27,
+    "strength": 3,
+    "transit": 5,
+    "upagraha": 24,
+    "varga": 70,
+    "wealth": 3,
+    "yoga": 31
+   }
+  },
+  "prasna-arudhaphala-fa661e14": {
+   "path": "Classics books/Prasna Arudhaphala.pdf",
+   "source_key": null,
+   "passages": 111,
+   "verse_passages": 0,
+   "chapters": 26,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 24,
+    "female": 13,
+    "general": 9,
+    "house": 7,
+    "longevity": 9,
+    "planet-nature": 10,
+    "prashna": 18,
+    "remedy": 10,
+    "strength": 5,
+    "upagraha": 2,
+    "varga": 1,
+    "wealth": 2,
+    "yoga": 1
+   }
+  },
+  "strijataka-5f56c0c3": {
+   "path": "Classics books/STRIJATAKA.pdf",
+   "source_key": "STRI-JATAKA",
+   "passages": 284,
+   "verse_passages": 250,
+   "chapters": 15,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 2,
+    "female": 40,
+    "general": 142,
+    "house": 21,
+    "house-lord": 10,
+    "karakatva": 1,
+    "muhurta": 1,
+    "nakshatra": 2,
+    "planet-nature": 40,
+    "remedy": 1,
+    "strength": 1,
+    "varga": 6,
+    "wealth": 1,
+    "yoga": 15
+   }
+  },
+  "samhita-skanda-by-sadananda-4bf1618f": {
+   "path": "Classics books/Samhita Skanda by Sadananda.doc",
+   "source_key": null,
+   "passages": 102,
+   "verse_passages": 101,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 15,
+    "female": 3,
+    "general": 6,
+    "house": 44,
+    "house-lord": 3,
+    "longevity": 1,
+    "planet-nature": 24,
+    "strength": 3,
+    "varga": 1,
+    "yoga": 2
+   }
+  },
+  "sanketanidhi-60d250dc": {
+   "path": "Classics books/Sanketanidhi.doc",
+   "source_key": "SANKETANIDHI",
+   "passages": 345,
+   "verse_passages": 344,
+   "chapters": 8,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 34,
+    "avastha": 15,
+    "female": 8,
+    "general": 29,
+    "house": 114,
+    "house-lord": 17,
+    "karakatva": 2,
+    "longevity": 12,
+    "nakshatra": 1,
+    "planet-nature": 33,
+    "prashna": 19,
+    "remedy": 3,
+    "strength": 5,
+    "varga": 27,
+    "wealth": 11,
+    "yoga": 14
+   }
+  },
+  "sarvartha-chintamani-jn-bhasin-compresse-639342a0": {
+   "path": "Classics books/Sarvartha-Chintamani-JN-Bhasin_compressed.pdf",
+   "source_key": "SARVARTHA-CHINTAMANI",
+   "passages": 869,
+   "verse_passages": 687,
+   "chapters": 9,
+   "low_quality": 21,
+   "ocr_passages": 1,
+   "subjects": {
+    "aspect": 33,
+    "dasha": 13,
+    "female": 10,
+    "general": 88,
+    "house": 257,
+    "house-lord": 128,
+    "karakatva": 3,
+    "longevity": 14,
+    "nakshatra": 2,
+    "planet-nature": 138,
+    "prashna": 1,
+    "remedy": 18,
+    "spirituality": 1,
+    "strength": 17,
+    "transit": 1,
+    "upagraha": 1,
+    "varga": 50,
+    "wealth": 25,
+    "yoga": 69
+   }
+  },
+  "satya-jataka-13b0fa2c": {
+   "path": "Classics books/Satya Jataka.pdf",
+   "source_key": "SATYA-JATAKA",
+   "passages": 64,
+   "verse_passages": 61,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 1,
+    "general": 13,
+    "house": 12,
+    "karakatva": 1,
+    "longevity": 3,
+    "planet-nature": 27,
+    "strength": 1,
+    "varga": 2,
+    "yoga": 3
+   }
+  },
+  "introduction-siromani-8d2b4721": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Introduction siromani.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "yoga": 2
+   }
+  },
+  "review-of-632fbe49": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Review_of.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "planet-nature": 2
+   }
+  },
+  "siddhanta-shiromani-ch-1-translated-8adea619": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 1 Translated.doc",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "muhurta": 1,
+    "planet-nature": 4,
+    "yoga": 7
+   }
+  },
+  "siddhanta-shiromani-ch-12-translated-cc1aca45": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 12 Translated.doc",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "planet-nature": 4,
+    "spirituality": 1,
+    "yoga": 1
+   }
+  },
+  "siddhanta-shiromani-ch-13-translated-93dbe1d5": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 13 Translated.doc",
+   "source_key": null,
+   "passages": 5,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "house": 2,
+    "planet-nature": 1,
+    "spirituality": 1,
+    "yoga": 1
+   }
+  },
+  "siddhanta-shiromani-ch-14-translated-5c38e619": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 14 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "house": 1,
+    "planet-nature": 1
+   }
+  },
+  "siddhanta-shiromani-ch-15-translated-8b95988c": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 15 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "house": 1,
+    "planet-nature": 2
+   }
+  },
+  "siddhanta-shiromani-ch-16-translated-cf7a8a55": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 16 Translated.doc",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 2
+   }
+  },
+  "siddhanta-shiromani-ch-17-translated-23f537f0": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 17 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "house": 1,
+    "planet-nature": 1
+   }
+  },
+  "siddhanta-shiromani-ch-18-translated-75b1d227": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 18 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1,
+    "house": 2
+   }
+  },
+  "siddhanta-shiromani-ch-19-translated-34fc308d": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 19 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 3
+   }
+  },
+  "siddhanta-shiromani-ch-2-translated-9a0ff5b6": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 2 Translated.doc",
+   "source_key": null,
+   "passages": 5,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "yoga": 5
+   }
+  },
+  "siddhanta-shiromani-ch-3-translated-b4b5beb9": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 3 Translated.doc",
+   "source_key": null,
+   "passages": 14,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "planet-nature": 1,
+    "yoga": 11
+   }
+  },
+  "siddhanta-shiromani-ch-4-translated-ae5c036d": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 4 Translated.doc",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "yoga": 2
+   }
+  },
+  "siddhanta-shiromani-ch-5-translated-1553a2cc": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 5 Translated.doc",
+   "source_key": null,
+   "passages": 13,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "yoga": 13
+   }
+  },
+  "siddhanta-shiromani-ch-6-translated-071910e1": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 6 Translated.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 2,
+    "yoga": 1
+   }
+  },
+  "siddhanta-shiromani-ch-7-translated-362bfd44": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta Shiromani Ch 7 Translated.doc",
+   "source_key": null,
+   "passages": 4,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 2,
+    "yoga": 2
+   }
+  },
+  "siddhanta-shiromani-ch-10-translated-58ec49ae": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta_Shiromani_Ch_10_Translated.doc",
+   "source_key": null,
+   "passages": 18,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "house": 2,
+    "karakatva": 1,
+    "planet-nature": 10,
+    "yoga": 3
+   }
+  },
+  "siddhanta-shiromani-ch-11-translated-dbd84a99": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta_Shiromani_Ch_11_Translated.doc",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 2
+   }
+  },
+  "siddhanta-shiromani-ch-8-translated1-366fc14e": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta_Shiromani_Ch_8_Translated1.doc",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 1,
+    "yoga": 11
+   }
+  },
+  "siddhanta-shiromani-ch-9-translated-7b4bdd05": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/Siddhanta_Shiromani_Ch_9_Translated.doc",
+   "source_key": null,
+   "passages": 11,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 1,
+    "yoga": 10
+   }
+  },
+  "foreword-to-snrya-siddhanta-a1942848": {
+   "path": "Classics books/Siddhanta Shiromani - by Bhaktisidhanta Sarasvati/foreword to Snrya siddhanta.doc",
+   "source_key": null,
+   "passages": 3,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "planet-nature": 3
+   }
+  },
+  "sugam-jyotish-a29d1a35": {
+   "path": "Classics books/Sugam Jyotish.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "uttara-kalamrita-kalidas-5583f68a": {
+   "path": "Classics books/Uttara-kalamrita-kalidas.pdf",
+   "source_key": "UTTARA-KALAMRITA",
+   "passages": 191,
+   "verse_passages": 187,
+   "chapters": 2,
+   "low_quality": 2,
+   "ocr_passages": 1,
+   "subjects": {
+    "arudha": 1,
+    "aspect": 5,
+    "dasha": 15,
+    "female": 13,
+    "general": 50,
+    "house": 20,
+    "house-lord": 6,
+    "karakatva": 3,
+    "longevity": 9,
+    "nakshatra": 7,
+    "planet-nature": 23,
+    "prashna": 3,
+    "remedy": 6,
+    "strength": 3,
+    "upagraha": 1,
+    "varga": 5,
+    "wealth": 3,
+    "yoga": 18
+   }
+  },
+  "vedic-astrology-and-predictions-da6a44e3": {
+   "path": "Classics books/Vedic Astrology And Predictions.pdf",
+   "source_key": null,
+   "passages": 1,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 1
+   }
+  },
+  "brihat-jataka-dcb2aa5c": {
+   "path": "Classics books/brihat Jataka.doc",
+   "source_key": "BRIHAT-JATAKA",
+   "passages": 402,
+   "verse_passages": 392,
+   "chapters": 26,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 8,
+    "aspect": 30,
+    "dasha": 22,
+    "female": 12,
+    "general": 53,
+    "house": 60,
+    "house-lord": 1,
+    "karakatva": 2,
+    "longevity": 29,
+    "planet-nature": 79,
+    "spirituality": 2,
+    "varga": 71,
+    "wealth": 16,
+    "yoga": 17
+   }
+  },
+  "brihatsamhita-730436b8": {
+   "path": "Classics books/brihatsamhita.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "the-brihat-jataka-of-varaha-mihira-23284ff7": {
+   "path": "Classics books/the_brihat_jataka_of_varaha_mihira.pdf",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "general": 1,
+    "prashna": 1
+   }
+  },
+  "i-timing-of-eventscrux-of-vedic-astrolog-1af4219d": {
+   "path": "Good books/(I)Timing-of-EventsCrux-of-Vedic-Astrology-1 .pdf",
+   "source_key": null,
+   "passages": 110,
+   "verse_passages": 18,
+   "chapters": 8,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "arudha": 7,
+    "aspect": 3,
+    "dasha": 28,
+    "general": 2,
+    "house": 6,
+    "karakatva": 1,
+    "longevity": 4,
+    "planet-nature": 2,
+    "remedy": 5,
+    "varga": 10,
+    "wealth": 1,
+    "yoga": 41
+   }
+  },
+  "ii-timing-of-events-crux-of-vedic-astrol-da450fe8": {
+   "path": "Good books/(II)Timing of Events-Crux-of-Vedic-Astrology-Timing-of-Events.pdf",
+   "source_key": null,
+   "passages": 46,
+   "verse_passages": 17,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "arudha": 2,
+    "dasha": 15,
+    "general": 11,
+    "house": 2,
+    "karakatva": 1,
+    "planet-nature": 2,
+    "varga": 4,
+    "yoga": 9
+   }
+  },
+  "book-prasana-a-contemporary-treatise-734d6ba0": {
+   "path": "Good books/Book. Prasana A Contemporary Treatise.pdf",
+   "source_key": null,
+   "passages": 123,
+   "verse_passages": 9,
+   "chapters": 10,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 4,
+    "dasha": 67,
+    "general": 12,
+    "house": 2,
+    "karakatva": 17,
+    "longevity": 2,
+    "nakshatra": 2,
+    "planet-nature": 1,
+    "prashna": 15,
+    "remedy": 1
+   }
+  },
+  "parashari-conditional-dasha-8b6d3d71": {
+   "path": "Good books/Parashari Conditional dasha.pdf",
+   "source_key": null,
+   "passages": 38,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 25,
+    "general": 1,
+    "yoga": 12
+   }
+  },
+  "predictive-jyotish-by-m-n-kedaar-1cc2175b": {
+   "path": "Good books/Predictive Jyotish by m-n-kedaar.pdf",
+   "source_key": null,
+   "passages": 73,
+   "verse_passages": 27,
+   "chapters": 14,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 4,
+    "avastha": 1,
+    "dasha": 5,
+    "general": 17,
+    "house": 7,
+    "house-lord": 1,
+    "karakatva": 1,
+    "nakshatra": 1,
+    "planet-nature": 6,
+    "remedy": 1,
+    "varga": 1,
+    "yoga": 28
+   }
+  },
+  "vedic-astro-textbook-a26adbd9": {
+   "path": "Good books/vedic_astro_textbook.pdf",
+   "source_key": null,
+   "passages": 42,
+   "verse_passages": 40,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 4,
+   "subjects": {
+    "ashtakavarga": 1,
+    "aspect": 1,
+    "dasha": 11,
+    "general": 3,
+    "longevity": 1,
+    "planet-nature": 1,
+    "upagraha": 1,
+    "varga": 2,
+    "yoga": 21
+   }
+  },
+  "vimsottari-and-udu-dasas-846f46a3": {
+   "path": "Good books/vimsottari-and-udu-dasas.pdf",
+   "source_key": null,
+   "passages": 274,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 14,
+   "ocr_passages": 1,
+   "subjects": {
+    "arudha": 2,
+    "aspect": 3,
+    "dasha": 183,
+    "general": 1,
+    "house": 2,
+    "house-lord": 2,
+    "longevity": 1,
+    "nakshatra": 1,
+    "planet-nature": 2,
+    "remedy": 1,
+    "spirituality": 1,
+    "transit": 1,
+    "upagraha": 1,
+    "varga": 1,
+    "yoga": 72
+   }
+  },
+  "bhartiya-jyotish-77cd789c": {
+   "path": "Good books/भारतीय ज्योतिष bhartiya jyotish.pdf",
+   "source_key": null,
+   "passages": 28,
+   "verse_passages": 1,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 28,
+   "subjects": {
+    "general": 6,
+    "house": 2,
+    "planet-nature": 5,
+    "yoga": 15
+   }
+  },
+  "bhrigu-nandi-nadi-bc5ed78e": {
+   "path": "Nadi jyotish/Bhrigu Nandi Nadi.pdf",
+   "source_key": null,
+   "passages": 48,
+   "verse_passages": 1,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 7,
+    "female": 7,
+    "house": 5,
+    "karakatva": 1,
+    "planet-nature": 11,
+    "remedy": 4,
+    "spirituality": 2,
+    "transit": 5,
+    "yoga": 6
+   }
+  },
+  "core-of-nadi-astrology-09949819": {
+   "path": "Nadi jyotish/Core of nadi astrology.pdf",
+   "source_key": null,
+   "passages": 253,
+   "verse_passages": 247,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 78,
+    "female": 30,
+    "general": 6,
+    "house": 1,
+    "planet-nature": 115,
+    "remedy": 4,
+    "transit": 1,
+    "varga": 2,
+    "wealth": 3,
+    "yoga": 13
+   }
+  },
+  "d-12-padmachakra-3ff82d4e": {
+   "path": "Nadi jyotish/D-12 PadmaChakra.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 5,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "general": 3,
+    "house": 1,
+    "varga": 2
+   }
+  },
+  "jataka-tattvam-kadalangudi-3ed756d1": {
+   "path": "Nadi jyotish/Jataka tattvam - Kadalangudi.pdf",
+   "source_key": null,
+   "passages": 167,
+   "verse_passages": 144,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 31,
+    "dasha": 1,
+    "female": 15,
+    "general": 7,
+    "house": 17,
+    "house-lord": 28,
+    "longevity": 17,
+    "planet-nature": 5,
+    "remedy": 4,
+    "spirituality": 1,
+    "strength": 1,
+    "upagraha": 2,
+    "varga": 5,
+    "wealth": 7,
+    "yoga": 26
+   }
+  },
+  "k-p-reader-2-fundamental-principles-of-a-707a7c24": {
+   "path": "Nadi jyotish/K.P reader-2-fundamental-principles-of-astro.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "applications-of-cuspal-interlinks-part-1-acc205b0": {
+   "path": "Nadi jyotish/Kcil/Applications of Cuspal Interlinks Part 1 Baskaran.pdf",
+   "source_key": null,
+   "passages": 52,
+   "verse_passages": 46,
+   "chapters": 1,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "dasha": 11,
+    "general": 19,
+    "house": 5,
+    "karakatva": 2,
+    "longevity": 4,
+    "planet-nature": 6,
+    "remedy": 1,
+    "transit": 1,
+    "yoga": 3
+   }
+  },
+  "book-key-to-learn-k-p-cuspal-system-s-p--1860979c": {
+   "path": "Nadi jyotish/Kcil/Book. Key to Learn - K.P. cuspal system - S.P. Khullar.pdf",
+   "source_key": null,
+   "passages": 57,
+   "verse_passages": 32,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 7,
+    "general": 10,
+    "house": 4,
+    "karakatva": 2,
+    "nakshatra": 1,
+    "planet-nature": 26,
+    "remedy": 3,
+    "transit": 2,
+    "yoga": 1
+   }
+  },
+  "jyotish-your-true-horoscope-rectificatio-f1379ec4": {
+   "path": "Nadi jyotish/Kcil/Jyotish-your-true-horoscope-rectification-SP-khullar 1.pdf",
+   "source_key": null,
+   "passages": 432,
+   "verse_passages": 155,
+   "chapters": 6,
+   "low_quality": 0,
+   "ocr_passages": 4,
+   "subjects": {
+    "aspect": 2,
+    "dasha": 65,
+    "female": 11,
+    "general": 94,
+    "house": 50,
+    "house-lord": 46,
+    "karakatva": 5,
+    "longevity": 26,
+    "muhurta": 1,
+    "nakshatra": 26,
+    "planet-nature": 29,
+    "prashna": 3,
+    "remedy": 63,
+    "transit": 9,
+    "yoga": 2
+   }
+  },
+  "kalamsa-and-cuspal-interlinks-khullar-7164e52c": {
+   "path": "Nadi jyotish/Kcil/Kalamsa and Cuspal Interlinks _Khullar.pdf",
+   "source_key": null,
+   "passages": 156,
+   "verse_passages": 47,
+   "chapters": 13,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 6,
+    "dasha": 26,
+    "female": 5,
+    "general": 14,
+    "house": 19,
+    "house-lord": 7,
+    "karakatva": 18,
+    "longevity": 5,
+    "nakshatra": 1,
+    "planet-nature": 19,
+    "prashna": 1,
+    "remedy": 7,
+    "strength": 1,
+    "transit": 4,
+    "varga": 6,
+    "wealth": 10,
+    "yoga": 7
+   }
+  },
+  "umang-taneja-prasana-a-contemporary-trea-5f44366e": {
+   "path": "Nadi jyotish/Kcil/Umang taneja_Prasana A Contemporary Treatise.pdf",
+   "source_key": null,
+   "passages": 123,
+   "verse_passages": 9,
+   "chapters": 10,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 4,
+    "dasha": 67,
+    "general": 12,
+    "house": 2,
+    "karakatva": 17,
+    "longevity": 2,
+    "nakshatra": 2,
+    "planet-nature": 1,
+    "prashna": 15,
+    "remedy": 1
+   }
+  },
+  "meena-nadi-part-1-9c400bf6": {
+   "path": "Nadi jyotish/MEENA-NADI-PART-1.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "nadi-astrological-researches-group-ii-cc5a7520": {
+   "path": "Nadi jyotish/NADI ASTROLOGICAL RESEARCHES GROUP-II.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 2,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 1,
+    "nakshatra": 1,
+    "planet-nature": 2,
+    "yoga": 3
+   }
+  },
+  "naadi-jyotish-saptarishi-astr-30d7761d": {
+   "path": "Nadi jyotish/Naadi jyotish saptarishi astr.pdf",
+   "source_key": null,
+   "passages": 12,
+   "verse_passages": 10,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "dasha": 3,
+    "general": 6,
+    "house": 2
+   }
+  },
+  "nadi-easy-method-of-determining-professi-c5e6e459": {
+   "path": "Nadi jyotish/Nadi Easy Method of Determining Profession – Jyotish – The Divine Science.pdf",
+   "source_key": null,
+   "passages": 2,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 1,
+    "general": 1
+   }
+  },
+  "prediction-secrets-naadi-astrology-d0269cb9": {
+   "path": "Nadi jyotish/Prediction secrets naadi astrology.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "roots-of-nadi-satyanarayan-naik-afc33298": {
+   "path": "Nadi jyotish/Roots of Nadi - Satyanarayan Naik.pdf",
+   "source_key": null,
+   "passages": 146,
+   "verse_passages": 113,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 4,
+   "subjects": {
+    "dasha": 20,
+    "general": 36,
+    "house": 7,
+    "karakatva": 4,
+    "longevity": 1,
+    "planet-nature": 43,
+    "remedy": 4,
+    "strength": 2,
+    "transit": 1,
+    "varga": 4,
+    "wealth": 1,
+    "yoga": 23
+   }
+  },
+  "satyajatakam-dhruva-nadi-67f79ac4": {
+   "path": "Nadi jyotish/Satyajatakam Dhruva Nadi.pdf",
+   "source_key": "SATYAJATAKAM",
+   "passages": 369,
+   "verse_passages": 359,
+   "chapters": 5,
+   "low_quality": 1,
+   "ocr_passages": 0,
+   "subjects": {
+    "ashtakavarga": 2,
+    "aspect": 6,
+    "dasha": 10,
+    "female": 5,
+    "general": 63,
+    "house": 47,
+    "house-lord": 51,
+    "karakatva": 4,
+    "longevity": 5,
+    "nakshatra": 2,
+    "planet-nature": 38,
+    "spirituality": 1,
+    "strength": 3,
+    "transit": 1,
+    "varga": 16,
+    "wealth": 11,
+    "yoga": 104
+   }
+  },
+  "sukarnadi-5-fab43315": {
+   "path": "Nadi jyotish/SukarNadi-5.pdf",
+   "source_key": null,
+   "passages": 16,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "aspect": 2,
+    "female": 1,
+    "house-lord": 1,
+    "planet-nature": 6,
+    "wealth": 3,
+    "yoga": 3
+   }
+  },
+  "sukarnadi-6-b7659c89": {
+   "path": "Nadi jyotish/SukarNadi-6.pdf",
+   "source_key": null,
+   "passages": 9,
+   "verse_passages": 2,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "general": 2,
+    "house": 3,
+    "house-lord": 1,
+    "planet-nature": 2,
+    "yoga": 1
+   }
+  },
+  "sukarnadi1-6e9a2bfe": {
+   "path": "Nadi jyotish/SukarNadi1.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "sukranadi-grantha-706409fa": {
+   "path": "Nadi jyotish/SukraNadi-Grantha.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 1,
+   "subjects": {
+    "house-lord": 1,
+    "karakatva": 1,
+    "nakshatra": 1,
+    "planet-nature": 2,
+    "varga": 2
+   }
+  },
+  "bhrigu-nadi-principles-2ae89ba2": {
+   "path": "Nadi jyotish/bhrigu-nadi-principles.pdf",
+   "source_key": null,
+   "passages": 0,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {}
+  },
+  "dwadasamsa-6de66ed0": {
+   "path": "Nadi jyotish/dwadasamsa.pdf",
+   "source_key": null,
+   "passages": 7,
+   "verse_passages": 0,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "dasha": 1,
+    "varga": 3,
+    "yoga": 3
+   }
+  },
+  "naadi-about-chapter-9b0324ff": {
+   "path": "Nadi jyotish/naadi about CHAPTER.pdf",
+   "source_key": null,
+   "passages": 77,
+   "verse_passages": 8,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 0,
+   "subjects": {
+    "female": 4,
+    "general": 43,
+    "house": 2,
+    "longevity": 2,
+    "muhurta": 1,
+    "planet-nature": 12,
+    "prashna": 2,
+    "remedy": 5,
+    "yoga": 6
+   }
+  },
+  "secrets-of-nadi-jyotish-s-ravi-8f0cc833": {
+   "path": "Nadi jyotish/secrets of nadi jyotish s ravi.pdf",
+   "source_key": null,
+   "passages": 108,
+   "verse_passages": 103,
+   "chapters": 0,
+   "low_quality": 0,
+   "ocr_passages": 5,
+   "subjects": {
+    "dasha": 1,
+    "female": 2,
+    "general": 79,
+    "longevity": 1,
+    "nakshatra": 2,
+    "planet-nature": 19,
+    "remedy": 1,
+    "yoga": 3
+   }
+  },
+  "1-naadi-jyotish-jitendra-29194a54": {
+   "path": "Nadi jyotish/नाड़ी ज्योतिष _ भाग 1 Naadi Jyotish Jitendra.pdf",
+   "source_key": null,
+   "passages": 33,
+   "verse_passages": 1,
+   "chapters": 8,
+   "low_quality": 0,
+   "ocr_passages": 2,
+   "subjects": {
+    "general": 5,
+    "house": 2,
+    "planet-nature": 16,
+    "yoga": 10
+   }
+  }
+ },
+ "total_passages": 19302
+}

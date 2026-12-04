@@ -1,0 +1,310 @@
+{
+ "source": "The Complete Encyclopedia of Astrological Yogas.pdf",
+ "pages": 249,
+ "claimed_on_title_page": 3412,
+ "entries_parsed": 998,
+ "distinct_entry_numbers": 925,
+ "duplicate_numbers": [
+  37,
+  100,
+  170,
+  266,
+  304,
+  331,
+  340,
+  406,
+  420,
+  451,
+  505,
+  555,
+  601,
+  652,
+  701,
+  751,
+  781,
+  851,
+  856,
+  871,
+  874,
+  901,
+  906,
+  916,
+  926,
+  936,
+  946,
+  951,
+  955,
+  976,
+  1001,
+  1051,
+  1101,
+  1136,
+  1155,
+  1171,
+  1305,
+  1321,
+  1351,
+  1371,
+  1381,
+  1390,
+  1391,
+  1404,
+  1431,
+  1461,
+  1505,
+  1601,
+  1655,
+  1671,
+  1701,
+  1755,
+  1801,
+  1851,
+  1881,
+  1901,
+  1931,
+  1954,
+  2001,
+  2055,
+  2101,
+  2121,
+  2181,
+  2201,
+  2251,
+  2301,
+  2351,
+  2401,
+  2501,
+  2601,
+  2701,
+  2801,
+  3401
+ ],
+ "range_headings": 207,
+ "numbers_covered_by_range_headings_without_entries": 3832,
+ "by_status": {
+  "formation-stated": 281,
+  "heading-only": 232,
+  "description-without-formation": 251,
+  "name-and-one-line-only": 234
+ },
+ "by_part": {
+  "1": {
+   "formation-stated": 24,
+   "heading-only": 2,
+   "description-without-formation": 5
+  },
+  "2": {
+   "formation-stated": 40,
+   "description-without-formation": 34,
+   "heading-only": 5
+  },
+  "3": {
+   "formation-stated": 41,
+   "description-without-formation": 8,
+   "heading-only": 1
+  },
+  "4": {
+   "formation-stated": 23,
+   "heading-only": 5,
+   "description-without-formation": 86
+  },
+  "5": {
+   "heading-only": 109,
+   "formation-stated": 35,
+   "name-and-one-line-only": 29,
+   "description-without-formation": 2
+  },
+  "6": {
+   "formation-stated": 26,
+   "description-without-formation": 7,
+   "heading-only": 4
+  },
+  "7": {
+   "formation-stated": 26,
+   "description-without-formation": 19,
+   "heading-only": 18,
+   "name-and-one-line-only": 51
+  },
+  "8": {
+   "formation-stated": 25,
+   "description-without-formation": 38,
+   "name-and-one-line-only": 36,
+   "heading-only": 17
+  },
+  "9": {
+   "formation-stated": 30,
+   "heading-only": 23,
+   "name-and-one-line-only": 62,
+   "description-without-formation": 1
+  },
+  "10": {
+   "description-without-formation": 51,
+   "formation-stated": 11,
+   "heading-only": 48,
+   "name-and-one-line-only": 56
+  }
+ },
+ "section_labels": [
+  [
+   "_body",
+   301
+  ],
+  [
+   "Results",
+   281
+  ],
+  [
+   "Formation",
+   276
+  ],
+  [
+   "Special Note",
+   35
+  ],
+  [
+   "Timing",
+   31
+  ],
+  [
+   "Historical Examples",
+   19
+  ],
+  [
+   "Cancellation",
+   15
+  ],
+  [
+   "Career Indications",
+   14
+  ],
+  [
+   "Strength",
+   13
+  ],
+  [
+   "Variants",
+   11
+  ],
+  [
+   "Examples",
+   10
+  ],
+  [
+   "Breakdown",
+   8
+  ],
+  [
+   "Modern Context",
+   8
+  ],
+  [
+   "Timing of Fruition",
+   7
+  ],
+  [
+   "Strength Levels",
+   6
+  ],
+  [
+   "Personality Traits",
+   5
+  ],
+  [
+   "Warning",
+   5
+  ],
+  [
+   "Running Total",
+   4
+  ],
+  [
+   "Key Principles",
+   3
+  ],
+  [
+   "Modern Manifestation",
+   3
+  ],
+  [
+   "Most Dangerous",
+   3
+  ],
+  [
+   "Modern Examples",
+   3
+  ],
+  [
+   "Key Insights",
+   3
+  ],
+  [
+   "Modern Relevance",
+   3
+  ],
+  [
+   "Sub-classifications",
+   2
+  ],
+  [
+   "Important Note",
+   2
+  ],
+  [
+   "Timing Pattern",
+   2
+  ],
+  [
+   "Special Timing",
+   2
+  ],
+  [
+   "Mechanism",
+   2
+  ],
+  [
+   "Verified",
+   2
+  ],
+  [
+   "Remedial Measures",
+   2
+  ],
+  [
+   "WARNING",
+   2
+  ],
+  [
+   "Remedial Principles",
+   2
+  ],
+  [
+   "Modern Interpretation",
+   2
+  ],
+  [
+   "Children",
+   2
+  ],
+  [
+   "Intelligence",
+   2
+  ],
+  [
+   "Imprisonment",
+   2
+  ],
+  [
+   "Disease",
+   2
+  ],
+  [
+   "Principle",
+   2
+  ],
+  [
+   "Additional Requirements",
+   1
+  ]
+ ],
+ "note": "Only entries whose text states formation conditions can be evaluated. Name-only lines and range headings are kept as listed but are not turned into rules."
+}

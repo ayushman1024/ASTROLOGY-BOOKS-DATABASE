@@ -1,0 +1,6359 @@
+{
+ "note": "Same yoga named in more than one source. Records are kept separately; differences in formation wording are NOT merged or resolved.",
+ "yogas": {
+  "yoga:adhi": [
+   {
+    "ruleId": "BPHS-ALT-36-37",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "37",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-37-5",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 37,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-42",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "42",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-43",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "43",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-34",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-33",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "33",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-34-10-11",
+    "source": "Saravali",
+    "chapter": 34,
+    "verse": "10-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-20-21",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "20-21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-2",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-7",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "7",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-92",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "92",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-265",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "265",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:amala": [
+   {
+    "ruleId": "YOGAS-55",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-5-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "5-6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-12",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-19",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-20",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-13",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "13",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:anapha": [
+   {
+    "ruleId": "YOGAS-19",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-37-7-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 37,
+    "verse": "7-10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-6",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-13",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-1",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-2",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-3",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-5",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "5",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-15-19",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "15-19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-3",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-4",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-5",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "5",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-S0-3",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "3",
+    "formationStatus": "no-definition-read"
+   },
+   {
+    "ruleId": "RAMAN-300-1-3",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "3",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-4",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "4",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:ardhachandra": [
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-40",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "40",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-13",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-25",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "25",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:arishta": [
+   {
+    "ruleId": "BPHS-ALT-70-10-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 70,
+    "verse": "10-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-70-37-40",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 70,
+    "verse": "37-40",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-72-11-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 72,
+    "verse": "11-28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-13-6",
+    "source": "Phaladeepika",
+    "chapter": 13,
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-1-1-3",
+    "source": "Jataka Parijata (Vol. 1)",
+    "chapter": 1,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S24-54-58",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§24",
+    "verse": "54-58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S26-3",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§26",
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S27-39",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§27",
+    "verse": "39",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S40-8",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§40",
+    "verse": "8",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SATYA-JATAKA-S0-12",
+    "source": "Satya Jataka",
+    "chapter": "§0",
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-295",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "295",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:bhadra": [
+   {
+    "ruleId": "YOGAS-2",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-2",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-14-15",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "14-15",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-16-18",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "16-18",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-23",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "23",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:bheri": [
+   {
+    "ruleId": "YOGAS-68",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-45",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "45",
+    "formationStatus": "no-definition-read"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:chakra": [
+   {
+    "ruleId": "BPHS-ALT-35-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-41",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "41",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-16",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "16",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-35",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "35",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-35-89-90",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "89-90",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:chamara": [
+   {
+    "ruleId": "YOGAS-70",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-6-45",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 6,
+    "verse": "45",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-11-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "11-12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-62-20",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 62,
+    "verse": "20",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-63-1",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 63,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-63-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 63,
+    "verse": "11",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-63-29",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 63,
+    "verse": "29",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-81-48-50",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 81,
+    "verse": "48-50",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-2-2",
+    "source": "Phaladeepika",
+    "chapter": 2,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-44-56",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "44-56",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-16-8",
+    "source": "Prasna Marga (Part I)",
+    "chapter": 16,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:chandra-mangala": [
+   {
+    "ruleId": "YOGAS-74",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-3-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "10",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-3-31",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "31",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-3-34",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "34",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-3-35-38",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "35-38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-3-41-44",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "41-44",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-25-1",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 25,
+    "verse": "1",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-27-8-9",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 27,
+    "verse": "8-9",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-33-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 33,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-41-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 41,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-43-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 43,
+    "verse": "16-17",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-12-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "12-14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "15",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-17-20",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "17-20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-35-36",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "35-36",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-37-39",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "37-39",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-84",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "84",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-23-27",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "23-27",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-28-30",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "28-30",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-39-42",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "39-42",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-43-45",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "43-45",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-46-48",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "46-48",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-59-60",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "59-60",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-61-64",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "61-64",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-65-68",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "65-68",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-79-2-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 79,
+    "verse": "2-3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-84-3-5",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 84,
+    "verse": "3-5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-84-21-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 84,
+    "verse": "21-22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-6",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "6",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-118-122",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "118-122",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:chapa": [
+   {
+    "ruleId": "BPHS-ALT-35-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-39",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "39",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-24",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "24",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-30",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "30",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:chhatra": [
+   {
+    "ruleId": "BPHS-ALT-35-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-38",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "38",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-44-56",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "44-56",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-23",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "23",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:damini": [
+   {
+    "ruleId": "BPHS-ALT-35-44",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "44",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-51",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "51",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-92",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "92",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:danda": [
+   {
+    "ruleId": "BPHS-ALT-35-13",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-35",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "35",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-40",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "40",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:daridra": [
+   {
+    "ruleId": "PHALADEEPIKA-6-57",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "57",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-68",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "68",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-104",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "104",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:dhana": [
+   {
+    "ruleId": "BPHS-35-20-696",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "20",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-29-704",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "29",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-34-708",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "34",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-42-716",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "42",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-44-717",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "44",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-47-720",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "47",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-49-722",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "49",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-ALT-37-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 37,
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-8",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-27",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "27",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-62",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "62",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-118-122",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "118-122",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-129",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "129",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-139",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "139",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:durudhara": [
+   {
+    "ruleId": "PHALADEEPIKA-6-7",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-4",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "4",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:gada": [
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-23",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "23",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-13",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-32",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "32",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:gajakesari": [
+   {
+    "ruleId": "YOGAS-11",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-3-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "3-4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-1",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "1",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-7",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "7",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-52",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "52",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-67",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "67",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-118-122",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "118-122",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-162",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "162",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-212-215",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "212-215",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:gola": [
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-49",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "49",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-46",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "46",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-97",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "97",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:hala": [
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-27",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "27",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-15",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-34",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "34",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:hamsa": [
+   {
+    "ruleId": "YOGAS-3",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-1-2",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "1-2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-13-16",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "13-16",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-3",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-4",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-2",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-11-13",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "11-13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-58",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-19",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "19",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-20",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "20",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:harsha": [
+   {
+    "ruleId": "BPHS-ALT-54-38-39",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 54,
+    "verse": "38-39",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-60-16-18",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 60,
+    "verse": "16-18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-10",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "10",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-57",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "57",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-59",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "59",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-63",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "63",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-69",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "69",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-8-11-13",
+    "source": "Phaladeepika",
+    "chapter": 8,
+    "verse": "11-13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-8-25-27",
+    "source": "Phaladeepika",
+    "chapter": 8,
+    "verse": "25-27",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-8-28-33",
+    "source": "Phaladeepika",
+    "chapter": 8,
+    "verse": "28-33",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-14-5",
+    "source": "Phaladeepika",
+    "chapter": 14,
+    "verse": "5",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-20-15",
+    "source": "Phaladeepika",
+    "chapter": 20,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-21-71",
+    "source": "Phaladeepika",
+    "chapter": 21,
+    "verse": "71",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-16-8",
+    "source": "Saravali",
+    "chapter": 16,
+    "verse": "8",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-48",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "48",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-23-30",
+    "source": "Saravali",
+    "chapter": 23,
+    "verse": "30",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-25-17-18",
+    "source": "Saravali",
+    "chapter": 25,
+    "verse": "17-18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-29-21-22",
+    "source": "Saravali",
+    "chapter": 29,
+    "verse": "21-22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-30-43",
+    "source": "Saravali",
+    "chapter": 30,
+    "verse": "43",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-31-6-9",
+    "source": "Saravali",
+    "chapter": 31,
+    "verse": "6-9",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-31-26-29",
+    "source": "Saravali",
+    "chapter": 31,
+    "verse": "26-29",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-48-42-45",
+    "source": "Saravali",
+    "chapter": 48,
+    "verse": "42-45",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-49-7-8",
+    "source": "Saravali",
+    "chapter": 49,
+    "verse": "7-8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-49-9-10",
+    "source": "Saravali",
+    "chapter": 49,
+    "verse": "9-10",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-51-38-46",
+    "source": "Saravali",
+    "chapter": 51,
+    "verse": "38-46",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-51-83-91",
+    "source": "Saravali",
+    "chapter": 51,
+    "verse": "83-91",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-8-14",
+    "source": "Brihat Jataka",
+    "chapter": 8,
+    "verse": "14",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-23-17",
+    "source": "Brihat Jataka",
+    "chapter": 23,
+    "verse": "17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S17-86-87",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§17",
+    "verse": "86-87",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S17-123",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§17",
+    "verse": "123",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S33-86",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§33",
+    "verse": "86",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S33-97",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§33",
+    "verse": "97",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SANKETANIDHI-4-11",
+    "source": "Sanketanidhi",
+    "chapter": 4,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-2-3",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": 2,
+    "verse": "3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S19-9",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§19",
+    "verse": "9",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S19-27",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§19",
+    "verse": "27",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S35-7",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§35",
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-106",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "106",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-164",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "164",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-296",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "296",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kahala": [
+   {
+    "ruleId": "YOGAS-66",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-9-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "9-10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-32",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "32",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-33",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "33",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-35",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "35",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-36",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "36",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-15",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "15",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kalanidhi": [
+   {
+    "ruleId": "YOGAS-163",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-31-32",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "31-32",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-49",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "49",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kamala": [
+   {
+    "ruleId": "BPHS-ALT-35-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-30",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "30",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-14",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-28",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-89",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "89",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kedara": [
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-46",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "46",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-49",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "49",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-94",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "94",
+    "formationStatus": "no-definition-read"
+   }
+  ],
+  "yoga:kemadruma": [
+   {
+    "ruleId": "PDF-ENTRY-0012",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-33-94-99",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 33,
+    "verse": "94-99",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-7",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-13",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-2",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-7",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-35-47",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "47",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-19",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-3",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-6",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S24-11",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§24",
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S36-1",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§36",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-4",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "4",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kurma": [
+   {
+    "ruleId": "BPHS-ALT-2-5-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 2,
+    "verse": "5-7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-23-24",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "23-24",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S35-1",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§35",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-54",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "54",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kusuma": [
+   {
+    "ruleId": "BPHS-ALT-6-45",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 6,
+    "verse": "45",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-29-30",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "29-30",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-51",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "51",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-52",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "52",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:kuta": [
+   {
+    "ruleId": "BPHS-ALT-35-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-37",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-22",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "22",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:lakshmi": [
+   {
+    "ruleId": "YOGAS-63",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-27-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "27-28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-21",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-24",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "24",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-27",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "27",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:mahabhagya": [
+   {
+    "ruleId": "PHALADEEPIKA-6-14",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-15",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "15",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-25",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "25",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:mala": [
+   {
+    "ruleId": "BPHS-ALT-35-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-21",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "21",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-18",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-41",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "41",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:malavya": [
+   {
+    "ruleId": "YOGAS-4",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-1-2",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "1-2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-17-19",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "17-19",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-2",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-2",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-3-4",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "3-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-58",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-19",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "19",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-20",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "20",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:matsya": [
+   {
+    "ruleId": "BPHS-ALT-36-21-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "21-22",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-53",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "53",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:mridanga": [
+   {
+    "ruleId": "YOGAS-69",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-20-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "20-22",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-3-1",
+    "source": "Sarvartha Chintamani",
+    "chapter": 3,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-14-3",
+    "source": "Sarvartha Chintamani",
+    "chapter": 14,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-46",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "46",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:musala": [
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-19",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "19",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-44-56",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "44-56",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-18",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-44",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "44",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-2",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-11",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "11",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-100",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "100",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:nabhasa": [
+   {
+    "ruleId": "BPHS-35-1_2-685",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "1-2",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-3_6-686",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-35-50-723",
+    "source": "Brihat Parashara Hora Shastra",
+    "chapter": 35,
+    "verse": "50",
+    "formationStatus": null
+   },
+   {
+    "ruleId": "BPHS-ALT-34-45-46",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 34,
+    "verse": "45-46",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-1-2",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "1-2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-18",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "18",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-50",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "50",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-21",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "21",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-1",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "1",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-7",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-8-10",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "8-10",
+    "formationStatus": "yoga-context"
+   },
+   {
+    "ruleId": "SARAVALI-21-20-21",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "20-21",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-52",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "52",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-1",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "1",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-19",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "19",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-90",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "90",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-91",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "91",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-92",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "92",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-97",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "97",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-100",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "100",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:nala": [
+   {
+    "ruleId": "BPHS-ALT-35-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-20",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "20",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-18",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-45",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "45",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-100",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "100",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:neechabhanga": [
+   {
+    "ruleId": "PHALADEEPIKA-7-15",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-26",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "26",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-27",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "27",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-28",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-30",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "30",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-3",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "3",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-4",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "4",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-118-122",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "118-122",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-180",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "180",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:pancha-mahapurusha": [
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-38",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "38",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-38-22",
+    "source": "Saravali",
+    "chapter": 38,
+    "verse": "22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:papakartari": [
+   {
+    "ruleId": "BPHS-ALT-80-42",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 80,
+    "verse": "42",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-11",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:parivartana": [
+   {
+    "ruleId": "BPHS-ALT-7-21-25",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 7,
+    "verse": "21-25",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-27-2-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 27,
+    "verse": "2-4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-45-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 45,
+    "verse": "7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-45-8-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 45,
+    "verse": "8-10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-3-18-19",
+    "source": "Phaladeepika",
+    "chapter": 3,
+    "verse": "18-19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-32",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "32",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-33",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "33",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-34",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-16-7",
+    "source": "Phaladeepika",
+    "chapter": 16,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-5-2-4",
+    "source": "Saravali",
+    "chapter": 5,
+    "verse": "2-4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-4-2",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": 4,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-19",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-22",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S5-1",
+    "source": "Uttara Kalamrita",
+    "chapter": "§5",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-7-34-2",
+    "source": "Sarvartha Chintamani",
+    "chapter": 7,
+    "verse": "34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-13-2",
+    "source": "Sarvartha Chintamani",
+    "chapter": 13,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-13-4",
+    "source": "Sarvartha Chintamani",
+    "chapter": 13,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S39-6",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§39",
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:parvata": [
+   {
+    "ruleId": "YOGAS-162",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-7-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "7-8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-S31-6",
+    "source": "Phaladeepika",
+    "chapter": "§31",
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-3-7",
+    "source": "Phaladeepika",
+    "chapter": 3,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-35",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "35",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-36",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "36",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-14",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "14",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-195",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "195",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:pasha": [
+   {
+    "ruleId": "BPHS-ALT-3-4-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 3,
+    "verse": "4-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-9-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 9,
+    "verse": "3-6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-9-13",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 9,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-12-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 12,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-14-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 14,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-14-5-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 14,
+    "verse": "5-6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-16-23",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 16,
+    "verse": "23",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-16-24-32",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 16,
+    "verse": "24-32",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-17-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 17,
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-18-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 18,
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-20-13-25",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 20,
+    "verse": "13-25",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-21-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 21,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-21-19-21",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 21,
+    "verse": "19-21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-24-145-148",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 24,
+    "verse": "145-148",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-27-37-38",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 27,
+    "verse": "37-38",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-30-1-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 30,
+    "verse": "1-6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-30-7-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 30,
+    "verse": "7-12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-30-19-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 30,
+    "verse": "19-22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-31-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 31,
+    "verse": "10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-33-41-45",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 33,
+    "verse": "41-45",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-33-94-99",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 33,
+    "verse": "94-99",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-45",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "45",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-43-33-40",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 43,
+    "verse": "33-40",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-43-71-73",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 43,
+    "verse": "71-73",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-43-75",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 43,
+    "verse": "75",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-43-78",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 43,
+    "verse": "78",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-44-15-21",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 44,
+    "verse": "15-21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-45-52-63",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 45,
+    "verse": "52-63",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-66-70-72",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 66,
+    "verse": "70-72",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-70-10-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 70,
+    "verse": "10-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-3-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "3-7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-3-13",
+    "source": "Phaladeepika",
+    "chapter": 3,
+    "verse": "13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-9-13",
+    "source": "Phaladeepika",
+    "chapter": 9,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-12-12",
+    "source": "Phaladeepika",
+    "chapter": 12,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-13-12",
+    "source": "Phaladeepika",
+    "chapter": 13,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-15-11",
+    "source": "Phaladeepika",
+    "chapter": 15,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-17-28",
+    "source": "Phaladeepika",
+    "chapter": 17,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-18-17",
+    "source": "Phaladeepika",
+    "chapter": 18,
+    "verse": "17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-20-34",
+    "source": "Phaladeepika",
+    "chapter": 20,
+    "verse": "34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-20-37",
+    "source": "Phaladeepika",
+    "chapter": 20,
+    "verse": "37",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-S53-15",
+    "source": "Phaladeepika",
+    "chapter": "§53",
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-24-39",
+    "source": "Phaladeepika",
+    "chapter": 24,
+    "verse": "39",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-26-41",
+    "source": "Phaladeepika",
+    "chapter": 26,
+    "verse": "41",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-8-32-33",
+    "source": "Saravali",
+    "chapter": 8,
+    "verse": "32-33",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-8-35-41",
+    "source": "Saravali",
+    "chapter": 8,
+    "verse": "35-41",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-10-14-15",
+    "source": "Saravali",
+    "chapter": 10,
+    "verse": "14-15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-10-99",
+    "source": "Saravali",
+    "chapter": 10,
+    "verse": "99",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-5-6",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "5-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-7",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-50",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "50",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-23-88",
+    "source": "Saravali",
+    "chapter": 23,
+    "verse": "88",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-24-22-24",
+    "source": "Saravali",
+    "chapter": 24,
+    "verse": "22-24",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-25-17-18",
+    "source": "Saravali",
+    "chapter": 25,
+    "verse": "17-18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-34-15-20",
+    "source": "Saravali",
+    "chapter": 34,
+    "verse": "15-20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-34-38",
+    "source": "Saravali",
+    "chapter": 34,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-34-41",
+    "source": "Saravali",
+    "chapter": 34,
+    "verse": "41",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-34-50-51",
+    "source": "Saravali",
+    "chapter": 34,
+    "verse": "50-51",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-163",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "163",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-36-28-29",
+    "source": "Saravali",
+    "chapter": 36,
+    "verse": "28-29",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-4",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-10",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-12",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-41-10-14",
+    "source": "Saravali",
+    "chapter": 41,
+    "verse": "10-14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-41-17-18",
+    "source": "Saravali",
+    "chapter": 41,
+    "verse": "17-18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-41-22-24",
+    "source": "Saravali",
+    "chapter": 41,
+    "verse": "22-24",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-41-74",
+    "source": "Saravali",
+    "chapter": 41,
+    "verse": "74",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-42-6-7",
+    "source": "Saravali",
+    "chapter": 42,
+    "verse": "6-7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-43-1-4",
+    "source": "Saravali",
+    "chapter": 43,
+    "verse": "1-4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-45-15-18",
+    "source": "Saravali",
+    "chapter": 45,
+    "verse": "15-18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-46-5",
+    "source": "Saravali",
+    "chapter": 46,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-47-6-7",
+    "source": "Saravali",
+    "chapter": 47,
+    "verse": "6-7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-48-46-49",
+    "source": "Saravali",
+    "chapter": 48,
+    "verse": "46-49",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-49-25",
+    "source": "Saravali",
+    "chapter": 49,
+    "verse": "25",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-53-9-10",
+    "source": "Saravali",
+    "chapter": 53,
+    "verse": "9-10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-1-1-52-53",
+    "source": "Jataka Parijata (Vol. 1)",
+    "chapter": 1,
+    "verse": "52-53",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-1-1-64",
+    "source": "Jataka Parijata (Vol. 1)",
+    "chapter": 1,
+    "verse": "64",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-1-1-100",
+    "source": "Jataka Parijata (Vol. 1)",
+    "chapter": 1,
+    "verse": "100",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-1-S11-2",
+    "source": "Jataka Parijata (Vol. 1)",
+    "chapter": "§11",
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-7-4",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": 7,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-7-67",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": 7,
+    "verse": "67",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S8-79",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§8",
+    "verse": "79",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-1-43",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": 1,
+    "verse": "43",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-4",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-64-55",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "64-55",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S11-1",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§11",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-1-1",
+    "source": "Uttara Kalamrita",
+    "chapter": 1,
+    "verse": "1",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-28",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-31",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "31",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S4-1",
+    "source": "Uttara Kalamrita",
+    "chapter": "§4",
+    "verse": "1",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S5-5-5",
+    "source": "Uttara Kalamrita",
+    "chapter": "§5",
+    "verse": "5-5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-10",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-13-47",
+    "source": "Sarvartha Chintamani",
+    "chapter": 13,
+    "verse": "47",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S17-29",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§17",
+    "verse": "29",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S17-54",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§17",
+    "verse": "54",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S27-17",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§27",
+    "verse": "17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S27-30",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§27",
+    "verse": "30",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S27-45-46",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§27",
+    "verse": "45-46",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S28-19",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§28",
+    "verse": "19",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S31-15",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§31",
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S32-109",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§32",
+    "verse": "109",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S34-91",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§34",
+    "verse": "91",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S36-1",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§36",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-3-13",
+    "source": "Sanketanidhi",
+    "chapter": 3,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-7-12",
+    "source": "Sanketanidhi",
+    "chapter": 7,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-8-4",
+    "source": "Sanketanidhi",
+    "chapter": 8,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S27-6",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§27",
+    "verse": "6",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-92",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "92",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:pushkala": [
+   {
+    "ruleId": "PHALADEEPIKA-6-19",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-20",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-144-145",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "144-145",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-26",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "26",
+    "formationStatus": "no-definition-read"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:raja": [
+   {
+    "ruleId": "BPHS-ALT-24-58",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 24,
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-34-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 34,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-34-23-24",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 34,
+    "verse": "23-24",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-34-33-34",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 34,
+    "verse": "33-34",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-34-41-42",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 34,
+    "verse": "41-42",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-6-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "6-7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-13-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "13-14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-16",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "16",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-19",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-20",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-21",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-24",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "24",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-25",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "25",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-39-41",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 39,
+    "verse": "41",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-41-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 41,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-45-52-63",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 45,
+    "verse": "52-63",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-47-72-77",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 47,
+    "verse": "72-77",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-49-35-37",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 49,
+    "verse": "35-37",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-50-33-34",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 50,
+    "verse": "33-34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-55-30-33",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 55,
+    "verse": "30-33",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-57-8-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 57,
+    "verse": "8-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-57-22-23",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 57,
+    "verse": "22-23",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-59-63-65",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 59,
+    "verse": "63-65",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-79-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 79,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-79-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 79,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-37",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "37",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-9",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "9",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-15",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-7-26",
+    "source": "Phaladeepika",
+    "chapter": 7,
+    "verse": "26",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-13-1",
+    "source": "Phaladeepika",
+    "chapter": 13,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-20-47",
+    "source": "Phaladeepika",
+    "chapter": 20,
+    "verse": "47",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-20-54",
+    "source": "Phaladeepika",
+    "chapter": 20,
+    "verse": "54",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-27-6-7",
+    "source": "Phaladeepika",
+    "chapter": 27,
+    "verse": "6-7",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-53",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "53",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-95",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "95",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-96",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "96",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-164",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "164",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-13",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-39-24",
+    "source": "Saravali",
+    "chapter": 39,
+    "verse": "24",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-58",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-14",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-22",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "22",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-23",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "23",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-S10-64-55",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": "§10",
+    "verse": "64-55",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S3-8",
+    "source": "Uttara Kalamrita",
+    "chapter": "§3",
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S9-86",
+    "source": "Uttara Kalamrita",
+    "chapter": "§9",
+    "verse": "86",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S9-92",
+    "source": "Uttara Kalamrita",
+    "chapter": "§9",
+    "verse": "92",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "UTTARA-KALAMRITA-S9-96",
+    "source": "Uttara Kalamrita",
+    "chapter": "§9",
+    "verse": "96",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-15-4",
+    "source": "Brihat Jataka",
+    "chapter": 15,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-3-49",
+    "source": "Sanketanidhi",
+    "chapter": 3,
+    "verse": "49",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-4-1",
+    "source": "Sanketanidhi",
+    "chapter": 4,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SANKETANIDHI-4-87",
+    "source": "Sanketanidhi",
+    "chapter": 4,
+    "verse": "87",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S20-5",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§20",
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-S0-273",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "273",
+    "formationStatus": "no-definition-read"
+   },
+   {
+    "ruleId": "RAMAN-300-1-7",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "7",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-47",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "47",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-49",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "49",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-62",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "62",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-118-122",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "118-122",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-290",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "290",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-297",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "297",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:rajju": [
+   {
+    "ruleId": "BPHS-ALT-35-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-18",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "18",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-18",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-43",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "43",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-100",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "100",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:ruchaka": [
+   {
+    "ruleId": "YOGAS-1",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-1-2",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "1-2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-3-7",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "3-7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-2",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-2",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-5-7",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "5-7",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-58",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SATYA-JATAKA-S0-14",
+    "source": "Satya Jataka",
+    "chapter": "§0",
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-20",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "20",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-22",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "22",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:samudra": [
+   {
+    "ruleId": "BPHS-ALT-35-15",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-42",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "42",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-16",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "16",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-36",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "36",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:sarala": [
+   {
+    "ruleId": "PHALADEEPIKA-6-57",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "57",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-65",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "65",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-69",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "69",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-106",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "106",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:saraswati": [
+   {
+    "ruleId": "BPHS-ALT-1-5-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 1,
+    "verse": "5-8",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-72-11-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 72,
+    "verse": "11-28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-1-2",
+    "source": "Phaladeepika",
+    "chapter": 1,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-26-27",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "26-27",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S19-33-34",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§19",
+    "verse": "33-34",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S36-1",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§36",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:sarpa": [
+   {
+    "ruleId": "BPHS-ALT-35-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "22",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-18",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-42",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "42",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shakata": [
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-24",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "24",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-14",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-17",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-15",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-30",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "30",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-4",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-12",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "12",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shakti": [
+   {
+    "ruleId": "BPHS-ALT-35-13",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-34",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "34",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-39",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "39",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shankha": [
+   {
+    "ruleId": "YOGAS-67",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 2: Major Raja Yogas (66-350)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-13-14",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "13-14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-8-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "8-12",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-13-16",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "13-16",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-37",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "37",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-32-43",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "32-43",
+    "formationStatus": "no-definition-read"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shara": [
+   {
+    "ruleId": "BPHS-ALT-35-13",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-33",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "33",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-38",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "38",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-52",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "52",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shasha": [
+   {
+    "ruleId": "YOGAS-5",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-1-2",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "1-2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-75-20-22",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 75,
+    "verse": "20-22",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-1",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-4",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-37",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-2",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-37-8-10",
+    "source": "Saravali",
+    "chapter": 37,
+    "verse": "8-10",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-58",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "58",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-1-15",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": 1,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-1-68",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": 1,
+    "verse": "68",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-3-48",
+    "source": "Sarvartha Chintamani",
+    "chapter": 3,
+    "verse": "48",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-16-32",
+    "source": "Prasna Marga (Part I)",
+    "chapter": 16,
+    "verse": "32",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-19",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "19",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-20",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "20",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-243",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "243",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shoola": [
+   {
+    "ruleId": "BPHS-ALT-5-16-20",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 5,
+    "verse": "16-20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-47",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "47",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-6-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "6-11",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-179-180",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "179-180",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-46-181-182",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 46,
+    "verse": "181-182",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-84-8",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 84,
+    "verse": "8",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-84-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 84,
+    "verse": "11",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-84-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 84,
+    "verse": "12",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-26-48",
+    "source": "Phaladeepika",
+    "chapter": 26,
+    "verse": "48",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-5-6",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "5-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-48",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "48",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-3-4-2",
+    "source": "Jataka Parijata (Vol. 3)",
+    "chapter": 4,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-10",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-7-51",
+    "source": "Sarvartha Chintamani",
+    "chapter": 7,
+    "verse": "51",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARVARTHA-CHINTAMANI-14-28",
+    "source": "Sarvartha Chintamani",
+    "chapter": 14,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S31-19-20",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§31",
+    "verse": "19-20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S31-21",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§31",
+    "verse": "21",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S32-78",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§32",
+    "verse": "78",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S33-207-209",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§33",
+    "verse": "207-209",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S33-213",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§33",
+    "verse": "213",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S34-118-779",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§34",
+    "verse": "118-779",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "STRI-JATAKA-S30-16",
+    "source": "Stri Jataka (Female Horoscopy)",
+    "chapter": "§30",
+    "verse": "16",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-6",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "6",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-97",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "97",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-102",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "102",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shrinatha": [
+   {
+    "ruleId": "YOGAS-419",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 4: Dhana Yogas (413-850)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-36-18",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 36,
+    "verse": "18",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-28",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "28",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-30",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "30",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-30",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "30",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:shringataka": [
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-26",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "26",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-2-4",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "2-4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-15",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "15",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-33",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "33",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-4",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:shubhakartari": [
+   {
+    "ruleId": "PHALADEEPIKA-6-8",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-11",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-13",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PRASNA-MARGA-S36-1",
+    "source": "Prasna Marga (Part I)",
+    "chapter": "§36",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SATYA-JATAKA-S0-11",
+    "source": "Satya Jataka",
+    "chapter": "§0",
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   }
+  ],
+  "yoga:sunapha": [
+   {
+    "ruleId": "YOGAS-18",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "BPHS-ALT-37-7-10",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 37,
+    "verse": "7-10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-5",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-6",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-S0-13",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "13",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-1",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-2",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "2",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-3",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-4",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-8-9",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "8-9",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-13-10-11",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "10-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-13-12-14",
+    "source": "Saravali",
+    "chapter": 13,
+    "verse": "12-14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-35-176",
+    "source": "Saravali",
+    "chapter": 35,
+    "verse": "176",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-3",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "3",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-4",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-13-5",
+    "source": "Brihat Jataka",
+    "chapter": 13,
+    "verse": "5",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-2",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "2",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-3",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "3",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-4",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "4",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:ubhayachari": [
+   {
+    "ruleId": "BPHS-ALT-38-1",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-2-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "2-3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-8",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "8",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-11",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-14",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "14",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-14-1",
+    "source": "Saravali",
+    "chapter": 14,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-14-11",
+    "source": "Saravali",
+    "chapter": 14,
+    "verse": "11",
+    "formationStatus": "yoga-named-no-condition"
+   }
+  ],
+  "yoga:vajra": [
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-28",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "28",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-14",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-26",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "26",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vapi": [
+   {
+    "ruleId": "BPHS-ALT-35-12",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "12",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-31",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "31",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-14",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-29",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "29",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-89",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "89",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vasumati": [
+   {
+    "ruleId": "YOGAS-53",
+    "source": "The Complete Encyclopedia of Astrological Yogas",
+    "chapter": "Part 1: Pancha Mahapurusha & Core Maha Yogas (1-65)",
+    "verse": "",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-19",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-20",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "20",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-7",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "7",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:veena": [
+   {
+    "ruleId": "BPHS-ALT-35-3-6",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "3-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-43",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "43",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-5-6",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "5-6",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-52",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "52",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-12-10",
+    "source": "Brihat Jataka",
+    "chapter": 12,
+    "verse": "10",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-91",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "91",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vesi": [
+   {
+    "ruleId": "BPHS-ALT-38-1",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-2-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "2-3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-11",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-S0-14",
+    "source": "Saravali",
+    "chapter": "§0",
+    "verse": "14",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-14-1",
+    "source": "Saravali",
+    "chapter": 14,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-14-2",
+    "source": "Saravali",
+    "chapter": 14,
+    "verse": "2",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-14-3-5",
+    "source": "Saravali",
+    "chapter": 14,
+    "verse": "3-5",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S0-61",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§0",
+    "verse": "61",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BRIHAT-JATAKA-S22-4",
+    "source": "Brihat Jataka",
+    "chapter": "§22",
+    "verse": "4",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-16",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "16",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-18",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "18",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-67",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "67",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vihaga": [
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-25",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "25",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-31",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "31",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vimala": [
+   {
+    "ruleId": "BPHS-ALT-6-17-21",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 6,
+    "verse": "17-21",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-69",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "69",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-106",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "106",
+    "formationStatus": "formation-stated"
+   },
+   {
+    "ruleId": "RAMAN-300-1-300",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "300",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:vosi": [
+   {
+    "ruleId": "BPHS-ALT-38-1",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-2-3",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "2-3",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "BPHS-ALT-38-4",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 38,
+    "verse": "4",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-17",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "17",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:yava": [
+   {
+    "ruleId": "BPHS-ALT-35-9-11",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "9-11",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-29",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "29",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-14",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "14",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-27",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "27",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:yuga": [
+   {
+    "ruleId": "BPHS-ALT-35-16-17",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "16-17",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-48",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "48",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "PHALADEEPIKA-6-38",
+    "source": "Phaladeepika",
+    "chapter": 6,
+    "verse": "38",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-19",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "19",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "SARAVALI-21-47",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "47",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "JATAKA-PARIJATA-2-S1-1",
+    "source": "Jataka Parijata (Vol. 2)",
+    "chapter": "§1",
+    "verse": "1",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "RAMAN-300-1-97",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "97",
+    "formationStatus": "formation-stated"
+   }
+  ],
+  "yoga:yupa": [
+   {
+    "ruleId": "BPHS-ALT-35-13",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "13",
+    "formationStatus": "formation-in-verse"
+   },
+   {
+    "ruleId": "BPHS-ALT-35-32",
+    "source": "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)",
+    "chapter": 35,
+    "verse": "32",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "SARAVALI-21-37",
+    "source": "Saravali",
+    "chapter": 21,
+    "verse": "37",
+    "formationStatus": "yoga-named-no-condition"
+   },
+   {
+    "ruleId": "RAMAN-300-1-88",
+    "source": "Three Hundred Important Combinations",
+    "chapter": "Combination",
+    "verse": "88",
+    "formationStatus": "formation-stated"
+   }
+  ]
+ }
+}
