@@ -27,6 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import DATA, WORK, dump_json  # noqa: E402
 from yoga_compiler import ASTRO, Fail, compile_formation, bullet, norm  # noqa: E402
+import yoga_families  # noqa: E402
 
 FORM_KEY = re.compile(r"^(?:classic\s+|basic\s+)?(?:formation|conditions?)\b", re.I)
 RES_KEY = re.compile(r"^(?:results?|effects?|career indications|personality traits|physical characteristics)\b", re.I)
@@ -147,6 +148,120 @@ def level_of(label):
     return None
 
 
+OVERRIDES = yoga_families.single_overrides()
+
+
+def finish_auto(rec, e, rule, notes):
+    rec["status"] = "auto-detected"
+    rec["c"] = rule
+    rec["tone"] = tone_of(e, rec["results"])
+    rec["formationNotes"] = notes
+    pl, lords = planets_named(rule)
+    rec["planets"], rec["lords"] = pl, lords
+    # D-chart use: does any condition name a varga other than D1?
+    rec["vargas"] = sorted({int(v) for v in re.findall(r'"v": (\d+)', json.dumps(rule)) if int(v) != 1})
+    from yoga_compiler import from_members
+    ms = [("p", x) for x in pl] + [("l", x) for x in lords]
+    subj0 = from_members(ms) if ms else None
+    st = compile_lines(sec(e, STR_KEY), "strength", subj0)
+    for s_ in st:
+        s_["level"] = level_of(s_["label"])
+    rec["strength"] = st
+    rec["cancel"] = compile_lines(sec(e, CAN_KEY), "cancel", subj0)
+
+
+def split_alternatives(line):
+    """'Sun in 2nd in Leo, Sun in 2nd in Aries (different results)' -> two member lines, but only when every
+    comma piece compiles on its own (otherwise the line is one condition)."""
+    t = re.sub(r"\s*\([^)]*\)\s*$", "", line)
+    parts = [x.strip() for x in t.split(",") if x.strip()]
+    if len(parts) > 1 and all(compile_formation([x])[0] for x in parts):
+        return parts
+    return [line]
+
+
+def number_index(src, rules, undetectable):
+    """every number 1..3412 -> the entry that prints it and what the engine can do with it.
+    rows: [from, to, name, page, part, status, ruleIds]; status: rule | none | unreadable | absent."""
+    rid = {}
+    for r in rules:
+        rid.setdefault((r["n"], r.get("nTo")), []).append(r["id"])
+    ust = {(u["n"], u.get("nTo")): u["status"] for u in undetectable}
+    rows, seen = [], set()
+    for e in sorted(src["entries"], key=lambda e: (e["n"], -(e.get("nTo") or e["n"]))):
+        k = (e["n"], e.get("nTo"))
+        st = "rule" if k in rid else {"no-formation-in-book": "none"}.get(ust.get(k), "unreadable")
+        nm = clean_range_name(re.sub(r"\s+", " ", e.get("name") or e["title"]))[:90]
+        rows.append([e["n"], e.get("nTo") or e["n"], nm, e["page"], e["part"], st, rid.get(k, [])])
+        seen.update(range(e["n"], (e.get("nTo") or e["n"]) + 1))
+    miss = sorted(set(range(1, 3413)) - seen)
+    spans = []
+    for x in miss:
+        if spans and spans[-1][1] == x - 1:
+            spans[-1][1] = x
+        else:
+            spans.append([x, x])
+    for a, b in spans:
+        rows.append([a, b, "", None, None, "absent", []])
+    rows.sort(key=lambda r: (r[0], -r[1]))
+    return rows
+
+
+def clean_results(rs):
+    """drop layout residue from a range's result list ('etc.', 'specific wealth types:')."""
+    return [x for x in (rs or []) if not re.fullmatch(r"\W*etc\.?\W*", x.strip(), re.I) and not x.strip().endswith(":")]
+
+
+def clean_range_name(nm):
+    """range headings run on into their description in the PDF layout ('... Yogas Each planet in 2nd ...')."""
+    return re.sub(r"\s+(?:Each|Based on|When|Progressive|Multiple planets|Specific named)\b.*$", "", nm).strip()
+
+
+def expand_members(rules, undetectable, src):
+    """range-variant rules -> one rule per printed line; families -> one rule per printed member."""
+    text = (WORK / "yogas" / "encyclopedia.txt").read_text(encoding="utf-8")
+    out, fam_report = [], []
+    for r in rules:
+        if r["basis"] != "range-variant-lines":
+            out.append(r)
+            continue
+        k = 0
+        for v in r["variants"]:
+            for piece in split_alternatives(v["text"]):
+                c_, _, _ = compile_formation([piece])
+                if not c_:
+                    continue
+                k += 1
+                m = dict(r, id="%s.%d" % (r["id"], k), name="%s: %s" % (clean_range_name(r["name"]), piece), basis="range-member",
+                         c=c_, member=piece, familyText=r["name"], variants=None, formationText=[piece])
+                m["planets"], m["lords"] = planets_named(c_)
+                m["results"] = clean_results(m["results"])
+                out.append(m)
+        fam_report.append({"range": r["id"], "members": k, "basis": "printed lines"})
+    nab = [r for r in out if r["part"] == 3 and not r.get("nTo") and 351 <= r["n"] <= 386 and r["basis"] != "range-member"]
+    byrng = {(u["n"], u.get("nTo")): u for u in undetectable}
+    for F in yoga_families.families(nab):
+        a, b = F["rng"]
+        base = byrng.get((a, b))
+        if base is None:
+            raise ValueError("range entry %d-%d not found among undetectable entries" % (a, b))
+        line = yoga_families.check_quote(text, F["quote"])
+        undetectable.remove(base)
+        for k, (label, tree, note) in enumerate(F["members"], 1):
+            m = {k2: base[k2] for k2 in ("n", "nTo", "part", "partTitle", "page", "group", "results", "timing", "notes")}
+            m.update(id="%s.%d" % (base["id"], k), name="%s — %s" % (clean_range_name(base["name"]), label),
+                     title=base["title"], basis="range-member", member=label, memberNote=note, familyText=line,
+                     formationText=[label])
+            if note and note.startswith("printed result: "):
+                m["results"] = [note[len("printed result: "):]]
+            m["results"] = clean_results(m["results"])
+            e_ = {"n": a, "name": base["name"], "part": base["part"], "sections": {}}
+            finish_auto(m, e_, tree, [])
+            out.append(m)
+        fam_report.append({"range": base["id"], "members": len(F["members"]), "basis": "range pattern"})
+    return out, fam_report
+
+
 def main():
     src = json.loads((WORK / "yogas" / "entries.json").read_text(encoding="utf-8"))
     rules, report_fail = [], Counter()
@@ -155,6 +270,15 @@ def main():
     undetectable = []
     for e in src["entries"]:
         lines, basis, extra_results = formation_of(e)
+        if not lines and not e.get("kind") == "range":
+            # the heading may carry the condition: "Surya-Ashtama Yoga - Sun in 8th", "Surya-Putra Yoga (Sun in 5th)"
+            t = e["title"]
+            cands = ([m.group(1)] if (m := re.search(r"\s[-\u2013\u2014]\s(.+)$", t)) else []) + re.findall(r"\(([^()]*)\)", t)
+            for cnd in cands:
+                if ASTRO.search(cnd) and compile_formation([cnd])[0]:
+                    lines, basis = [cnd], "heading"
+                    extra_results = (extra_results or []) + ([e["inline"]] if e.get("inline") and e["inline"] not in cnd else [])
+                    break
         rid = "ENC-%04d" % e["n"] + (("-%04d" % e["nTo"]) if e.get("nTo") else "")
         gs = [g for g in src["groups"] if g["from"] <= e["n"] <= g["to"] and not (g["from"] == e["n"] and g["to"] == e.get("nTo"))]
         grp = min(gs, key=lambda g: g["to"] - g["from"]) if gs else None
@@ -164,6 +288,15 @@ def main():
                "results": (sec(e, RES_KEY) or []) + extra_results + ([e["inline"]] if e.get("inline") else []),
                "timing": sec(e, TIM_KEY), "formationText": lines,
                "notes": [x for k, v in e["sections"].items() if re.search(r"note|principle|warning", k, re.I) for x in v][:6]}
+        if not e.get("nTo") and e["n"] in OVERRIDES:
+            b_, rule_ = OVERRIDES[e["n"]]
+            rec["basis"] = b_
+            rec["formationText"] = [rule_["all"][0].get("src", "")] if rule_.get("all") else []
+            finish_auto(rec, e, rule_, [])
+            status[rec["status"]] += 1
+            by_part.setdefault(e["part"], Counter())[rec["status"]] += 1
+            rules.append(rec)
+            continue
         if not lines:
             rec["status"] = "no-formation-in-book"
             status[rec["status"]] += 1
@@ -191,29 +324,15 @@ def main():
                 report_fail[re.sub(r"'[^']*'", "'…'", p["why"])] += 1
             undetectable.append(rec)
         else:
-            rec["status"] = "auto-detected"
-            rec["c"] = rule
-            rec["tone"] = tone_of(e, rec["results"])
-            rec["formationNotes"] = notes
-            pl, lords = planets_named(rule)
-            rec["planets"], rec["lords"] = pl, lords
-            # D-chart use: does any condition name a varga other than D1?
-            vs = sorted({int(v) for v in re.findall(r'"v": (\d+)', json.dumps(rule)) if int(v) != 1})
-            rec["vargas"] = vs
-            from yoga_compiler import from_members
-            ms = [("p", x) for x in pl] + [("l", x) for x in lords]
-            subj0 = from_members(ms) if ms else None
-            st = compile_lines(sec(e, STR_KEY), "strength", subj0)
-            for s in st:
-                s["level"] = level_of(s["label"])
-            rec["strength"] = st
-            rec["cancel"] = compile_lines(sec(e, CAN_KEY), "cancel", subj0)
+            finish_auto(rec, e, rule, notes)
         status[rec["status"]] += 1
         by_part.setdefault(e["part"], Counter())[rec["status"]] += 1
         rules.append(rec) if rec["status"] == "auto-detected" else None
+    entries_auto = len(rules)
+    rules, fam_report = expand_members(rules, undetectable, src)
     groups = src["groups"]
     covered = {r["n"] for r in rules}
-    keep = ("id", "n", "nTo", "name", "part", "page", "basis", "c", "tone", "group", "results", "timing", "strength", "cancel",
+    keep = ("id", "n", "nTo", "name", "part", "page", "basis", "c", "tone", "group", "member", "memberNote", "familyText", "results", "timing", "strength", "cancel",
             "formationNotes", "variants", "planets", "lords", "vargas")
     slim = []
     for r in rules:
@@ -223,7 +342,8 @@ def main():
         slim.append(x)
     und = [{"id": u["id"], "n": u["n"], "nTo": u.get("nTo"), "name": u["name"], "part": u["part"], "page": u["page"],
             "status": u["status"], "why": (u.get("problems") or [{}])[0].get("why")} for u in undetectable]
-    out = {"source": src["source"], "claimed": 3412, "entriesInBook": len(src["entries"]), "rules": slim,
+    index = number_index(src, rules, undetectable)
+    out = {"source": src["source"], "claimed": 3412, "index": index, "entriesInBook": len(src["entries"]), "rules": slim,
            "undetectable": und, "reasons": [[re.sub(r"'[^']*'", "'…'", k), v] for k, v in report_fail.most_common(12)]}
     dump_json(WORK / "build" / "yoga_rules.json", out)
     nums_listed = {e["n"] for e in src["entries"]} | {n for g in groups for n in range(g["from"], g["to"] + 1)}
@@ -231,7 +351,13 @@ def main():
            "entries_in_book_text": len(src["entries"]),
            "entry_numbers_with_any_text_or_range": len(nums_listed),
            "numbers_1_3412_never_mentioned": len(set(range(1, 3413)) - nums_listed),
-           "by_status": dict(status), "by_part": {str(k): dict(v) for k, v in sorted(by_part.items())},
+           "by_status": dict(status),
+           "headed_entries_auto_detected": sum(1 for r in rules if r["basis"] != "range-member"),
+           "range_member_rules": sum(1 for r in rules if r["basis"] == "range-member"),
+           "detectable_rules_total": len(rules),
+           "entries_still_undetectable": len(undetectable),
+           "ranges_expanded": fam_report,
+           "ranges_not_expanded_reasons": yoga_families.SKIPPED, "by_part": {str(k): dict(v) for k, v in sorted(by_part.items())},
            "auto_detected_using_divisional_charts": sum(1 for r in rules if r["vargas"]),
            "auto_detected_with_compiled_cancellations": sum(1 for r in rules if any(c["c"] for c in r["cancel"])),
            "auto_detected_with_compiled_strength_upgrades": sum(1 for r in rules if any(c["c"] for c in r["strength"])),

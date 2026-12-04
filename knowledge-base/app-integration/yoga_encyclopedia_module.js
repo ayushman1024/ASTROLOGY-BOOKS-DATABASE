@@ -47,12 +47,12 @@ const ORD = n => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12
 const PL = i => PLF[i] || '?';
 // The book's own groupings: "All benefics (Jupiter, Venus, Mercury, Moon)" (entry 802),
 // "All malefics (Sun, Mars, Saturn, Rahu, Ketu)" (entry 386). "Seven planets" = Sun..Saturn (Nabhasa part).
-const BEN = [4, 5, 3, 1], MAL = [0, 2, 6, 7, 8], SEVEN = [0, 1, 2, 3, 4, 5, 6];
+const BEN = [4, 5, 3, 1], MAL = [0, 2, 6, 7, 8], SEVEN = [0, 1, 2, 3, 4, 5, 6], NINE = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 const VARGAS = [2, 3, 4, 7, 9, 10, 12, 16, 20, 24, 27, 30, 40, 45, 60];
 const KARF = { AK: 'Atmakaraka', AmK: 'Amatyakaraka', BK: 'Bhratrikaraka', MK: 'Matrikaraka', PK: 'Putrakaraka', GK: 'Gnatikaraka', DK: 'Darakaraka' };
 const BOOK = 'The Complete Encyclopedia of Astrological Yogas';
 // node types whose truth depends on where planets stand in the chart being read (D1 or a varga)
-const PLACEMENT = { inH: 1, inS: 1, dig: 1, strong: 1, weak: 1, conj: 1, with: 1, asp: 1, inf: 1, mutasp: 1, rel: 1, exch: 1, afflicted: 1, empty: 1, occ: 1, only: 1, houses: 1, consec: 1, alone: 1, hsign: 1 };
+const PLACEMENT = { inH: 1, inS: 1, dig: 1, strong: 1, weak: 1, conj: 1, with: 1, asp: 1, inf: 1, mutasp: 1, rel: 1, exch: 1, afflicted: 1, empty: 1, occ: 1, cnt: 1, only: 1, houses: 1, consec: 1, alone: 1, hsign: 1 };
 function placementDependent(n) {
   if (!n || typeof n !== 'object') return false;
   if (n.all) return n.all.some(placementDependent);
@@ -119,6 +119,7 @@ function res(C, s) {
   if (s.grp === 'benefic') return { ids: BEN, grp: 1 };
   if (s.grp === 'malefic') return { ids: MAL, grp: 1 };
   if (s.grp === 'seven') return { ids: SEVEN, grp: 1 };
+  if (s.grp === 'nine') return { ids: NINE, grp: 1 };
   return null;
 }
 function quant(R, q, f) {
@@ -143,7 +144,8 @@ function ev(n, C, X) {
     case 'dig': R = res(C, n.s); r = !!R && quant(R, n.q, p => n.d.includes(digKey(C, p))); break;
     case 'strong': R = res(C, n.s); r = !!R && quant(R, n.q, p => isStrong(C, p)); break;
     case 'weak': R = res(C, n.s); r = !!R && quant(R, n.q, p => isWeak(C, p)); break;
-    case 'conj': R = res(C, n.s); r = !!R && new Set(R.ids.map(p => C.sign[p])).size === 1; break;
+    // two house lords that are the same planet (e.g. Mars owning 5th and 10th) are not a "conjunction of lords"
+    case 'conj': R = res(C, n.s); r = !!R && R.ids.length > 1 && new Set(R.ids.map(p => C.sign[p])).size === 1; break;
     case 'with': R = res(C, n.s); B = res(C, n.o);
       r = !!R && !!B && quant(R, 'all', p => { const o = B.ids.filter(x => x !== p); if (!o.length) return false; return (n.q === 'any' || B.any) ? o.some(x => C.sign[x] === C.sign[p]) : o.every(x => C.sign[x] === C.sign[p]); });
       break;
@@ -153,7 +155,7 @@ function ev(n, C, X) {
       if (n.bh) targets = n.bh.map(h => ({ sign: houseSign(C, h, 'lagna'), self: -1 }));
       else { B = res(C, n.b); if (!B) { r = false; break; } targets = B.ids.map(p => ({ sign: C.sign[p], self: p })); }
       const min = n.min || 1;
-      r = targets.length > 0 && targets.every(t => A.ids.filter(a => a !== t.self && aspects(C, a, t.sign)).length >= min);
+      r = targets.length > 0 && targets.every(t => { const k = A.ids.filter(a => a !== t.self && aspects(C, a, t.sign)).length; return k >= min && (n.max == null || k <= n.max); });
       break;
     }
     case 'inf': {
@@ -174,12 +176,19 @@ function ev(n, C, X) {
       break;
     case 'empty': r = SEVEN.filter(p => !(n.from === 'moon' && p === 1)).every(p => !n.h.includes(house(C, p, n.from))); break;
     case 'occ': {
-      let pool = n.grp === 'benefic' ? BEN : n.grp === 'malefic' ? MAL : SEVEN;
+      let pool = n.grp === 'benefic' ? BEN : n.grp === 'malefic' ? MAL : n.grp === 'nine' ? NINE : SEVEN;
       pool = pool.filter(p => !(n.from === 'moon' && p === 1) && !(n.excl || []).includes(p));
       if (n.only) {
         const occ = [0, 1, 2, 3, 4, 5, 6, 7, 8].filter(p => n.h.includes(house(C, p, n.from)));
         r = occ.length >= (n.n || 1) && occ.every(p => pool.includes(p));
-      } else r = pool.filter(p => n.h.includes(house(C, p, n.from))).length >= (n.n || 1);
+      } else { const k = pool.filter(p => n.h.includes(house(C, p, n.from))).length; r = n.eq ? k === n.n : k >= (n.n || 1); }
+      break;
+    }
+    case 'cnt': {   /* how many of n.pl stand in n.h (from Lagna or Moon): min/max planets, min distinct houses, optional dignity of every participant */
+      const part = n.pl.filter(p => n.h.includes(house(C, p, n.from)));
+      const hs = new Set(part.map(p => house(C, p, n.from)));
+      r = part.length >= (n.min || 1) && (n.max == null || part.length <= n.max) && hs.size >= (n.distinctH || 1)
+        && (!n.partDig || part.every(p => n.partDig.includes(digKey(C, p))));
       break;
     }
     case 'only': r = SEVEN.every(p => n.h.includes(house(C, p, n.from || 'lagna'))); break;
@@ -211,13 +220,15 @@ function formingPlanets(n, C, out, neg) {
   const ng = neg || !!n.neg;
   if (n.t === 'and') n.all.forEach(x => formingPlanets(x, C, out, ng));
   else if (n.t === 'or') { const pick = n.any.find(x => ev(x, C, C.X)) || n.any[0]; formingPlanets(pick, C, out, ng); }
+  else if (!ng && n.t === 'cnt') n.pl.filter(p => n.h.includes(house(C, p, n.from))).forEach(p => out.add(p));
   else if (!ng && n.t === 'occ') {
-    let pool = n.grp === 'benefic' ? BEN : n.grp === 'malefic' ? MAL : SEVEN;
+    let pool = n.grp === 'benefic' ? BEN : n.grp === 'malefic' ? MAL : n.grp === 'nine' ? NINE : SEVEN;
     pool.filter(p => !(n.from === 'moon' && p === 1) && !(n.excl || []).includes(p) && n.h.includes(house(C, p, n.from))).forEach(p => out.add(p));
   }
   else if (!ng && !['empty', 'only', 'houses', 'consec', 'rk', 'paksha', 'tithi', 'yoga', 'hsign', 'afflicted'].includes(n.t)) {
     ['s', 'o'].forEach(k => { const R = n[k] ? res(C, n[k]) : null; if (R && !(R.grp && n[k].grp === 'seven')) R.ids.forEach(p => out.add(p)); });
-    if (n.t === 'asp' && n.a) { const R = res(C, n.a); if (R && !R.grp) R.ids.forEach(p => out.add(p)); }
+    if (n.t === 'asp' && n.a) { const R = res(C, n.a); if (R && !R.grp) R.ids.forEach(p => out.add(p));
+      if (R && R.grp && n.bh) { const ss = n.bh.map(h => houseSign(C, h, 'lagna')); R.ids.filter(a => ss.some(sg => aspects(C, a, sg))).forEach(p => out.add(p)); } }
     if (n.t === 'inf' && n.a) { const R = res(C, n.a); if (R && !R.grp) R.ids.forEach(p => out.add(p)); }
   }
   return out;
@@ -404,19 +415,55 @@ function card(d, ref) {
   const results = (r.results || []).length ? `<div class="eff">${esc(r.results.slice(0, 4).join('; '))}${r.results.length > 4 ? ' …' : ''}</div>` : '';
   const more = (r.results || []).length > 4 ? `<details><summary><b>All stated results</b></summary><div class="in" style="padding:10px"><ul style="margin:0 0 0 18px">${r.results.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></details>` : '';
   const variant = d.variants ? `<div class="hint">Variant line(s) met: ${esc(d.variants.join(' · ') || '—')}</div>` : '';
-  const basis = r.basis === 'formation-section' ? '' : r.basis === 'heading' ? ' (the heading itself states the condition)' : r.basis === 'range-variant-lines' ? ' (range heading; each line is a separate variant)' : ' (unlabelled condition lines under the heading)';
+  const basis = r.basis === 'formation-section' ? '' : r.basis === 'heading' ? ' (the heading itself states the condition)'
+    : r.basis === 'range-variant-lines' ? ' (range heading; each printed line is a separate yoga)'
+    : r.basis === 'range-member' ? ' (member of a numbered range: the condition below is the pattern printed for the range; the book gives no separate number for this member)'
+    : r.basis === 'composite' ? ' (the entry is defined as a combination of other yogas, each detected separately)'
+    : ' (unlabelled condition lines under the heading)';
+  const fam = r.familyText ? `<div class="hint">Printed for the range: “${esc(r.familyText)}”${r.member ? ' — this member: <b>' + esc(r.member) + '</b>' : ''}${r.memberNote ? ' (' + esc(r.memberNote) + ')' : ''}</div>` : '';
   return `<div class="yg" data-gdye-part="${r.part}" data-gdye-tone="${d.tone}" data-gdye-level="${d.level}" data-gdye-active="${active ? 1 : 0}">
     <h3>${esc(r.name)} ${pill(d.tone === 'bad' ? 'difficult' : 'yoga', d.tone === 'bad' ? 'bad' : 'good')} ${pill(L[0], L[1], L[2])} ${status} ${active}</h3>
     <div class="hint">Entry ${esc(id)} · ${esc(PARTS[r.part] || r.partTitle || '')}${r.group ? ' · in “' + esc(r.group) + '”' : ''} · PDF page ${esc(r.page)}</div>
-    ${d.forming.length ? `<div>${d.forming.map(p => `<span class="pill neu">${esc(PL(p))}</span>`).join(' ')}</div>` : ''}
+    ${fam}${d.forming.length ? `<div>${d.forming.map(p => `<span class="pill neu">${esc(PL(p))}</span>`).join(' ')}</div>` : ''}
     ${results}${variant}
     <details><summary><b>Formation (as printed) and chart evidence</b></summary><div class="in" style="padding:10px;display:grid;gap:4px"><ul style="margin:0 0 0 18px;display:grid;gap:3px">${lines}</ul>${notes}<div class="hint">Source: ${esc(BOOK)}, entry ${esc(id)}, PDF p.${esc(r.page)}${esc(basis)}. Houses are whole-sign from the Lagna unless the line says “from Moon”.</div></div></details>
     ${strength}${cancel}${timing}${more}</div>`;
 }
 
+/* every number 1..3412: which entry prints it and what was done with it in this chart */
+const IST = { formed: ['formed in this chart', 'good'], checked: ['checked — not formed', 'neu'], none: ['book prints no formation', 'warn'], unreadable: ['formation not exact enough to test', 'warn'], absent: ['number not printed in the PDF', 'bad'] };
+function indexRows(S) {
+  const D = S.data, det = new Set(S.detected.map(d => d.r.id));
+  return (D.index || []).map(r => {
+    const ids = r[6] || [], hit = ids.filter(i => det.has(i));
+    const st = r[5] === 'rule' ? (hit.length ? 'formed' : 'checked') : r[5];
+    return { n: r[0], to: r[1], name: r[2], page: r[3], part: r[4], st, ids, hit };
+  });
+}
+function numberStats(rows) {
+  // per number: 'exact' = inside an entry or range whose (member) condition is tested exactly
+  const rank = { exact: 3, unreadable: 2, none: 1, absent: 0 }, best = new Map();
+  rows.forEach(r => { const st = r.st === 'formed' || r.st === 'checked' ? 'exact' : r.st;
+    for (let n = r.n; n <= r.to; n++) if (!best.has(n) || rank[st] > rank[best.get(n)]) best.set(n, st); });
+  const c = { exact: 0, unreadable: 0, none: 0, absent: 0 }; best.forEach(v => { c[v]++; });
+  return c;
+}
+function indexRowHTML(r, D) {
+  const rule = id => (D.rules || []).find(x => x.id === id);
+  const mem = r.ids.length > 1 || (r.ids[0] && r.ids[0].indexOf('.') > 0) ? ` <span class="hint">· ${r.ids.length} member rule(s) checked${r.hit.length ? ', formed: ' + r.hit.map(i => esc((rule(i) || {}).member || i)).join(', ') : ''}</span>` : '';
+  return `<li data-gdye-idx="${r.n}-${r.to}"><b>${r.n === r.to ? r.n : r.n + '–' + r.to}</b> ${esc(r.name || '—')} ${pill(IST[r.st][0], IST[r.st][1])}${r.page ? ` <span class="hint">p.${esc(r.page)}</span>` : ''}${mem}</li>`;
+}
+E.lookup = function (ch, ref, q) {
+  const S = E.scanCached(ch, ref); if (!S) return [];
+  q = String(q || '').trim().toLowerCase(); if (!q) return [];
+  const num = /^\d+$/.test(q) ? +q : null, nq = normName(q);
+  return indexRows(S).filter(r => num != null ? (num >= r.n && num <= r.to) : (nq && normName(r.name).indexOf(nq) >= 0)).slice(0, 60);
+};
+
 E.panelHTML = function (ch, ref) {
   try {
     const S = E.scanCached(ch, ref); if (!S) return '';
+    E._lastChart = { ch, ref };
     const D = S.data, det = S.detected;
     const by = {}; det.forEach(d => (by[d.r.part] = by[d.r.part] || []).push(d));
     const nAct = det.filter(d => d.timing.now && (d.timing.now.mdIn || d.timing.now.adIn)).length;
@@ -424,6 +471,19 @@ E.panelHTML = function (ch, ref) {
     const parts = Object.keys(by).sort((a, b) => a - b).map(p => `<h3 style="margin:14px 0 8px" data-gdye-head="${p}">${esc(PARTS[p] || 'Part ' + p)} <span class="hint">(${by[p].length})</span></h3><div class="grid g2" data-gdye-grid="${p}">${by[p].map(d => card(d, ref)).join('')}</div>`).join('');
     const U = D.undetectable || [], uc = {}; U.forEach(u => { uc[u.status] = (uc[u.status] || 0) + 1; });
     const reasons = D.reasons || [];
+    const rows = indexRows(S), ns = numberStats(rows);
+    const nMembers = D.rules.filter(r => r.basis === 'range-member').length;
+    const partRows = Object.keys(PARTS).map(p => {
+      const xs = rows.filter(r => String(r.part) === p), c = numberStats(xs);
+      return `<tr><td>${esc(PARTS[p])}</td><td class="tabn">${(by[p] || []).length}</td><td class="tabn">${c.exact}</td><td class="tabn">${c.unreadable}</td><td class="tabn">${c.none}</td></tr>`;
+    }).join('');
+    const idxBlock = `<details style="margin-top:12px" id="gdyeIndex"><summary><b>All ${D.claimed} numbers — status in this chart</b> <span class="hint">${det.length} yogas formed · ${ns.exact} numbers covered by exact conditions · ${ns.unreadable} formation not exact · ${ns.none} no formation printed · ${ns.absent} not in the PDF</span></summary>
+        <div style="margin-top:6px;display:grid;gap:6px">
+          <p class="hint" style="margin:0">Each number is counted once, under the best thing the app could do with the entry that prints it. Numbers inside a range (e.g. “2611–2650”) count as covered when the member conditions printed for that range are tested; the book does not give every member a separate number. The look-up shows, for any number or name, whether it was formed in this chart, checked and not formed, or why it cannot be checked.</p>
+          <label class="hint">Look up a number or name <input id="gdyeLookup" type="search" placeholder="e.g. 2625 or Gaja Kesari" style="min-width:220px"></label>
+          <ul id="gdyeLookupOut" style="margin:0 0 0 18px;display:grid;gap:3px"></ul>
+          <table class="hint" style="border-collapse:collapse"><thead><tr><th style="text-align:left">Part</th><th>yogas formed</th><th>numbers covered</th><th>not exact</th><th>no formation</th></tr></thead><tbody>${partRows}</tbody></table>
+        </div></details>`;
     const uList = Object.keys(PARTS).map(p => {
       const xs = U.filter(u => String(u.part) === p); if (!xs.length) return '';
       return `<details><summary>${esc(PARTS[p])} <span class="hint">(${xs.length})</span></summary><div class="in" style="padding:8px"><ul style="margin:0 0 0 18px;columns:2;column-gap:24px">${xs.map(u => `<li><b>${esc(u.nTo ? u.n + '–' + u.nTo : u.n)}</b> ${esc(u.name)} <span class="hint">p.${esc(u.page)} · ${u.status === 'no-formation-in-book' ? 'book gives no formation' : esc((u.why || 'formation not machine-readable'))}</span></li>`).join('')}</ul></div></details>`;
@@ -431,7 +491,7 @@ E.panelHTML = function (ch, ref) {
     return `<div class="card" id="gdyeEnc" style="margin-top:16px">
       <h3 style="margin:0 0 6px">Encyclopedia yogas — ${det.length} found in this chart <span class="pill accent">new</span></h3>
       <div class="warnbox" style="margin:0 0 8px">New in this build: every yoga below was detected automatically from the attached PDF (<i>${esc(BOOK)}</i>) for this chart, with strength (D1 + ${VARGAS.length} divisional charts), cancellations and dasha periods. It replaces the old “encyclopedia scan” and the Yoga Library page. The app’s own core yogas follow further down.</div>
-      <p class="hint" style="margin:0 0 8px">${esc(BOOK)}: the title page claims ${D.claimed} yogas; the PDF prints ${D.entriesInBook} headed entries and range headings (the other numbers appear only inside ranges such as “804–850”, without individual formations). <b>${S.rules}</b> entries have a formation that the engine can check exactly; all of them were tested against this chart in D1, and every match was re-tested in ${VARGAS.length} divisional charts for strength. <b>${det.length}</b> are formed in this chart (${nLvl('maha')} Maha, ${nLvl('strong')} Strong, ${nLvl('ordinary')} Ordinary; ${nAct} active in the running dasha). Formation lines that could not be read exactly are never guessed — those entries are listed at the bottom.</p>
+      <p class="hint" style="margin:0 0 8px">${esc(BOOK)}: the title page claims ${D.claimed} yogas; the PDF prints ${D.entriesInBook} headed entries and range headings (the other numbers appear only inside ranges such as “804–850”, without individual formations). <b>${S.rules}</b> formations can be checked exactly (${S.rules - nMembers} headed entries + ${nMembers} members generated from patterns printed in range headings); all of them were tested against this chart in D1, and every match was re-tested in ${VARGAS.length} divisional charts for strength. <b>${det.length}</b> are formed in this chart (${nLvl('maha')} Maha, ${nLvl('strong')} Strong, ${nLvl('ordinary')} Ordinary; ${nAct} active in the running dasha). Formation lines that could not be read exactly are never guessed — those entries are listed at the bottom.</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 6px">
         <label class="hint">Part <select id="gdyePart"><option value="">all</option>${Object.keys(by).sort((a, b) => a - b).map(p => `<option value="${p}">${esc(PARTS[p] || p)}</option>`).join('')}</select></label>
         <label class="hint">Kind <select id="gdyeTone"><option value="">all</option><option value="good">yogas</option><option value="bad">difficult</option></select></label>
@@ -439,6 +499,7 @@ E.panelHTML = function (ch, ref) {
         <label class="hint"><input type="checkbox" id="gdyeAct"> active in the running dasha only</label>
       </div>
       ${parts || '<p class="hint">None of the checkable encyclopedia formations is met in this chart.</p>'}
+      ${idxBlock}
       <details style="margin-top:12px"><summary><b>Entries that cannot be auto-detected (${U.length})</b> <span class="hint">${uc['no-formation-in-book'] || 0} without any formation in the book · ${uc['formation-not-machine-readable'] || 0} with a formation that is not exact enough to test</span></summary>
         <div style="margin-top:6px">${reasons.length ? `<p class="hint">Most common reasons: ${reasons.slice(0, 8).map(x => esc(x[0]) + ' (' + x[1] + ')').join(' · ')}</p>` : ''}${uList}</div></details>
       <p class="lt-disc" style="margin-top:8px">A match reports that the printed formation is present in the chart. Results are the book\u2019s claims; timing follows the book\u2019s general rule and the app\u2019s Vimshottari dashas. No probability is implied.</p></div>`;
@@ -461,6 +522,12 @@ E.bind = function () {
     });
   };
   ['gdyePart', 'gdyeTone', 'gdyeLevel', 'gdyeAct'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('change', apply); });
+  const lk = document.getElementById('gdyeLookup'), lo = document.getElementById('gdyeLookupOut');
+  if (lk && lo) lk.addEventListener('input', () => {
+    const ch = E._lastChart, S = ch && E.scanCached(ch.ch, ch.ref); if (!S) return;
+    const xs = E.lookup(ch.ch, ch.ref, lk.value);
+    lo.innerHTML = lk.value.trim() ? (xs.length ? xs.map(r => indexRowHTML(r, S.data)).join('') : '<li class="hint">No entry with that number or name.</li>') : '';
+  });
 };
 /* summary pills jump to the Yogas section through the app's own tab + section-rail buttons */
 E.gotoYogas = function () {

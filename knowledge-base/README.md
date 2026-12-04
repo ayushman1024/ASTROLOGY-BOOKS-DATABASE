@@ -24,7 +24,7 @@ search to it.
 | Reference library (RAG corpus) | **Done** from the text layers: 184 documents, 17,410 passages. Optional sidecar file. |
 | App integration | **Done and regression-tested.** See §5 and §7. |
 | Yoga timeline, chart evidence, prediction journal (`GDYT`) | **Done and tested.** See §5b. |
-| Encyclopedia yogas, automatic detection (`GDYE`); Yoga Library removed | **Done and tested for the 306 entries whose formation the engine can check exactly.** The other 692 headed entries are listed with reasons and never guessed. See §5c. |
+| Encyclopedia yogas, automatic detection (`GDYE`); Yoga Library removed | **Done and tested: 458 exact formations** (324 headed entries + 134 members of numbered ranges, generated only from patterns the range heading prints). Every number 1–3412 has a status in the app (formed / checked, not formed / formation not exact / no formation printed / not in the PDF). Nothing is guessed. See §5c. |
 | Drive-only scans (3 × "लग्न फलभाग") | **Blocked.** See §8. |
 
 ## 2. Layout
@@ -238,11 +238,44 @@ as "804–850 …" with no individual formation, and 91 numbers in 1–3412 are 
 mentioned at all. So 3,412 separately detectable formations do not exist in the
 source, and none were invented.
 
-| Status | Entries |
+| Status (998 headed entries) | Entries |
 |---|---|
-| auto-detected (formation compiled exactly) | 306 |
-| formation present but not machine-readable exactly | 218 |
-| no formation in the book (results/remedy/range only) | 474 |
+| auto-detected (formation compiled exactly) | 328 (324 single entries + 4 ranges whose lines are split into members) |
+| formation present but not machine-readable exactly | 213 |
+| no formation in the book (results/remedy/range only) | 457 |
+
+Detectable rules in the app: **458** = 324 headed entries + **134 range members**.
+
+**Range members (`yoga_families.py`, basis `range-member`).** Most numbers sit only in range
+headings ("2611–2650. Forty Sun-in-Other-Houses Yogas — Each house placement of Sun …"). Where the
+range text prints a pattern that splits into exact members, each member is a separate rule:
+6–10 Maha Mahapurusha (the printed "Additional Requirements"), 13–17 Adhi variants, 81–90 10th-lord
+combinations, 103–120 (the two printed examples), 170–190 and 471–480 lord exchanges, 304–330
+dusthana-lord variants, 336–339 / 341–349 remaining Mahapurusha pairs/triples, 387–395 the Nabhasa
+patterns repeated in D9, 461–470 two-planet conjunctions in 2nd/11th, 526–540 (Mercury alone in 2nd),
+704–725 and 726–750 planets in 2nd, 1160–1170 graded aspect counts on the 12th, 2601–2650 and
+2701–2750 Sun/Jupiter by house. Each family's anchor phrase must be found in the extracted book
+text or the build fails. Members get no invented number, name or result: the card shows the
+range, the printed line and the member's condition. Ranges not expanded, with the reason, are in
+`ranges_not_expanded_reasons` of the report (no placement printed, "specific" without a rule,
+transit-based, KP cusps).
+
+Also new in this round:
+* headings that carry the condition ("Surya-Putra Yoga (Sun in 5th)", "… – Sun in 8th") compile
+  with basis `heading` when the entry has no formation section;
+* 331–335 and 340 are combinations of other yogas (`yoga` reference nodes, basis `composite`);
+* 1155–1159 use an exact count of grahas in the 12th, 1170 an exact count of aspects on it;
+* bug fix: "Sun in 2nd in Leo, Sun in 2nd in Aries" was one impossible AND; each comma
+  alternative that compiles alone is now its own member;
+* bug fix: two house lords that are the same planet (Mars owning the 5th and 10th) no longer
+  count as a "conjunction of the lords".
+
+**All 3,412 numbers in the app.** `index[]` in the payload maps every number 1–3412 to the entry
+that prints it (`[from, to, name, page, part, status, ruleIds]`). The panel's "All 3412 numbers"
+block has a lookup by number or name (formed / checked, not formed / reason it cannot be checked)
+and a per-part table. Per number (each counted once, under the best status of the entries that
+contain it): 617 covered by exact conditions, 641 formation not exact, 2,063 no formation
+printed, 91 not in the PDF.
 
 Reasons per entry are listed in `data/reports/yoga_rules_report.json` and in the panel.
 
@@ -263,7 +296,7 @@ never used, because that would create false positives. Each node keeps its sourc
   the panel sat at the bottom, in the place of the app's older "encyclopedia scan", so it
   was easy to miss.
 * **Predictions chip bar:** an "Encyclopedia yogas" chip replaces the removed "Yoga library" chip.
-* **Chart summary:** a "From the Yoga Encyclopedia — N of 306" row of pills sits under "Notable
+* **Chart summary:** a "From the Yoga Encyclopedia — N of 458" row of pills sits under "Notable
   combinations". Favourable yogas are green, difficult ones red, each tagged with Maha/Strong
   and "weakened". Clicking a pill opens Predictions → Yogas.
 * **Dashboard:** an "Encyclopedia yogas" chip shows the count and the top three.
@@ -271,7 +304,7 @@ never used, because that would create false positives. Each node keeps its sourc
 * Scores and probabilities are unchanged. They still use only the app's core `ch.yogas`.
 
 `yoga_encyclopedia_module.js` does the following for every chart:
-1. Tests all 306 rules in D1.
+1. Tests all 458 rules in D1.
 2. Re-tests each match in 15 vargas (D2–D60) when the formation depends on
    placements. Strength follows the book's Appendix D: Ordinary = Rasi only;
    Strong = Rasi + Navamsa, or the entry's own strength line holds;
@@ -291,7 +324,7 @@ never used, because that would create false positives. Each node keeps its sourc
 Payload (`<script type="application/json" id="gd-yoga-enc-data">`): `rules[]`
 holds `id, n, nTo, name, part, page, group, basis, c, tone, results, timing,
 strength[{text,level,c}], cancel[{text,c}], formationNotes, variants, planets,
-lords, vargas`. `undetectable[]` holds `id, n, nTo, name, part, page, status, why`.
+lords, vargas, member, memberNote, familyText`. `index[]` is described above. `undetectable[]` holds `id, n, nTo, name, part, page, status, why`.
 `tone` comes, in order, from:
 1. the book's own group heading ranges (for example "Balarishta Bhanga" = good);
 2. the entry name;
@@ -350,14 +383,18 @@ tests in this build; it takes ~26 min in jsdom) on a file.
 * The 3 failures are the same in both. They need what jsdom lacks: computed
   CSS colours, `fetch`, and page layout.
 
-`tests/gdye_test.mjs` (21 checks, all true in the last run) covers:
+`tests/gdye_test.mjs` (27 checks, all true in the last run) covers:
 * that the results show in each place listed above, including that clicking a summary pill lands on Yogas;
 * the GDYE panel and its filters;
 * the Yoga Library being hidden and absent from every navigation path;
 * an independent re-implementation of 9 classical entries on 40 generated charts, with 0 disagreements;
 * agreement with the app's core detector for the Mahapurusha yogas, Gajakesari and Sunapha;
-* record completeness and JS errors.
-On the sample chart it found 14 yogas (1 Maha, 2 Strong, 11 Ordinary). The count of 0 active now is correct: the chart is in Rahu MD / Sun AD, and no detected yoga is formed by Rahu or the Sun.
+* record completeness and JS errors;
+* range members: the Planet-in-2nd split, and an independent re-implementation of 52 member rules
+  (Sun/Jupiter by house, conjunctions in 2nd/11th, graded 12th-house counts, lord exchanges) on the
+  40 charts, with 0 disagreements;
+* same-planet lords, the 1–3412 index coverage and the lookup.
+On the sample chart it found 17 yogas, one of them (Sun in 11th, range 2611–2650) active in the running Sun antardasha.
 
 `tests/gdyt_test.mjs` checks the GDYT module on the app's sample chart:
 * the timeline renders, and its windows equal the app's `y.timing.best`;

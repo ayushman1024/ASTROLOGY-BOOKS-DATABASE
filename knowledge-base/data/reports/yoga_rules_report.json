@@ -5,9 +5,158 @@
  "entry_numbers_with_any_text_or_range": 3321,
  "numbers_1_3412_never_mentioned": 91,
  "by_status": {
-  "auto-detected": 306,
-  "no-formation-in-book": 474,
-  "formation-not-machine-readable": 218
+  "auto-detected": 328,
+  "no-formation-in-book": 457,
+  "formation-not-machine-readable": 213
+ },
+ "headed_entries_auto_detected": 324,
+ "range_member_rules": 134,
+ "detectable_rules_total": 458,
+ "entries_still_undetectable": 652,
+ "ranges_expanded": [
+  {
+   "range": "ENC-0304-0310",
+   "members": 3,
+   "basis": "printed lines"
+  },
+  {
+   "range": "ENC-0311-0317",
+   "members": 3,
+   "basis": "printed lines"
+  },
+  {
+   "range": "ENC-0318-0324",
+   "members": 3,
+   "basis": "printed lines"
+  },
+  {
+   "range": "ENC-0704-0725",
+   "members": 6,
+   "basis": "printed lines"
+  },
+  {
+   "range": "ENC-0006-0010",
+   "members": 5,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0013-0017",
+   "members": 5,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0081-0090",
+   "members": 6,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0103-0120",
+   "members": 2,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0170-0190",
+   "members": 5,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0325-0330",
+   "members": 3,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0336-0339",
+   "members": 5,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0341-0349",
+   "members": 9,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0387-0395",
+   "members": 23,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0461-0470",
+   "members": 21,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0471-0480",
+   "members": 4,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0526-0540",
+   "members": 1,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-0726-0750",
+   "members": 4,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-1160-1170",
+   "members": 4,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-2601-2610",
+   "members": 1,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-2611-2650",
+   "members": 9,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-2701-2710",
+   "members": 1,
+   "basis": "range pattern"
+  },
+  {
+   "range": "ENC-2711-2750",
+   "members": 11,
+   "basis": "range pattern"
+  }
+ ],
+ "ranges_not_expanded_reasons": {
+  "no placement printed": [
+   "511-525 gem nidhis",
+   "526-540 metal nidhis (except Mercury)",
+   "541-550 elemental nidhis",
+   "581-600 modern industry yogas"
+  ],
+  "pattern says 'specific' without stating it": [
+   "103-120 (beyond the two examples)",
+   "121-140",
+   "141-160",
+   "191-210",
+   "211-230",
+   "231-250",
+   "481-490",
+   "491-500",
+   "2651-2700",
+   "2751-2800",
+   "2801-2850",
+   "2851-2900"
+  ],
+  "transit/time-based, not natal": [
+   "400-405 temporal Nabhasa"
+  ],
+  "KP cusp sub-lords (not computed by the app)": [
+   "3351-3380",
+   "3381-3400",
+   "3401-3412"
+  ],
+  "only a title / results, no condition": [
+   "most other ranges (see the undetectable list)"
+  ]
  },
  "by_part": {
   "1": {
@@ -16,9 +165,9 @@
    "formation-not-machine-readable": 14
   },
   "2": {
-   "formation-not-machine-readable": 32,
-   "auto-detected": 35,
-   "no-formation-in-book": 12
+   "formation-not-machine-readable": 27,
+   "auto-detected": 41,
+   "no-formation-in-book": 11
   },
   "3": {
    "auto-detected": 24,
@@ -36,9 +185,9 @@
    "auto-detected": 49
   },
   "6": {
-   "auto-detected": 22,
+   "auto-detected": 28,
    "formation-not-machine-readable": 6,
-   "no-formation-in-book": 9
+   "no-formation-in-book": 3
   },
   "7": {
    "auto-detected": 28,
@@ -47,8 +196,8 @@
   },
   "8": {
    "formation-not-machine-readable": 8,
-   "auto-detected": 19,
-   "no-formation-in-book": 89
+   "auto-detected": 26,
+   "no-formation-in-book": 82
   },
   "9": {
    "auto-detected": 25,
@@ -56,24 +205,25 @@
    "formation-not-machine-readable": 5
   },
   "10": {
-   "no-formation-in-book": 98,
-   "auto-detected": 25,
+   "no-formation-in-book": 95,
+   "auto-detected": 28,
    "formation-not-machine-readable": 43
   }
  },
- "auto_detected_using_divisional_charts": 3,
+ "auto_detected_using_divisional_charts": 31,
  "auto_detected_with_compiled_cancellations": 6,
  "auto_detected_with_compiled_strength_upgrades": 9,
  "formation_basis": {
   "formation-section": 202,
   "unlabelled-lines": 76,
-  "range-variant-lines": 4,
-  "heading": 24
+  "range-member": 134,
+  "composite": 6,
+  "heading": 40
  },
  "top_failure_reasons": [
   [
    "no recognisable subject/predicate",
-   116
+   111
   ],
   [
    "subject not recognised: '…'",

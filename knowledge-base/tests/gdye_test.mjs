@@ -5,6 +5,7 @@
 //    Sunapha/Anapha/Duradhara, Kemadruma clause) checked against GDYE on 40 charts
 // 3. cross-check with the app's core detector: Pancha Mahapurusha and Gajakesari
 // 4. every detected yoga carries strength, cancellation and timing data
+// 5. range members (generated from printed patterns) vs an independent check; the 1..3412 number index
 // Prints a JSON report; exit code 1 on any failed check.
 import fs from 'fs';
 import { createRequire } from 'module';
@@ -124,6 +125,48 @@ info.timing_counts = { mdWindows: S.detected.reduce((s, x) => s + ((x.timing.mds
   const ys = d.getElementById('s-yogas');
   checks.summary_pill_navigates_to_yogas = !!p0 && d.body.dataset.tab === 'predictions' && ys.classList.contains('secshow');
   info.after_click = { tab: d.body.dataset.tab, shown: (d.querySelector('section.secshow[data-tab="predictions"]') || {}).id };
+}
+// 5. range members and the 3,412-number index
+{
+  const R = id => D.rules.find(r => r.id === id);
+  // the Planet-in-2nd range: every printed comma alternative is its own member with ONE sign (was one impossible AND)
+  const m2 = D.rules.filter(r => r.id.startsWith('ENC-0704-0725.'));
+  checks.planet_in_2nd_members_split = m2.length >= 6 && m2.every(r => (JSON.stringify(r.c).match(/"t":"inS"/g) || []).length === 1);
+  // independent re-implementation of member conditions on the 40 charts
+  const hs = (c, p) => ((c.planets[p].sign - c.asc.sign + 12) % 12) + 1;
+  const asp = { 2: [4, 7, 8], 4: [5, 7, 9], 6: [3, 7, 10], 7: [5, 7, 9], 8: [5, 7, 9] };
+  const aspects12 = (c, p) => (asp[p] || [7]).some(k => (c.planets[p].sign + k - 1) % 12 === (c.asc.sign + 11) % 12);
+  const lord = (c, h) => [2, 5, 3, 1, 0, 3, 5, 2, 4, 6, 6, 4][(c.asc.sign + h - 1) % 12];
+  const want2 = c => {
+    const out = new Set();
+    [2, 3, 4, 5, 6, 7, 9, 10, 11].forEach((h, i) => { if (hs(c, 0) === h) out.add('ENC-2611-2650.' + (i + 1)); });
+    [3, 4, 5, 6, 7, 8, 9, 10, 11, 12].forEach((h, i) => { if (hs(c, 4) === h) out.add('ENC-2711-2750.' + (i + 2)); });
+    let k = 0; for (let a = 0; a < 7; a++) for (let b = a + 1; b < 7; b++) { k++; if (c.planets[a].sign === c.planets[b].sign && [2, 11].includes(hs(c, a))) out.add('ENC-0461-0470.' + k); }
+    const n12 = [0, 1, 2, 3, 4, 5, 6, 7, 8].filter(p => hs(c, p) === 12).length;
+    [1155, 1156, 1157, 1158, 1159].forEach((id, i) => { if (n12 === i + 1) out.add('ENC-' + id); });
+    const na = [0, 1, 2, 3, 4, 5, 6, 7, 8].filter(p => aspects12(c, p)).length;
+    [6, 7, 8, 9].forEach((x, i) => { if (na === x) out.add('ENC-1160-1170.' + (i + 1)); });
+    [[1, 5], [1, 9], [5, 9]].forEach(([a, b], i) => { const la = lord(c, a), lb = lord(c, b); if (la !== lb && [2, 5, 3, 1, 0, 3, 5, 2, 4, 6, 6, 4][c.planets[la].sign] === lb && [2, 5, 3, 1, 0, 3, 5, 2, 4, 6, 6, 4][c.planets[lb].sign] === la) out.add('ENC-0170-0190.' + (i + 1)); });
+    return out;
+  };
+  const ids2 = D.rules.map(r => r.id).filter(id => /^ENC-(2611-2650|2711-2750)\.([1-9]|1[01])$/.test(id) && !/2711-2750\.1$/.test(id) || /^ENC-0461-0470\./.test(id) || /^ENC-115[5-9]$/.test(id) || /^ENC-1160-1170\./.test(id) || /^ENC-0170-0190\.[123]$/.test(id));
+  const diff2 = []; let nc = 0;
+  for (const c of charts) {
+    const g = ids(w.GDYE.scan(c, ref)), m = want2(c); nc++;
+    ids2.forEach(id => { if (g.has(id) !== m.has(id)) diff2.push(`${id}@chart${nc}: gdye=${g.has(id)} independent=${m.has(id)}`); });
+  }
+  checks.range_members_agree_with_independent_check = diff2.length === 0 && ids2.length >= 50;
+  info.range_member_rules = D.rules.filter(r => r.basis === 'range-member').length;
+  info.member_ids_compared = ids2.length; info.member_disagreements = diff2.slice(0, 10);
+  // a planet owning both houses is not a "conjunction of the two lords"
+  checks.same_planet_lords_not_a_conjunction = w.GDYE._ev({ t: 'conj', s: { lords: [5, 10] } }, Object.assign({}, ch, { asc: Object.assign({}, ch.asc, { sign: 3 }) }), 1) === false;
+  // every number 1..3412 has a row in the index; lookup by number and by name
+  const cov = new Set(); (D.index || []).forEach(r => { for (let n = r[0]; n <= r[1]; n++) cov.add(n); });
+  checks.index_covers_all_3412_numbers = cov.size === 3412 && Math.min(...cov) === 1 && Math.max(...cov) === 3412;
+  const l1 = w.GDYE.lookup(ch, ref, '2625'), l2 = w.GDYE.lookup(ch, ref, 'gaja kesari');
+  checks.lookup_by_number_and_name = l1.some(r => r.n <= 2625 && r.to >= 2625) && l2.some(r => r.n === 11);
+  info.lookup_2625 = l1.map(r => `${r.n}-${r.to} ${r.name} ${r.st}`);
+  checks.index_block_rendered = !!d.getElementById('gdyeIndex') && /All 3412 numbers/.test(d.getElementById('gdyeIndex').textContent);
 }
 info.js_errors = errors.slice(0, 5);
 checks.no_js_errors = errors.length === 0;

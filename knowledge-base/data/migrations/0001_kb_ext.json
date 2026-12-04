@@ -1,11 +1,11 @@
 {
  "id": "0001_kb_ext",
- "applied": "2026-12-03T20:44:50Z",
+ "applied": "2026-12-04T08:55:43Z",
  "base_file": "MyFuture1.htm (user upload)",
  "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
- "result_sha1": "11107b523d6dbddd3190ffe5f0df1aa2cbba7aed",
+ "result_sha1": "29cdffc6522cf9c684c873711a95bd69de13bbf3",
  "base_bytes": 3810269,
- "result_bytes": 6675688,
+ "result_bytes": 6842963,
  "ext_payload_b64_bytes": 2456264,
  "ext_version": "kb-ext-1",
  "ext_rules": 6666,
@@ -14,10 +14,10 @@
  "modules": {
   "kb_ext_module.js": "bb2e1e03405d",
   "yoga_timeline_module.js": "e7e7efeb837b",
-  "yoga_encyclopedia_module.js": "fbc9cc57cef0"
+  "yoga_encyclopedia_module.js": "d2a193a47604"
  },
- "yoga_encyclopedia_rules": 306,
- "yoga_encyclopedia_payload_bytes": 315893,
+ "yoga_encyclopedia_rules": 458,
+ "yoga_encyclopedia_payload_bytes": 476875,
  "includes": [
   "0001 knowledge-base extension (GDKBX)",
   "0002 yoga timeline, chart evidence, prediction journal (GDYT)",
