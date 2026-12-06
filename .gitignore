@@ -1,0 +1,6 @@
+kb_work/
+__pycache__/
+*.pyc
+# GDWB payload carries the source texts (GPL/AGPL/MIT/Unlicense republications of classical translations);
+# rebuild with: python knowledge-base/pipeline/web_bulk.py --fetch   (see knowledge-base/docs/WEB_RULES_BULK_REPORT.md)
+knowledge-base/data/web_rules_bulk/web_bulk_data.js

@@ -1,0 +1,6636 @@
+{
+ "version": 1,
+ "retrieved": "2026-12-03",
+ "method": "Web search (public articles, social-media posts, shared documents) on the retrieval date. Each item stores the source excerpt it rests on and the effect that source gives it; disagreements are kept as separate views.",
+ "sources": {
+  "S1": {
+   "url": "https://www.arunsharmaguruji.com/blog/mangal-dosha-cancellation-rules",
+   "site": "Arun Sharma Guruji",
+   "title": "Mangal Dosha Cancellation Rules — What Kundali Matching Misses",
+   "date": "2026-08-25",
+   "kind": "web"
+  },
+  "S2": {
+   "url": "https://www.bhaktiras.net/mangal-dosha-calculator/",
+   "site": "Bhaktiras",
+   "title": "Mangal Dosha Calculator - Free Online Manglik Check",
+   "date": "2026-07-16",
+   "kind": "web"
+  },
+  "S3": {
+   "url": "https://www.scribd.com/document/173002714/Cancellation-of-Mangal-Dosha",
+   "site": "Scribd (shared document)",
+   "title": "Cancellation of Mangal Dosha",
+   "date": null,
+   "kind": "document"
+  },
+  "S4": {
+   "url": "https://adityaarsharma.com/mangal-dosha-manglik-examined/",
+   "site": "Aditya Sharma",
+   "title": "Maṅgala Doṣa: The Rules, the Cancellations, and the Overreach",
+   "date": "2026-09-30",
+   "kind": "web"
+  },
+  "S5": {
+   "url": "https://www.nataljunction.com/blog/manglik-dosha",
+   "site": "NatalJunction",
+   "title": "Manglik Dosha Explained: Am I Manglik and Does It Matter?",
+   "date": "2026-10-15",
+   "kind": "web"
+  },
+  "S6": {
+   "url": "https://sitharsastrology.com/blog/kemadruma-yoga-meaning-and-cancellation",
+   "site": "Sithars Astrology",
+   "title": "Kemadruma Yoga Meaning and Cancellation",
+   "date": "2026-10-07",
+   "kind": "web"
+  },
+  "S7": {
+   "url": "https://x.com/TvamAstrology/status/2000050973277053178",
+   "site": "X (Twitter) · @TvamAstrology, Saurabh Mohnot",
+   "title": "6 Kemadruma Yoga Cancellation Rules (credits N. S. Radhakrishnan, 1973)",
+   "date": "2025-12-14",
+   "kind": "social"
+  },
+  "S8": {
+   "url": "https://astrosagar-com.translate.goog/vedic-astrology/what-is-kemadruma-yoga/?_x_tr_sl=en&_x_tr_tl=ml&_x_tr_hl=ml&_x_tr_pto=tc",
+   "site": "Astrosagar.com (indexed via Google Translate proxy)",
+   "title": "What is Kemadruma Yoga?",
+   "date": "2022-02-22",
+   "kind": "web"
+  },
+  "S9": {
+   "url": "https://vidhata.app/yoga/kemadruma",
+   "site": "Vidhata",
+   "title": "Kemadruma Yoga in Vedic Astrology: Formation, Effects, Strength",
+   "date": null,
+   "kind": "web"
+  },
+  "S10": {
+   "url": "https://www.grahai.com/dosha/kemadruma-dosha",
+   "site": "GrahAI",
+   "title": "Kemadruma Dosha - The Yoga of Isolation",
+   "date": "2026-10-03",
+   "kind": "web"
+  },
+  "S11": {
+   "url": "https://satyori.com/jyotish/articles/kala-sarpa-yoga",
+   "site": "Satyori",
+   "title": "Kala Sarpa Yoga — Vedic Astrology",
+   "date": null,
+   "kind": "web"
+  },
+  "S12": {
+   "url": "https://astrobhava.com/astrology/guide/doshas/",
+   "site": "AstroBhava",
+   "title": "Kaal Sarp, Mangal, Nadi and Pitra Dosha — With Cancellations",
+   "date": "2026-07-29",
+   "kind": "web"
+  },
+  "S13": {
+   "url": "https://www.livepanditji.com/blog/kaal-sarp-dosh-types-remedies/",
+   "site": "LivePanditJi",
+   "title": "12 Types of Kaal Sarp Dosh: Effects & Powerful Remedies",
+   "date": "2026-07-10",
+   "kind": "web"
+  },
+  "S14": {
+   "url": "http://www.navamsa.com/?p=3320",
+   "site": "Navamsa.com",
+   "title": "Kala Sarpa Yoga – NAVAMSA",
+   "date": "2018-12-03",
+   "kind": "web"
+  },
+  "S15": {
+   "url": "https://www.astroformer.com/free-tools/kaal-sarp-dosh",
+   "site": "AstroFormer",
+   "title": "Free Kaal Sarp Dosh Calculator",
+   "date": null,
+   "kind": "web"
+  },
+  "S16": {
+   "url": "https://satyori.com/jyotish/articles/gajakesari-yoga/",
+   "site": "Satyori",
+   "title": "Gajakesari Yoga — Vedic Astrology",
+   "date": null,
+   "kind": "web"
+  },
+  "S17": {
+   "url": "https://vidhata.app/yoga/gaja-kesari",
+   "site": "Vidhata",
+   "title": "Gaja-Kesari Yoga in Vedic Astrology: Formation, Effects, Strength",
+   "date": null,
+   "kind": "web"
+  },
+  "S18": {
+   "url": "https://astromedha.in/insights/vedic/gaja-kesari-yoga",
+   "site": "AstroMedha",
+   "title": "Gaja Kesari Yoga: Meaning, Rules & Effects",
+   "date": "2026-04-22",
+   "kind": "web"
+  },
+  "S19": {
+   "url": "https://vedicmarga.com/gaj-kesari-yoga/",
+   "site": "VedicMarga",
+   "title": "Gaj Kesari Yoga – Meaning, Formation, Effects and Benefits",
+   "date": "2026-09-24",
+   "kind": "web"
+  },
+  "S20": {
+   "url": "https://learn.acharyajyotish.com/learn/yogas/neech-bhang-raja-yoga/",
+   "site": "Acharya Jyotish",
+   "title": "Neech Bhang Raja Yoga: When Debilitation Turns to Strength",
+   "date": "2026-06-07",
+   "kind": "web"
+  },
+  "S21": {
+   "url": "https://astrocentral.com/articles/neecha-bhanga-raja-yoga",
+   "site": "AstroCentral",
+   "title": "Neecha Bhanga: The Cancellation Rules (Phaladeepika 7.26-30, Kapoor ed.)",
+   "date": "2026-08-22",
+   "kind": "web"
+  },
+  "S22": {
+   "url": "https://adityaarsharma.com/neecha-bhanga-raja-yoga/",
+   "site": "Aditya Sharma",
+   "title": "Nīcha Bhaṅga Rāja Yoga: The Cancellation Rules, Stated Precisely",
+   "date": "2026-09-25",
+   "kind": "web"
+  },
+  "S23": {
+   "url": "https://desiutils.in/astrology/raj-yoga-calculator",
+   "site": "DesiUtils",
+   "title": "Raj Yoga Calculator: Kendra-Trikona, Neecha Bhanga & More",
+   "date": "2026-11-27",
+   "kind": "web"
+  },
+  "S24": {
+   "url": "https://www.nyovah.com/learn/viparita-raja-yoga.html",
+   "site": "Nyovah",
+   "title": "Viparita Raja Yoga: Harsha, Sarala and Vimala Explained",
+   "date": "2026-10-08",
+   "kind": "web"
+  },
+  "S25": {
+   "url": "https://adityaarsharma.com/vipreet-raja-yoga/",
+   "site": "Aditya Sharma",
+   "title": "Vipreet Rāja Yoga: When Lords of the Difficult Houses Help Each Other",
+   "date": "2026-10-02",
+   "kind": "web"
+  },
+  "S26": {
+   "url": "https://horoanalysis.wordpress.com/2023/05/11/vipreet-rajyoga/",
+   "site": "Vedic Jyotish World of Vishal Aksh (WordPress)",
+   "title": "Vipreet Rajyoga",
+   "date": "2023-05-11",
+   "kind": "web"
+  },
+  "S27": {
+   "url": "https://astrosight.ai/yogas/vipreet-raj-yoga-reverse-yoga-that-brings-sudden-wealth",
+   "site": "AstroSight",
+   "title": "Vipreet Raj Yoga: Reverse Yoga That Brings Sudden Wealth",
+   "date": "2026-06-02",
+   "kind": "web"
+  },
+  "S28": {
+   "url": "https://astromedha.in/insights/vedic/vipreet-raja-yoga",
+   "site": "AstroMedha",
+   "title": "Vipreet Raja Yoga: Success Through Adversity",
+   "date": "2026-04-22",
+   "kind": "web"
+  },
+  "S29": {
+   "url": "https://astromool.com/guru-chandal-yog-check-by-date-of-birth",
+   "site": "AstroMool",
+   "title": "Guru Chandal Yog Calculator by Date of Birth",
+   "date": "2026-10-12",
+   "kind": "web"
+  },
+  "S30": {
+   "url": "https://satyori.com/jyotish/articles/guru-chandal-yoga/",
+   "site": "Satyori",
+   "title": "Guru Chandal Yoga — Vedic Astrology",
+   "date": "2026-04-17",
+   "kind": "web"
+  },
+  "S31": {
+   "url": "https://jagannathhora.com/grahan-dosha-complete-guide/",
+   "site": "Jagannath Hora",
+   "title": "Grahan Dosha: Complete Guide to Surya and Chandra Eclipse Combinations",
+   "date": "2026-05-12",
+   "kind": "web"
+  },
+  "S32": {
+   "url": "https://jyotira.com/doshas",
+   "site": "Jyotira",
+   "title": "Doshas in the Birth Chart: What They Mean",
+   "date": "2026-11-26",
+   "kind": "web"
+  },
+  "S33": {
+   "url": "https://astromedha.in/insights/vedic/jupiter-rahu-conjunction",
+   "site": "AstroMedha",
+   "title": "Jupiter Conjunct Rahu in Vedic Astrology: Guru Chandala Yoga",
+   "date": "2026-04-22",
+   "kind": "web"
+  },
+  "S34": {
+   "url": "https://jagannathhora.com/sade-sati-complete-guide/",
+   "site": "Jagannath Hora",
+   "title": "Sade Sati Complete Guide",
+   "date": "2026-07-28",
+   "kind": "web"
+  },
+  "S35": {
+   "url": "https://www.scribd.com/document/462677369/SATURN-TRANSITS-general-effects",
+   "site": "Scribd (shared document)",
+   "title": "Understanding Saturn's Sade-Sati Effects",
+   "date": null,
+   "kind": "document"
+  },
+  "S36": {
+   "url": "https://x.com/ResearcherVedic/status/1961038758339293300",
+   "site": "X (Twitter) · @ResearcherVedic, V. Subhash",
+   "title": "Sade Sati Results According to Moon Sign",
+   "date": null,
+   "kind": "social"
+  },
+  "S37": {
+   "url": "https://yourastroguide.wordpress.com/2013/02/02/the-sadhe-saati/",
+   "site": "Your Astro Guide (WordPress)",
+   "title": "The Sadhe Saati – Vedic Astrology Guide",
+   "date": "2013-02-02",
+   "kind": "web"
+  },
+  "S38": {
+   "url": "https://paramarsh.app/patrika/dashas-transits/saturn-return-dhaiya-concept",
+   "site": "Paramarsh Patrika",
+   "title": "Saturn Return, Dhaiya and Sade Sati",
+   "date": "2026-07-23",
+   "kind": "web"
+  },
+  "S39": {
+   "url": "https://paramarsh.app/patrika/nakshatras/gandanta-nakshatras-karmic-knots",
+   "site": "Paramarsh Patrika",
+   "title": "Gandanta Nakshatras: Karmic Knots in Jyotish",
+   "date": "2026-07-23",
+   "kind": "web"
+  },
+  "S40": {
+   "url": "https://theastrova.com/what-are-gandanta-points-vedic-astrology-karmic-knots-water-fire/",
+   "site": "Astrova",
+   "title": "What Are Gandanta Points in Vedic Astrology",
+   "date": "2026-08-25",
+   "kind": "web"
+  },
+  "S41": {
+   "url": "https://jagannathhora.com/gandanta-in-birth-chart/",
+   "site": "Jagannath Hora",
+   "title": "Gandanta in the Birth Chart: Meaning, Moon, Lagna, Gand Mool",
+   "date": "2026-10-19",
+   "kind": "web"
+  },
+  "S42": {
+   "url": "https://www.dkscore.com/jyotishmedium/gandanta-point-beginning-or-ending-382",
+   "site": "DKSCORE",
+   "title": "Gandanta Point: Beginning or Ending?",
+   "date": "2026-10-25",
+   "kind": "web"
+  },
+  "S43": {
+   "url": "https://vedacharts.com/learn/articles/combust-planets-vedic-astrology",
+   "site": "VedaCharts",
+   "title": "What Asta Means for Mercury, Venus, Mars, Jupiter, and Saturn",
+   "date": "2026-05-29",
+   "kind": "web"
+  },
+  "S45": {
+   "url": "https://ournakshatra.com/articles/combust-planets-in-vedic-astrology",
+   "site": "Nakshatra",
+   "title": "Combust Planets in Vedic Astrology: Exact Degrees, Effects & What to Do",
+   "date": "2026-04-01",
+   "kind": "web"
+  },
+  "S46": {
+   "url": "https://vediqastro.com/blog/combust-planets-vedic-astrology-effects",
+   "site": "VediqAstro",
+   "title": "Combust Planets in Vedic Astrology Explained",
+   "date": "2026-02-06",
+   "kind": "web"
+  },
+  "S47": {
+   "url": "https://drrpsharma.com/blog/sakata-yoga.html",
+   "site": "Dr. R. P. Sharma",
+   "title": "Sakata (Shakata) Yoga: Moon 6th, 8th or 12th from Jupiter",
+   "date": "2026-10-03",
+   "kind": "web"
+  },
+  "S48": {
+   "url": "https://astrosight.ai/yogas/shakat-yoga-inauspicious-cart-yoga-decoded",
+   "site": "AstroSight",
+   "title": "Shakat Yoga: Inauspicious Cart Yoga Decoded",
+   "date": "2026-06-02",
+   "kind": "web"
+  },
+  "S49": {
+   "url": "https://www.dailymirror.lk/jyotisha-news/Sakata-Yoga-that-brings-misery-and-suffering/312-171813",
+   "site": "Daily Mirror (Sri Lanka) · Jyotisha News",
+   "title": "Sakata Yoga that brings misery and suffering",
+   "date": "2019-07-26",
+   "kind": "web"
+  },
+  "S50": {
+   "url": "https://www.karmiqastro.com/learn/yogas/shakata-yoga",
+   "site": "KarmIQ",
+   "title": "Shakata Yoga: Vedic Yoga",
+   "date": null,
+   "kind": "web"
+  },
+  "S51": {
+   "url": "https://sitharsastrology.com/blog/budha-aditya-yoga-meaning",
+   "site": "Sithars Astrology",
+   "title": "Budha Aditya Yoga Meaning and Effects",
+   "date": "2026-10-08",
+   "kind": "web"
+  },
+  "S52": {
+   "url": "https://satyori.com/jyotish/articles/nipuna-yoga/",
+   "site": "Satyori",
+   "title": "Nipuna Yoga — Vedic Astrology",
+   "date": "2026-07-02",
+   "kind": "web"
+  },
+  "S53": {
+   "url": "https://www.astrovedica.in/blog/decoding-the-mahadasha-antardasha-sequence-how-timing-rules-your-life-path",
+   "site": "Astro Vedica",
+   "title": "Mahadasha Antardasha Timing in Vedic Astrology",
+   "date": "2026-07-05",
+   "kind": "web"
+  },
+  "S54": {
+   "url": "https://www.reddit.com/r/Nakshatras/comments/1jqn370/are_there_good_or_bad_dashas_or_they_are_just/",
+   "site": "Reddit · r/Nakshatras",
+   "title": "Are there good or bad dashas or they are just good and bad for certain areas?",
+   "date": "2025-04-03",
+   "kind": "social"
+  },
+  "S55": {
+   "url": "https://www.varanasiastro.com/mahadasha-antardasha.html",
+   "site": "Varanasi Astro (Astrologer Sunil)",
+   "title": "Mahadasha and Antardasha: Effects and Detailed Insights",
+   "date": null,
+   "kind": "web"
+  },
+  "S56": {
+   "url": "https://freevedicastroadvice.wordpress.com/2011/10/16/mahadasha-of-planets/",
+   "site": "Vedic Astro Advice (WordPress)",
+   "title": "Mahadasha of Planets",
+   "date": "2011-10-19",
+   "kind": "web"
+  },
+  "S57": {
+   "url": "https://jagannathhora.com/vish-yoga-saturn-moon-complete-guide/",
+   "site": "Jagannath Hora",
+   "title": "Vish Yoga: Complete Guide to the Saturn-Moon Combination",
+   "date": "2026-05-12",
+   "kind": "web"
+  },
+  "S58": {
+   "url": "https://astrocalc.in/learn/arishta-yogas",
+   "site": "AstroCalc",
+   "title": "Arishta Yoga in Astrology: Meaning, Types & Cancellation",
+   "date": "2026-11-10",
+   "kind": "web"
+  },
+  "S59": {
+   "url": "https://vidhata.app/blog/graha-yuddha-planetary-war-explained",
+   "site": "Vidhata",
+   "title": "Graha Yuddha: What a Planetary War Actually Does to a Chart",
+   "date": "2026-09-08",
+   "kind": "web"
+  },
+  "S60": {
+   "url": "https://astrology-videos.com/CourseMaterials/PlanetaryWar.pdf",
+   "site": "Ernst Wilhelm (course PDF)",
+   "title": "Planetary War",
+   "date": null,
+   "kind": "document"
+  },
+  "S61": {
+   "url": "https://swarnsiddhi.com/blog/when-will-i-get-married-astrology",
+   "site": "Swarn Siddhi",
+   "title": "How Astrology Times Marriage: 7th House, Dasha, Transits",
+   "date": "2026-10-25",
+   "kind": "web"
+  },
+  "S62": {
+   "url": "https://vijayalur.com/2011/11/08/timing-of-marriage/",
+   "site": "Jyothishi (Vijay Alur)",
+   "title": "Timing of Marriage",
+   "date": "2018-03-28",
+   "kind": "web"
+  },
+  "S63": {
+   "url": "https://sitharsastrology.com/blog/parivartana-yoga-explained",
+   "site": "Sithars Astrology",
+   "title": "Parivartana Yoga: Sign Exchange Meaning",
+   "date": "2026-10-04",
+   "kind": "web"
+  },
+  "S64": {
+   "url": "https://vedicpupil.in/yogas/parivartana-yoga",
+   "site": "VedicPupil",
+   "title": "Parivartana Yoga: Meaning, Effects and Free Calculator",
+   "date": null,
+   "kind": "web"
+  },
+  "S65": {
+   "url": "https://en.wikipedia.org/wiki/Dainya_yoga",
+   "site": "Wikipedia",
+   "title": "Dainya yoga",
+   "date": "2025-01-22",
+   "kind": "wiki"
+  },
+  "S66": {
+   "url": "https://nakshatrachat.club/en/articles/pitra-dosh/",
+   "site": "Nakshatra Chat",
+   "title": "Pitra Dosh: Chart Indicators, the Pitru Paksha Method, and the Balanced Truth",
+   "date": "2026-10-31",
+   "kind": "web"
+  },
+  "S67": {
+   "url": "https://steer.coach/dosha-cancellation/",
+   "site": "Steer",
+   "title": "Dosha Cancellation: How Arishta-Bhanga Works",
+   "date": "2026-06-12",
+   "kind": "web"
+  },
+  "S68": {
+   "url": "https://www.edithhathaway.com/pdf/Graha_Yuddha.pdf",
+   "site": "Edith Hathaway (PDF)",
+   "title": "Graha Yuddha: Testing the Parameters of Astrology and Astronomy",
+   "date": null,
+   "kind": "document"
+  },
+  "S69": {
+   "url": "https://steer.coach/gaja-kesari-yoga/",
+   "site": "Steer",
+   "title": "Gaja Kesari Yoga: Jupiter in an Angle From the Moon",
+   "date": "2026-06-12",
+   "kind": "web"
+  }
+ },
+ "rejected": [
+  {
+   "s": "S40",
+   "reason": "Internally inconsistent: gives the gandanta zone as '16°40′ Cancer to 3°20′ Scorpio' (a Cancer–Scorpio 'junction'), then corrects itself mid-list; contradicts its own 3°20′ statement and every other source. Not used for any rule."
+  }
+ ],
+ "verified": {
+  "date": "2026-12-03",
+  "sources": [
+   "S1",
+   "S2",
+   "S3",
+   "S5",
+   "S7",
+   "S21",
+   "S35",
+   "S49"
+  ],
+  "corrections": [
+   "S35 'Fiery signs' refers to the Ascendant's tattwa (was applied to the Moon).",
+   "S35 'stars of Venus or Saturn' applies only to Leo/Cancer/Scorpio/Aries Moons (was applied to every Moon)."
+  ]
+ },
+ "rules": [
+  {
+   "id": "WR-MANGAL",
+   "name": "Mangal (Kuja) Dosha / Manglik",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Manglik",
+    "Mangal Dosha",
+    "Kuja Dosha"
+   ],
+   "area": "Marriage and partnership",
+   "formation": {
+    "text": "Mars in the 1st, 2nd, 4th, 7th, 8th or 12th house counted from the Lagna, the Moon or Venus.",
+    "c": {
+     "t": "or",
+     "any": [
+      {
+       "t": "inH",
+       "p": 2,
+       "h": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        12
+       ],
+       "from": "lagna"
+      },
+      {
+       "t": "inH",
+       "p": 2,
+       "h": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        12
+       ],
+       "from": 1
+      },
+      {
+       "t": "inH",
+       "p": 2,
+       "h": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        12
+       ],
+       "from": 5
+      }
+     ]
+    },
+    "views": [
+     {
+      "s": "S5",
+      "q": "You are Manglik (you have Mangal dosha, also called Kuja dosha) when Mars sits in the 1st, 2nd, 4th, 7th, 8th or 12th house of your Vedic birth chart, counted from the Lagna"
+     },
+     {
+      "s": "S1",
+      "q": "Some traditions also count from the Moon and from Venus in addition to the ascendant, which widens the net further."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "five-house",
+     "text": "Five-house list (no 2nd house): 1, 4, 7, 8, 12 from Lagna, Moon or Venus",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": 2,
+        "h": [
+         1,
+         4,
+         7,
+         8,
+         12
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": 2,
+        "h": [
+         1,
+         4,
+         7,
+         8,
+         12
+        ],
+        "from": 1
+       },
+       {
+        "t": "inH",
+        "p": 2,
+        "h": [
+         1,
+         4,
+         7,
+         8,
+         12
+        ],
+        "from": 5
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S4",
+       "q": "When Maṅgala occupies the first, fourth, seventh, eighth or twelfth house counted from the lagna, the chart is said to carry kuja doṣa"
+      },
+      {
+       "s": "S2",
+       "q": "The 2nd house (family and speech) is a later addition that South Indian practice adopted; most North Indian lists leave it out"
+      }
+     ]
+    },
+    {
+     "id": "lagna-only",
+     "text": "Counted from the Lagna only",
+     "c": {
+      "t": "inH",
+      "p": 2,
+      "h": [
+       1,
+       2,
+       4,
+       7,
+       8,
+       12
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S5",
+       "q": "The Lagna is the primary reference, and in much of South India it is the only one."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "mangal",
+    "views": [
+     {
+      "s": "S2",
+      "q": "The widely used percentage scale assigns 50% to the 12th house, 60% to the 1st, 80% to the 2nd and 4th, and 100% to the 7th and 8th."
+     },
+     {
+      "s": "S5",
+      "q": "Our Kundali grades it as Mild (one reference), Moderate (two) or High (all three). A recognised cancellation lowers a Moderate or High grade by one step."
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "sun-sat-node-with-mars",
+     "text": "Saturn, Rahu, Ketu or the Sun in the same sign as Mars (raises severity)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "same",
+        "a": 6,
+        "b": 2
+       },
+       {
+        "t": "same",
+        "a": 7,
+        "b": 2
+       },
+       {
+        "t": "same",
+        "a": 8,
+        "b": 2
+       },
+       {
+        "t": "same",
+        "a": 0,
+        "b": 2
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "When Saturn, Rahu, Ketu or the Sun shares the sign with Mars, the traditional severity rises further, up to 250%.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "own-exalted",
+     "text": "Mars in its own sign (Aries, Scorpio) or exalted (Capricorn)",
+     "c": {
+      "t": "dig",
+      "p": 2,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "Mars in its own sign (Aries, Scorpio) or exalted (Capricorn) – Jataka Parijata.",
+       "e": "cancel"
+      },
+      {
+       "s": "S1",
+       "q": "A well-placed Mars behaves quite differently from an afflicted one, and the dosha is held to be substantially reduced or removed.",
+       "e": "cancel"
+      },
+      {
+       "s": "S5",
+       "q": "Mars in its own signs (Aries or Scorpio) or exalted in Capricorn is said to act constructively rather than destructively.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "raman-sign-house",
+     "text": "Sign-in-house exceptions (from the Lagna): Gemini/Virgo in 2nd, Aries/Scorpio in 4th, Capricorn/Cancer in 7th, Sagittarius/Pisces in 8th, Taurus/Libra in 12th",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           2
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           2,
+           5
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           4
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           0,
+           7
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           7
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           9,
+           3
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           8
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           8,
+           11
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           12
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           1,
+           6
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "The sign-in-house exceptions from B.V. Raman’s Muhurtha: Gemini or Virgo in the 2nd, Aries or Scorpio in the 4th, Capricorn or Cancer in the 7th, Sagittarius or Pisces in the 8th, Taurus or Libra in the 12th, and Mars in Aquarius or Leo anywhere.",
+       "e": "cancel"
+      },
+      {
+       "s": "S1",
+       "q": "Mars in the second house in Gemini or Virgo, in the fourth in Aries or Scorpio, in the seventh in Capricorn or Cancer, in the eighth in Sagittarius or Pisces, in the twelfth in Taurus or Libra — each is treated as an exception in common practice.",
+       "e": "cancel"
+      }
+     ],
+     "interp": "Houses counted from the Lagna (S1/S2 state the house without a reference point; S3 applies its version from Lagna, Moon or Venus)."
+    },
+    {
+     "id": "aquarius-leo",
+     "text": "Mars in Aquarius or Leo (any house)",
+     "c": {
+      "t": "inS",
+      "p": 2,
+      "signs": [
+       10,
+       4
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "The sign-in-house exceptions from B.V. Raman’s Muhurtha: Gemini or Virgo in the 2nd, Aries or Scorpio in the 4th, Capricorn or Cancer in the 7th, Sagittarius or Pisces in the 8th, Taurus or Libra in the 12th, and Mars in Aquarius or Leo anywhere.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "s3-sign-house",
+     "text": "Scribd rules 1, 5-9: sign exceptions per house, counted from the Lagna, the Moon and Venus (every afflicting reference must be covered)",
+     "c": {
+      "t": "mangalRef",
+      "table": {
+       "2": [
+        0,
+        7,
+        2,
+        5
+       ],
+       "4": [
+        0,
+        7,
+        9,
+        3,
+        6,
+        1
+       ],
+       "7": [
+        0,
+        7,
+        9,
+        3
+       ],
+       "8": [
+        8,
+        11,
+        3,
+        9
+       ],
+       "12": [
+        2,
+        5,
+        1,
+        6
+       ]
+      }
+     },
+     "views": [
+      {
+       "s": "S3",
+       "q": "If Kuja occupies Mesha, Vrischika, Mithuna or Kanya rasis (signs owned by Kujahimself and Budha), and such signs happen to be the 2nd sign from Lagna,Moon or Venus, then there is no evil effect from Kuja Dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S3",
+       "q": "If Kuja occupies signs owned by Venus (Tula or Vrishabha), or it's own signs(Mesha or Vrischika), and it happens to be in the 4th sign counted from Lagna,Moon or Venus, then there is no evil effect from Kuja Dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S3",
+       "q": "Even if Kuja is in the 7th counted from Lagna, Moon or Venus, if the signoccupied is mesha, Kataka, Vrischika or Makara, there is no evil effect fromKuja Dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S3",
+       "q": "If Kuja is in the 8th sign counted from Lagna, Moon or Venus, and if such a signis Dhanus or Meena (signs owned by Jupiter), or Kataka (debilatation sign for Mars), or Makara (exaltation sign for Mars), then there is no evil effect fromKuja Dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S3",
+       "q": "If Kuja occupies the 12th sign counted from Lagna, Moon or Venus and if thesign is owned by Mercury or Venus, then there is no evil effect from KujaDosha.",
+       "e": "cancel"
+      }
+     ],
+     "interp": "Rule 1 (4th/7th in Aries, Scorpio, Capricorn, Cancer) is merged into the 4th and 7th rows. The 1st house has no sign row in S3. Each reference (Lagna/Moon/Venus) that puts Mars in a dosha house must be covered."
+    },
+    {
+     "id": "aje-lagne",
+     "text": "Muhurta verse “Aje lagne…”: Aries in the 1st, Cancer in the 8th, Sagittarius in the 12th",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           1
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           0
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           8
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           3
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 2,
+          "h": [
+           12
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inS",
+          "p": 2,
+          "signs": [
+           8
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "The parallel muhurta verse (“Aje lagne…”) adds Aries in the 1st, Cancer in the 8th and Sagittarius in the 12th. The two lists disagree slightly at the 8th house, so each applied item names its source.",
+       "e": "cancel"
+      },
+      {
+       "s": "S5",
+       "q": "Our Kundali also checks Mars in Aries in the 1st, in Scorpio in the 4th, in Capricorn in the 7th and in Sagittarius in the 12th.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "yogakaraka-lagna",
+     "text": "Cancer or Leo Lagna (Mars rules a kendra and a trikona)",
+     "c": {
+      "t": "lagnaIn",
+      "signs": [
+       3,
+       4
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "Yogakaraka Mars: for Cancer and Leo ascendants Mars rules the best houses and gives no dosha from the Lagna – Jataka Parijata.",
+       "e": "reduce"
+      },
+      {
+       "s": "S5",
+       "q": "Some lists exempt Cancer and Leo rising.",
+       "e": "cancel"
+      },
+      {
+       "s": "S3",
+       "q": "People who are born with lagna in the signs owned by Sun or Moon do not have Kuja Dosha.",
+       "e": "cancel"
+      }
+     ],
+     "interp": "S2 removes only the count from the Lagna (encoded as 'weakens' for the whole dosha); S3 and S5 exempt the chart outright."
+    },
+    {
+     "id": "jupiter",
+     "text": "Jupiter conjunct or aspecting Mars",
+     "c": {
+      "t": "ca",
+      "a": 4,
+      "b": 2
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "Jupiter conjunct or aspecting Mars – Muhurtha Chintamani; the most respected aspect-based cancellation.",
+       "e": "cancel"
+      },
+      {
+       "s": "S5",
+       "q": "Jupiter, the great benefic, in the same sign as Mars or casting its aspect on it (from the 5th, 7th or 9th sign) is widely held to neutralise the dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S1",
+       "q": "Where Jupiter conjoins Mars or aspects it, the harsher expression is tempered.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "mercury",
+     "text": "Mercury conjunct or aspecting Mars",
+     "c": {
+      "t": "ca",
+      "a": 3,
+      "b": 2
+     },
+     "views": [
+      {
+       "s": "S3",
+       "q": "is either aspected by or conjoined with Jupiter (Guru) or Mercury(Budha), then the evil results of Kuja Dosha stand mitigated.",
+       "e": "cancel"
+      },
+      {
+       "s": "S5",
+       "q": "Some texts, the Jataka Parijata among them, extend this to Mercury.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "movable",
+     "text": "Mars in a movable sign (Aries, Cancer, Libra, Capricorn)",
+     "c": {
+      "t": "inS",
+      "p": 2,
+      "signs": [
+       0,
+       3,
+       6,
+       9
+      ]
+     },
+     "views": [
+      {
+       "s": "S3",
+       "q": "If Kuja occupies any of the Chara Rasis (Mesha, Kataka, Tula and Makara) ... then the evil results of Kuja Dosha will be mitigated.",
+       "e": "cancel"
+      },
+      {
+       "s": "S5",
+       "q": "The Jataka Chandrika is cited for a broader exception when Mars is in a movable sign (Aries, Cancer, Libra or Capricorn).",
+       "e": "cancel"
+      },
+      {
+       "s": "S2",
+       "q": "Softening factors that are shown but never change the verdict: Mars in a movable sign",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "sat-node-contact",
+     "text": "Saturn, Rahu or Ketu conjunct or aspecting Mars",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "ca",
+        "a": 6,
+        "b": 2
+       },
+       {
+        "t": "ca",
+        "a": 7,
+        "b": 2
+       },
+       {
+        "t": "ca",
+        "a": 8,
+        "b": 2
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S3",
+       "q": "Some Sages opine that if Saturn, Rahu or Ketu conjoin or aspect Kuja, then the evil effects of Kuja Dosha are cancelled.",
+       "e": "cancel"
+      },
+      {
+       "s": "S2",
+       "q": "When Saturn, Rahu, Ketu or the Sun shares the sign with Mars, the traditional severity rises further",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "saturn-aspect",
+     "text": "Saturn aspects Mars",
+     "c": {
+      "t": "asp",
+      "a": 6,
+      "b": 2
+     },
+     "views": [
+      {
+       "s": "S1",
+       "q": "Where it aspects Mars, the impulsive quality the dosha is concerned with is held in check, and several schools treat this as mitigating.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "moon-with-mars",
+     "text": "Moon conjunct Mars",
+     "c": {
+      "t": "same",
+      "a": 1,
+      "b": 2
+     },
+     "views": [
+      {
+       "s": "S1",
+       "q": "A strong Moon in conjunction is read similarly, softening rather than removing.",
+       "e": "reduce"
+      },
+      {
+       "s": "S3",
+       "q": "So also, Moon and Kuja in conjunction assure that no evil isproduced due to Kuja Dosha.",
+       "e": "cancel"
+      },
+      {
+       "s": "S2",
+       "q": "Moon conjunct Mars",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "debilitated",
+     "text": "Mars debilitated (Cancer)",
+     "c": {
+      "t": "dig",
+      "p": 2,
+      "d": [
+       "debilitated"
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "debilitated Mars (texts genuinely disagree on this one)",
+       "e": "reduce"
+      },
+      {
+       "s": "S5",
+       "q": "The Muhurta Chintamani is cited for a version of this rule for Mars in the 4th and 7th houses, which also includes Cancer, Mars's sign of debilitation.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "seventh-venus",
+     "text": "7th lord strong and Venus well placed",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "dig",
+        "p": {
+         "lord": 7
+        },
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 5,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S1",
+       "q": "Where the seventh lord is strong and Venus is well placed, the chart supports marriage regardless of where Mars sits.",
+       "e": "reduce"
+      }
+     ],
+     "interp": "“Strong / well placed” read as own sign, moolatrikona or exaltation."
+    },
+    {
+     "id": "age-28",
+     "text": "Dosha ends at age 28",
+     "c": null,
+     "views": [
+      {
+       "s": "S2",
+       "q": "No classical text gives an age limit. ... We display it as a note, never as a rule.",
+       "e": "note"
+      },
+      {
+       "s": "S4",
+       "q": "I have only found this age clause in secondary compilations and have not traced it to a primary verse I can cite with confidence.",
+       "e": "note"
+      },
+      {
+       "s": "S1",
+       "q": "Treat this as the softest of the conditions. It is practice convention rather than a firm rule",
+       "e": "note"
+      }
+     ],
+     "apply": false
+    },
+    {
+     "id": "tuesday",
+     "text": "Born on a Tuesday",
+     "c": null,
+     "views": [
+      {
+       "s": "S2",
+       "q": "A folk rule that appears on some sites without any classical citation we could trace. Not applied.",
+       "e": "note"
+      }
+     ],
+     "apply": false
+    },
+    {
+     "id": "nak-exempt",
+     "text": "South Indian nakshatra exemptions (13 nakshatras; the source names only Ashwini, Pushya, Swati, Revati)",
+     "c": {
+      "t": "nak",
+      "p": 1,
+      "naks": [
+       0,
+       7,
+       14,
+       26
+      ]
+     },
+     "views": [
+      {
+       "s": "S2",
+       "q": "The South Indian parihara tradition exempts births under thirteen nakshatras including Ashwini, Pushya, Swati and Revati. Regional, respectable, and shown as a note when it matches your chart.",
+       "e": "note"
+      }
+     ],
+     "interp": "Only the four nakshatras the source names are checked (Moon's nakshatra); the other nine are not named and are not guessed.",
+     "apply": false
+    },
+    {
+     "id": "both-partners",
+     "text": "Both partners Manglik (matching only)",
+     "c": null,
+     "views": [
+      {
+       "s": "S2",
+       "q": "It applies to couples, not to an individual chart, so it appears in guidance rather than in the verdict.",
+       "e": "note"
+      },
+      {
+       "s": "S4",
+       "q": "If the two people being matched both carry the doṣa, it is cancelled.",
+       "e": "note"
+      }
+     ],
+     "apply": false
+    }
+   ],
+   "timing": {
+    "dasha": [
+     2
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   },
+   "app_overlap": "The app's own Manglik check lives in Marriage matching (Kuta Milan); it counts Lagna/Moon/Venus and notes own/exalted Mars. This section applies the full cited cancellation list."
+  },
+  {
+   "id": "WR-KEMADRUMA",
+   "name": "Kemadruma Yoga",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Kemadruma"
+   ],
+   "area": "Mind, support, finances",
+   "formation": {
+    "text": "No planet other than the Sun, Rahu and Ketu in the 2nd or 12th sign from the Moon.",
+    "c": {
+     "t": "occ",
+     "h": [
+      2,
+      12
+     ],
+     "from": 1,
+     "pool": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "min": 1,
+     "neg": true
+    },
+    "views": [
+     {
+      "s": "S6",
+      "q": "Kemadruma yoga forms when no planet other than the Sun, Rahu and Ketu is in the 2nd or 12th sign from the Moon."
+     },
+     {
+      "s": "S9",
+      "q": "Kemadruma is in BPHS at 37.11-13, in the Lunar Yogas chapter with Sunapha, Anapha and Duradhara"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "strict-kendra",
+     "text": "Stricter definition: also no planet in a kendra from the Moon",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "occ",
+        "h": [
+         2,
+         12
+        ],
+        "from": 1,
+        "pool": [
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "min": 1,
+        "neg": true
+       },
+       {
+        "t": "occ",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1,
+        "pool": [
+         0,
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "min": 1,
+        "neg": true
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S9",
+       "q": "(3) no planet sits in a kendra from the Moon (1st, 4th, 7th, 10th from the Moon). All three conditions must hold simultaneously."
+      }
+     ]
+    }
+   ],
+   "strength": [
+    {
+     "id": "moon-dusthana",
+     "text": "Moon in a dusthana (6, 8, 12)",
+     "c": {
+      "t": "inH",
+      "p": 1,
+      "h": [
+       6,
+       8,
+       12
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S9",
+       "q": "The yoga is strongest in its negative effects when the Moon is in a dusthana (6, 8, 12) without any cancellation.",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "moon-weak",
+     "text": "Moon debilitated or waning",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": 1,
+        "d": [
+         "debilitated"
+        ]
+       },
+       {
+        "t": "tithi",
+        "lo": 16,
+        "hi": 30
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S9",
+       "q": "strength in the negative sense increases when the Moon is also debilitated, waning, or closely afflicted by malefics",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "kendra-lagna",
+     "text": "A planet (other than the Moon) in a kendra from the Lagna",
+     "c": {
+      "t": "occ",
+      "h": [
+       1,
+       4,
+       7,
+       10
+      ],
+      "from": "lagna",
+      "pool": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "min": 1
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "Any planet other than the Moon in the 1st, 4th, 7th or 10th house",
+       "e": "cancel"
+      },
+      {
+       "s": "S8",
+       "q": "Presence of planets in kendras from the Lagna. When this happens, the adverse Kemadruma yields place to a highly benefic Kalpadruma yoga",
+       "e": "cancel"
+      },
+      {
+       "s": "S7",
+       "q": "If any Kendra from Lagna is occupied by planets, Kemadruma is cancelled.",
+       "e": "cancel"
+      }
+     ],
+     "interp": "Sun to Saturn counted; Rahu/Ketu not counted (the formation itself leaves the nodes out)."
+    },
+    {
+     "id": "moon-kendra-lagna",
+     "text": "Moon in a kendra from the Lagna",
+     "c": {
+      "t": "inH",
+      "p": 1,
+      "h": [
+       1,
+       4,
+       7,
+       10
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S9",
+       "q": "BPHS builds one into the definition, a Moon in a kendra from the Lagna.",
+       "e": "cancel"
+      },
+      {
+       "s": "S10",
+       "q": "Phaladīpikā (6.5) says Kemadruma does not form when the Moon is in a kendra, is joined by a planet, or has a planet in a kendra from it",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "kendra-moon",
+     "text": "Mars, Mercury, Jupiter, Venus or Saturn in a kendra from the Moon",
+     "c": {
+      "t": "occ",
+      "h": [
+       1,
+       4,
+       7,
+       10
+      ],
+      "from": 1,
+      "pool": [
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "min": 1
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "Any planet in the 1st, 4th, 7th or 10th sign counted from the Moon",
+       "e": "cancel"
+      },
+      {
+       "s": "S7",
+       "q": "If any planet other than the Sun occupies any Kendra from the Moon, Kemadruma is cancelled.",
+       "e": "cancel"
+      },
+      {
+       "s": "S8",
+       "q": "Presence of planets in kendras from the Moon.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "sun-kendra-moon",
+     "text": "Only the Sun in a kendra from the Moon",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "occ",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1,
+        "pool": [
+         0
+        ],
+        "min": 1
+       },
+       {
+        "t": "occ",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1,
+        "pool": [
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "min": 1,
+        "neg": true
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "Any planet in the 1st, 4th, 7th or 10th sign counted from the Moon",
+       "e": "cancel"
+      },
+      {
+       "s": "S7",
+       "q": "If any planet other than the Sun occupies any Kendra from the Moon, Kemadruma is cancelled.",
+       "e": "note"
+      }
+     ]
+    },
+    {
+     "id": "moon-joined",
+     "text": "A planet in the same sign as the Moon",
+     "c": {
+      "t": "occ",
+      "h": [
+       1
+      ],
+      "from": 1,
+      "pool": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "min": 1
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "A planet in the same sign as the Moon",
+       "e": "cancel"
+      },
+      {
+       "s": "S10",
+       "q": "is joined by a planet",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "jupiter-aspect",
+     "text": "Jupiter aspects the Moon",
+     "c": {
+      "t": "asp",
+      "a": 4,
+      "b": 1
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "Jupiter aspecting the Moon (5th, 7th or 9th aspect)",
+       "e": "cancel"
+      },
+      {
+       "s": "S9",
+       "q": "the Moon aspected by Jupiter or Venus, the Moon conjunct a benefic, and a full Moon by paksha bala, are practitioner rules without a verse behind them in these three texts.",
+       "e": "note"
+      }
+     ]
+    },
+    {
+     "id": "strong-moon",
+     "text": "Strong Moon: own sign / exaltation, or high paksha bala (Shukla 11 to Krishna 5)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": 1,
+        "d": [
+         "own",
+         "exalted"
+        ]
+       },
+       {
+        "t": "tithi",
+        "lo": 11,
+        "hi": 20
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S6",
+       "q": "A bright, waxing Moon, or the Moon in its own sign or exaltation",
+       "e": "cancel"
+      },
+      {
+       "s": "S10",
+       "q": "High Paksha Bala The Moon is strong and bright (Shukla Paksha 11 to Krishna Paksha 05).",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "moon-kendra-jup",
+     "text": "Moon in a kendra and aspected by Jupiter",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": 1,
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "asp",
+        "a": 4,
+        "b": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S7",
+       "q": "If the Moon is placed in a Kendra (1st, 4th, 7th, 10th) and Jupiter aspects the Moon, Kemadruma is cancelled.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "venus-jup-kendra",
+     "text": "Venus aspected by Jupiter from a kendra",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "asp",
+        "a": 4,
+        "b": 5
+       },
+       {
+        "t": "inH",
+        "p": 4,
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S7",
+       "q": "If Venus is aspected by Jupiter from a Kendra, Kemadruma gets cancelled.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "full-moon-lagna",
+     "text": "Full Moon in the Lagna with a benefic",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": 1,
+        "h": [
+         1
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "tithi",
+        "lo": 15,
+        "hi": 15
+       },
+       {
+        "t": "same",
+        "a": 1,
+        "b": [
+         3,
+         4,
+         5
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S7",
+       "q": "If the Full Moon is conjoined with benefic planets and placed in Lagna, Kemadruma is cancelled.",
+       "e": "cancel"
+      },
+      {
+       "s": "S8",
+       "q": "A full Moon occupying the Lagna in conjunction with a benefic planet.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "moon-exalted-10",
+     "text": "Moon exalted in the 10th and aspected by a benefic",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": 1,
+        "h": [
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "dig",
+        "p": 1,
+        "d": [
+         "exalted"
+        ]
+       },
+       {
+        "t": "asp",
+        "a": [
+         3,
+         4,
+         5
+        ],
+        "b": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S8",
+       "q": "The Moon exalted in the tenth house and aspected by a benefic.",
+       "e": "cancel"
+      }
+     ]
+    }
+   ],
+   "not_encoded": [
+    {
+     "text": "Moon in the Navamsa in exaltation or 'the house of a very friendly planet', aspected by Jupiter (S8 g)",
+     "reason": "'very friendly' is not defined by the source and the aspect frame (D1 or D9) is not stated."
+    },
+    {
+     "text": "All planets aspecting the Moon (S8 c; S10 'Planets aspect the Moon')",
+     "reason": "Sources differ between 'all planets' and 'planets'; not applied to avoid guessing."
+    }
+   ],
+   "timing": {
+    "dasha": [
+     1
+    ],
+    "views": [
+     {
+      "s": "S6",
+      "q": "Like other Moon yogas, Kemadruma is felt most: in the Moon’s own dasa (10 years in the Vimshottari system) and Moon bhuktis; during long transits of Saturn over the natal Moon, such as Sade Sati"
+     }
+    ]
+   },
+   "app_overlap": "Also checked by the app's core yoga rules and the encyclopedia (GDYE); this section applies the web cancellation list with each source's stance."
+  },
+  {
+   "id": "WR-GAJAKESARI",
+   "name": "Gaja Kesari Yoga",
+   "kind": "yoga",
+   "tone": "good",
+   "aliases": [
+    "Gajakesari",
+    "Gaja Kesari",
+    "Gaja-Kesari"
+   ],
+   "area": "Status, wisdom, reputation",
+   "formation": {
+    "text": "Jupiter in the 1st, 4th, 7th or 10th sign counted from the Moon.",
+    "c": {
+     "t": "inH",
+     "p": 4,
+     "h": [
+      1,
+      4,
+      7,
+      10
+     ],
+     "from": 1
+    },
+    "views": [
+     {
+      "s": "S19",
+      "q": "This yoga forms when Jupiter is in the same house as the Moon, or in the 4th, 7th, or 10th house from the Moon"
+     },
+     {
+      "s": "S69",
+      "q": "Gaja Kesari yoga forms when Jupiter stands in a kendra, an angle, counted from the Moon: the 1st, 4th, 7th, or 10th sign"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "bphs-strict",
+     "text": "BPHS 36.3-4 (stricter): Jupiter in a kendra from Lagna or Moon, joined or aspected by another benefic, not debilitated, combust or in an enemy sign",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "inH",
+          "p": 4,
+          "h": [
+           1,
+           4,
+           7,
+           10
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "inH",
+          "p": 4,
+          "h": [
+           1,
+           4,
+           7,
+           10
+          ],
+          "from": 1
+         }
+        ]
+       },
+       {
+        "t": "ca",
+        "a": [
+         1,
+         3,
+         5
+        ],
+        "b": 4
+       },
+       {
+        "t": "dig",
+        "p": 4,
+        "d": [
+         "debilitated"
+        ],
+        "neg": true
+       },
+       {
+        "t": "combustApp",
+        "p": 4,
+        "neg": true
+       },
+       {
+        "t": "dig",
+        "p": 4,
+        "d": [
+         "rel-1",
+         "rel-2"
+        ],
+        "neg": true
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S17",
+       "q": "at 36.3-4 Jupiter must be in an angle from the ascendant or from the Moon, must be conjunct or aspected by another benefic, and must at the same time avoid debilitation, combustion and an inimical sign."
+      }
+     ],
+     "interp": "'Another benefic' = Moon, Mercury or Venus."
+    }
+   ],
+   "strength": [
+    {
+     "id": "jup-dignified",
+     "text": "Jupiter in own sign or exalted",
+     "c": {
+      "t": "dig",
+      "p": 4,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S18",
+       "q": "Jupiter in its own signs (Sagittarius, Pisces) or in Cancer (exaltation): This is the clearest amplifier.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "moon-dignified",
+     "text": "Moon in own sign or exalted",
+     "c": {
+      "t": "dig",
+      "p": 1,
+      "d": [
+       "own",
+       "exalted"
+      ]
+     },
+     "views": [
+      {
+       "s": "S18",
+       "q": "Moon in its own sign (Cancer) or exaltation (Taurus): A strong Moon is a better receiver.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "1st-10th",
+     "text": "Jupiter 1st or 10th from the Moon",
+     "c": {
+      "t": "inH",
+      "p": 4,
+      "h": [
+       1,
+       10
+      ],
+      "from": 1
+     },
+     "views": [
+      {
+       "s": "S18",
+       "q": "The kendra involved being the 1st or 10th from Moon: These two angles tend to deliver more tangible worldly results than the 4th or 7th",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "benefic-aspect",
+     "text": "Venus or Mercury aspects Jupiter",
+     "c": {
+      "t": "asp",
+      "a": [
+       3,
+       5
+      ],
+      "b": 4
+     },
+     "views": [
+      {
+       "s": "S17",
+       "q": "Aspects from other benefics (Venus, Mercury) onto the Jupiter-Moon configuration further strengthen it.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "waxing",
+     "text": "Moon waxing",
+     "c": {
+      "t": "tithi",
+      "lo": 1,
+      "hi": 15
+     },
+     "views": [
+      {
+       "s": "S69",
+       "q": "For the Moon: is it bright, waxing rather than newly dark?",
+       "e": "support"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "jup-debilitated",
+     "text": "Jupiter debilitated (Capricorn)",
+     "c": {
+      "t": "dig",
+      "p": 4,
+      "d": [
+       "debilitated"
+      ]
+     },
+     "views": [
+      {
+       "s": "S16",
+       "q": "Debilitation without Neecha Bhanga (cancellation of debilitation) is another clear cancellation.",
+       "e": "cancel"
+      },
+      {
+       "s": "S69",
+       "q": "The yoga still forms, since the rule only counts the angle from the Moon, but a debilitated Jupiter, in sidereal Capricorn, gives a muted version of the promise.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "jup-combust",
+     "text": "Jupiter combust",
+     "c": {
+      "t": "combustApp",
+      "p": 4
+     },
+     "views": [
+      {
+       "s": "S16",
+       "q": "Combustion is the most commonly overlooked killer.",
+       "e": "cancel"
+      },
+      {
+       "s": "S17",
+       "q": "Cancelling factors include: ... Jupiter being combust or retrograde in 6/8/12",
+       "e": "cancel"
+      },
+      {
+       "s": "S19",
+       "q": "If either planet is weak, combust, or affected by malefics, the yoga’s power drops or disappears.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "jup-enemy",
+     "text": "Jupiter in an enemy sign",
+     "c": {
+      "t": "dig",
+      "p": 4,
+      "d": [
+       "rel-1",
+       "rel-2"
+      ]
+     },
+     "views": [
+      {
+       "s": "S16",
+       "q": "Where the yoga breaks down is Guru in enemy or debilitation signs.",
+       "e": "cancel"
+      },
+      {
+       "s": "S19",
+       "q": "Jupiter is weak (debilitated, combust—very close to the Sun, retrograde, or in enemy sign).",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "moon-near-sun",
+     "text": "Moon within 5° of the Sun",
+     "c": {
+      "t": "sep",
+      "a": 1,
+      "b": 0,
+      "max": 5
+     },
+     "views": [
+      {
+       "s": "S17",
+       "q": "Cancelling factors include: the Moon being weak (within five degrees of the Sun",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "moon-debilitated",
+     "text": "Moon debilitated (Scorpio)",
+     "c": {
+      "t": "dig",
+      "p": 1,
+      "d": [
+       "debilitated"
+      ]
+     },
+     "views": [
+      {
+       "s": "S17",
+       "q": "debilitated in Scorpio without neechabhanga",
+       "e": "cancel"
+      },
+      {
+       "s": "S19",
+       "q": "The Moon is weak (debilitated, waning, very close to Rahu/Ketu, or afflicted by Saturn or Mars).",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "node-contact",
+     "text": "Jupiter or the Moon in the same sign as Rahu or Ketu",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "same",
+        "a": 4,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 1,
+        "b": [
+         7,
+         8
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S17",
+       "q": "close conjunction of either planet with Rahu or Ketu",
+       "e": "cancel"
+      },
+      {
+       "s": "S16",
+       "q": "Heavy affliction by Rahu (especially conjunction) distorts Guru's significations",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "dusthana",
+     "text": "Jupiter or the Moon in the 6th, 8th or 12th from the Lagna",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": 4,
+        "h": [
+         6,
+         8,
+         12
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": 1,
+        "h": [
+         6,
+         8,
+         12
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S19",
+       "q": "Either planet is in the 6th, 8th, or 12th house (called dusthana houses).",
+       "e": "reduce"
+      },
+      {
+       "s": "S18",
+       "q": "Combustion of Jupiter or placement in the 6th, 8th, or 12th from the Ascendant (while still in a kendra from Moon) also reduces real-world impact significantly.",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     4,
+     1
+    ],
+    "views": [
+     {
+      "s": "S18",
+      "q": "Jupiter Mahadasha: The most direct trigger."
+     },
+     {
+      "s": "S17",
+      "q": "Most often in the second half of life, particularly during Jupiter or Moon Mahadashas."
+     }
+    ],
+    "notes": [
+     {
+      "text": "Retrograde Jupiter: not a cancellation, recognition tends to come later.",
+      "c": {
+       "t": "retro",
+       "p": 4
+      },
+      "views": [
+       {
+        "s": "S18",
+        "q": "Jupiter retrograde: Not a cancellation, but retrograde Jupiter often produces delayed recognition — the influence arrives, but later than expected."
+       }
+      ]
+     }
+    ]
+   },
+   "app_overlap": "Also detected by the app's core rules and GDYE. This section adds the web cancellation views (some sites cancel, others only weaken)."
+  },
+  {
+   "id": "WR-NEECHABHANGA",
+   "name": "Neecha Bhanga (cancellation of debilitation)",
+   "kind": "yoga",
+   "tone": "good",
+   "aliases": [
+    "Neecha Bhanga",
+    "Neechabhanga",
+    "Neech Bhang"
+   ],
+   "area": "The debilitated planet's own significations",
+   "each": {
+    "planets": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "when": {
+     "t": "dig",
+     "p": "X",
+     "d": [
+      "debilitated"
+     ]
+    }
+   },
+   "formation": {
+    "text": "A debilitated planet with at least one of the five Phaladeepika 7.26-30 formulations true.",
+    "c": {
+     "t": "and",
+     "all": [
+      {
+       "t": "dig",
+       "p": "X",
+       "d": [
+        "debilitated"
+       ]
+      },
+      {
+       "t": "or",
+       "any": [
+        {
+         "t": "or",
+         "any": [
+          {
+           "t": "inH",
+           "p": "Xdisp",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": "lagna"
+          },
+          {
+           "t": "inH",
+           "p": "Xdisp",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": 1
+          }
+         ]
+        },
+        {
+         "t": "or",
+         "any": [
+          {
+           "t": "inH",
+           "p": "Xexin",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": "lagna"
+          },
+          {
+           "t": "inH",
+           "p": "Xexin",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": 1
+          }
+         ]
+        },
+        {
+         "t": "relH",
+         "a": "Xdisp",
+         "b": "XexLord",
+         "k": [
+          1,
+          4,
+          7,
+          10
+         ]
+        },
+        {
+         "t": "asp",
+         "a": "Xdisp",
+         "b": "X"
+        },
+        {
+         "t": "or",
+         "any": [
+          {
+           "t": "inH",
+           "p": "Xdisp",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": "lagna"
+          },
+          {
+           "t": "inH",
+           "p": "Xdisp",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": 1
+          },
+          {
+           "t": "inH",
+           "p": "XexLord",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": "lagna"
+          },
+          {
+           "t": "inH",
+           "p": "XexLord",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": 1
+          }
+         ]
+        },
+        {
+         "t": "or",
+         "any": [
+          {
+           "t": "inH",
+           "p": "X",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": "lagna"
+          },
+          {
+           "t": "inH",
+           "p": "X",
+           "h": [
+            1,
+            4,
+            7,
+            10
+           ],
+           "from": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "views": [
+     {
+      "s": "S21",
+      "q": "The note after verse 30 gives five kinds of Neecha Bhanga. ... Treat them as five source formulations, not five points to add mechanically."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "later-only",
+     "text": "Cancelled only by later-practice conditions (none of the five formulations true)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "dig",
+        "p": "X",
+        "d": [
+         "debilitated"
+        ]
+       },
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "or",
+          "any": [
+           {
+            "t": "inH",
+            "p": "Xdisp",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": "lagna"
+           },
+           {
+            "t": "inH",
+            "p": "Xdisp",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": 1
+           }
+          ]
+         },
+         {
+          "t": "or",
+          "any": [
+           {
+            "t": "inH",
+            "p": "Xexin",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": "lagna"
+           },
+           {
+            "t": "inH",
+            "p": "Xexin",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": 1
+           }
+          ]
+         },
+         {
+          "t": "relH",
+          "a": "Xdisp",
+          "b": "XexLord",
+          "k": [
+           1,
+           4,
+           7,
+           10
+          ]
+         },
+         {
+          "t": "asp",
+          "a": "Xdisp",
+          "b": "X"
+         },
+         {
+          "t": "or",
+          "any": [
+           {
+            "t": "inH",
+            "p": "Xdisp",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": "lagna"
+           },
+           {
+            "t": "inH",
+            "p": "Xdisp",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": 1
+           },
+           {
+            "t": "inH",
+            "p": "XexLord",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": "lagna"
+           },
+           {
+            "t": "inH",
+            "p": "XexLord",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": 1
+           }
+          ]
+         },
+         {
+          "t": "or",
+          "any": [
+           {
+            "t": "inH",
+            "p": "X",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": "lagna"
+           },
+           {
+            "t": "inH",
+            "p": "X",
+            "h": [
+             1,
+             4,
+             7,
+             10
+            ],
+            "from": 1
+           }
+          ]
+         }
+        ],
+        "neg": true
+       },
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "ca",
+          "a": "Xexin",
+          "b": "X"
+         },
+         {
+          "t": "d9",
+          "p": "X",
+          "d": [
+           "exalted",
+           "own"
+          ]
+         },
+         {
+          "t": "retro",
+          "p": "X"
+         },
+         {
+          "t": "same",
+          "a": "Xdisp",
+          "b": "X"
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S23",
+       "q": "Later practice / contested: the planet conjunct or aspected by its exaltation lord, exalted in the navamsa (D9), in parivartana with its dispositor, conjunct its dispositor or a planet exalted in its sign, retrograde (contested)",
+       "e": "note"
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "count",
+    "views": [
+     {
+      "s": "S22",
+      "q": "Two conditions met is a stronger case than one, and every classical commentator treats it that way even though none of them state a scoring rule."
+     },
+     {
+      "s": "S23",
+      "q": "lists which fire (grouped by source, never summed into a strength score)"
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "F1a",
+     "text": "Lord of the debilitation sign in a kendra from the Lagna or the Moon (Phaladeepika 7.26)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": "Xdisp",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": "Xdisp",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "The lord of the debilitation sign, or the planet that is exalted in that sign, is in a Kendra house (1st, 4th, 7th, or 10th) from the Ascendant or Moon.",
+       "e": "support"
+      },
+      {
+       "s": "S20",
+       "q": "The dispositor (lord of the sign where the planet is debilitated) sits in a kendra (1/4/7/10) from the Lagna or the Moon.",
+       "e": "support"
+      },
+      {
+       "s": "S22",
+       "q": "The lord of the sign in which the graha is debilitated occupies a kendra from the Lagna or from the Moon.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "F1b",
+     "text": "Planet exalted in that sign in a kendra from the Lagna or the Moon (Phaladeepika 7.26)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": "Xexin",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": "Xexin",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "Mars is debilitated in Cancer. The Moon rules Cancer, and Jupiter is exalted there. If the Moon or Jupiter is in a Kendra from the Lagna or Moon, this formulation applies.",
+       "e": "support"
+      },
+      {
+       "s": "S22",
+       "q": "The graha that would be exalted in that same sign occupies a kendra from the Lagna or from the Moon.",
+       "e": "support"
+      }
+     ],
+     "interp": "For the Moon (debilitated in Scorpio) no visible graha is exalted there; S21: 'No planet among the seven visible grahas has a standard exaltation in Scorpio.' The item is then not applicable."
+    },
+    {
+     "id": "F2",
+     "text": "Lord of the debilitation sign and lord of the planet's exaltation sign in mutual kendras (Phaladeepika 7.27)",
+     "c": {
+      "t": "relH",
+      "a": "Xdisp",
+      "b": "XexLord",
+      "k": [
+       1,
+       4,
+       7,
+       10
+      ]
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "The lord of the debilitation sign and the lord of the debilitated planet's own exaltation sign are in Kendra positions from each other.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "F3",
+     "text": "Lord of the debilitation sign aspects the debilitated planet (Phaladeepika 7.28)",
+     "c": {
+      "t": "asp",
+      "a": "Xdisp",
+      "b": "X"
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "verse 28 requires an aspect from the lord of the debilitation sign. It does not say that an aspect from the lord of the planet's exaltation sign is enough.",
+       "e": "support"
+      },
+      {
+       "s": "S22",
+       "q": "The debilitated graha is aspected by the lord of its own sign of debilitation.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "F4",
+     "text": "Lord of the debilitation sign or of the exaltation sign in a kendra from the Lagna or the Moon (Phaladeepika 7.29)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": "Xdisp",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": "Xdisp",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1
+       },
+       {
+        "t": "inH",
+        "p": "XexLord",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": "XexLord",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "The lord of the debilitation sign, or the lord of the debilitated planet's exaltation sign, is in a Kendra from the Ascendant or Moon.",
+       "e": "support"
+      },
+      {
+       "s": "S23",
+       "q": "the dispositor, the planet exalted in the debilitation sign, or the lord of the planet’s exaltation sign in a kendra from the Lagna or Moon",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "F5",
+     "text": "The debilitated planet itself in a kendra from the Lagna or the Moon (Phaladeepika 7.30 note)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": "X",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": "X",
+        "h": [
+         1,
+         4,
+         7,
+         10
+        ],
+        "from": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S21",
+       "q": "If the debilitated planet occupies the 1st, 4th, 7th, or 10th house from the Ascendant or Moon, this formulation applies.",
+       "e": "support"
+      },
+      {
+       "s": "S22",
+       "q": "The debilitated graha occupies a kendra from the Lagna while the Lagna lord is strong.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "exin-aspect",
+     "text": "Planet exalted in that sign conjunct or aspecting the debilitated planet",
+     "c": {
+      "t": "ca",
+      "a": "Xexin",
+      "b": "X"
+     },
+     "views": [
+      {
+       "s": "S22",
+       "q": "The debilitated graha is aspected by the graha that is exalted in that sign.",
+       "e": "support"
+      },
+      {
+       "s": "S20",
+       "q": "The debilitated planet is aspected by or conjunct its dispositor, or the planet exalted in that sign.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "d9",
+     "text": "Exalted (or own sign) in the Navamsa",
+     "c": {
+      "t": "d9",
+      "p": "X",
+      "d": [
+       "exalted",
+       "own"
+      ]
+     },
+     "views": [
+      {
+       "s": "S22",
+       "q": "The debilitated graha attains exaltation, or its own sign, in the navāṁśa.",
+       "e": "support"
+      },
+      {
+       "s": "S23",
+       "q": "Later practice / contested: ... exalted in the navamsa (D9)",
+       "e": "note"
+      }
+     ]
+    },
+    {
+     "id": "retro",
+     "text": "Debilitated planet retrograde",
+     "c": {
+      "t": "retro",
+      "p": "X"
+     },
+     "views": [
+      {
+       "s": "S22",
+       "q": "The debilitated graha is retrograde.",
+       "e": "support"
+      },
+      {
+       "s": "S23",
+       "q": "the retrograde reading (Uttara Kalamrita) is flagged separately as contested, since its sources disagree",
+       "e": "note"
+      }
+     ]
+    },
+    {
+     "id": "disp-conj",
+     "text": "Conjunct its dispositor",
+     "c": {
+      "t": "same",
+      "a": "Xdisp",
+      "b": "X"
+     },
+     "views": [
+      {
+       "s": "S23",
+       "q": "conjunct its dispositor or a planet exalted in its sign",
+       "e": "note"
+      },
+      {
+       "s": "S20",
+       "q": "The debilitated planet is aspected by or conjunct its dispositor",
+       "e": "support"
+      }
+     ]
+    }
+   ],
+   "cancel": [],
+   "timing": {
+    "dasha": [
+     "X"
+    ],
+    "views": [
+     {
+      "s": "S20",
+      "q": "Like all yogas, Neech Bhang fruits during the dasha and antardasha of the planet involved (and its associated planets), confirmed by transits."
+     },
+     {
+      "s": "S20",
+      "q": "Struggle usually comes first. The debilitation is real before it’s cancelled, so early-life difficulty in that planet’s area is common; the elevation follows."
+     }
+    ]
+   },
+   "app_overlap": "The Planet delivery section (GDPD) shows the app engine's own NB1-NB4 checks; this section shows the five Phaladeepika formulations and later-practice conditions source by source."
+  },
+  {
+   "id": "WR-VIPARITA",
+   "name": "Viparita Raja Yoga (Harsha / Sarala / Vimala)",
+   "kind": "yoga",
+   "tone": "good",
+   "aliases": [
+    "Viparita",
+    "Vipreet",
+    "Harsha",
+    "Sarala",
+    "Vimala"
+   ],
+   "area": "Rise through adversity",
+   "each": {
+    "lords": [
+     6,
+     8,
+     12
+    ],
+    "names": {
+     "6": "Harsha",
+     "8": "Sarala",
+     "12": "Vimala"
+    }
+   },
+   "formation": {
+    "text": "Lord of the 6th, 8th or 12th placed in the 6th, 8th or 12th house.",
+    "c": {
+     "t": "inH",
+     "p": "X",
+     "h": [
+      6,
+      8,
+      12
+     ],
+     "from": "lagna"
+    },
+    "views": [
+     {
+      "s": "S24",
+      "q": "the lord of the 6th, 8th or 12th house sits in one of those same three houses"
+     },
+     {
+      "s": "S27",
+      "q": "6th lord in the 8th or 12th house = Harsha Yoga 2. 8th lord in the 6th or 12th house = Sarala Yoga 3. 12th lord in the 6th or 8th house = Vimala Yoga"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "phaladeepika",
+     "text": "Phaladeepika condition: the 6th house under a natural malefic (occupation or aspect)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": "X",
+        "h": [
+         6,
+         8,
+         12
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "occ",
+          "h": [
+           6
+          ],
+          "from": "lagna",
+          "pool": [
+           0,
+           2,
+           6,
+           7,
+           8
+          ],
+          "min": 1
+         },
+         {
+          "t": "aspH",
+          "a": [
+           0,
+           2,
+           6,
+           7,
+           8
+          ],
+          "h": 6
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S26",
+       "q": "provided that the sixth house comes under the influence of at least a natural malefic planet either by occupancy or by aspect."
+      }
+     ]
+    },
+    {
+     "id": "rajadhirajeshwara",
+     "text": "Uttara Kalamrita 4: 8th lord in 6/12, 6th lord in 8/12 and 12th lord in 6/8 together (Rajadhirajeshwara)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": {
+         "lord": 8
+        },
+        "h": [
+         6,
+         12
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": {
+         "lord": 6
+        },
+        "h": [
+         8,
+         12
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": {
+         "lord": 12
+        },
+        "h": [
+         6,
+         8
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S26",
+       "q": "The lord of the eighth is either in the sixth or twelfth house, the lord of the sixth is in the eighth or twelfth house and the lord of the twelfth house is in the sixth or eighth house then a powerful Vipreet Rajyoga known as Rajadhirajeshwara Yoga results"
+      }
+     ]
+    }
+   ],
+   "strength": [
+    {
+     "id": "dignified",
+     "text": "Forming planet in own sign or exalted inside the dusthana",
+     "c": {
+      "t": "dig",
+      "p": "X",
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S28",
+       "q": "Placement in their own sign or an exaltation sign inside a dusthana house significantly amplifies the effect.",
+       "e": "support"
+      },
+      {
+       "s": "S24",
+       "q": "In its own dusthana (6th lord in the 6th, 8th lord in the 8th, 12th lord in the 12th) | The classic form, graded very strong",
+       "e": "support"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "own-dusthana",
+     "text": "Lord sits in its own dusthana (6th lord in 6th etc.) - is that the yoga?",
+     "c": {
+      "t": "inH",
+      "p": "X",
+      "h": "Xown",
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S24",
+       "q": "Some definitions count only a lord placed in a different dusthana ... Others include the lord sitting in its own dusthana. Nyovah includes both and grades the own-house case higher.",
+       "e": "note"
+      },
+      {
+       "s": "S27",
+       "q": "Classical texts do not count these placements as Vipreet Raj Yoga; they are simply the dusthana lords in their own domains",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "good-lordship",
+     "text": "The forming planet also owns a kendra or trikona",
+     "c": {
+      "t": "alsoOwns",
+      "p": "X",
+      "h": [
+       1,
+       4,
+       5,
+       7,
+       9,
+       10
+      ]
+     },
+     "views": [
+      {
+       "s": "S25",
+       "q": "If the duḥsthāna lord in question also owns a kendra or a trikoṇa, then damaging it damages something you very much do need, and the clean reversal is gone.",
+       "e": "cancel"
+      },
+      {
+       "s": "S27",
+       "q": "The yoga-forming planet should not simultaneously be a major kendra or trikona lord for the ascendant",
+       "e": "reduce"
+      },
+      {
+       "s": "S28",
+       "q": "If one of the dusthana lords simultaneously rules a kendra or trikona house as a functional benefic for that ascendant, ... part of the yoga logic weakens",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "combust4",
+     "text": "Forming planet within 4° of the Sun",
+     "c": {
+      "t": "sep",
+      "a": "X",
+      "b": 0,
+      "max": 4
+     },
+     "views": [
+      {
+       "s": "S28",
+       "q": "Combustion within four degrees of the Sun neutralises the planet's capacity to deliver results.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "debilitated",
+     "text": "Forming planet debilitated",
+     "c": {
+      "t": "dig",
+      "p": "X",
+      "d": [
+       "debilitated"
+      ]
+     },
+     "views": [
+      {
+       "s": "S28",
+       "q": "They should not be debilitated unless a neecha-bhanga also exists in the chart.",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     "X"
+    ],
+    "views": [
+     {
+      "s": "S24",
+      "q": "The yoga is expected to show up mainly in the Mahadasha and Antardasha of the planet that forms it"
+     },
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   },
+   "app_overlap": "The app's core rules and GDYE also list Viparita yogas; the disputed own-house case and the kendra/trikona-lordship objection are shown here."
+  },
+  {
+   "id": "WR-PARIVARTANA",
+   "name": "Parivartana (sign exchange): Maha / Khala / Dainya",
+   "kind": "yoga",
+   "tone": "mixed",
+   "aliases": [
+    "Parivartana",
+    "Maha Yoga",
+    "Khala",
+    "Dainya"
+   ],
+   "area": "The two exchanged houses",
+   "each": {
+    "exchange": true
+   },
+   "formation": {
+    "text": "Two planets each in the other's sign. Maha: lords of 1, 2, 4, 5, 7, 9, 10, 11; Khala: the 3rd lord with one of those; Dainya: a 6th, 8th or 12th lord involved.",
+    "c": {
+     "t": "exchX"
+    },
+    "views": [
+     {
+      "s": "S63",
+      "q": "28 + 30 + 8 = 66, so every possible exchange falls into exactly one group."
+     },
+     {
+      "s": "S65",
+      "q": "The mutual exchange of signs between lords of favourable bhavas viz the lords of the 2nd, the kendras, the trikonas and the 11th bhava, produce twenty-eight auspicious yogas known as Maha yogas"
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [
+    {
+     "id": "dignity",
+     "text": "One of the two exchanging planets debilitated (gains less)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": "X",
+        "d": [
+         "debilitated"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": "Y",
+        "d": [
+         "debilitated"
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S63",
+       "q": "A planet that is debilitated in the exchange sign still gains from the link, but less.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "uk-dusthana",
+     "text": "Exchange between two dusthana lords (6/8/12) with no other planet involved",
+     "c": {
+      "t": "exchDus"
+     },
+     "views": [
+      {
+       "s": "S65",
+       "q": "Kalidasa in his Uttara Kalamrita (vide verse IV.22) offers a slightly differing view; he states that mutual exchange of signs between the lords of the 6th, the 8th and the 12th confer good results provided they are not associated with the lords of other bhavas",
+       "e": "reduce"
+      },
+      {
+       "s": "S64",
+       "q": "By Phaladeepika it is Dainya; by Uttara Kalamrita the native may be a king.",
+       "e": "note"
+      }
+     ],
+     "interp": "'Not associated' read as: no other planet in either sign and no other planet aspecting either planet."
+    }
+   ],
+   "timing": {
+    "dasha": [
+     "X",
+     "Y"
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "If a parivartana exists between the 8th and 12th lords, both their dashas become important windows."
+     },
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   },
+   "app_overlap": "The app's core rules list exchanges in the 'Exchange' category; the Maha/Khala/Dainya split and the Uttara Kalamrita counter-view are added here."
+  },
+  {
+   "id": "WR-KALASARPA",
+   "name": "Kala Sarpa Yoga / Kaal Sarp Dosh",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Kala Sarpa",
+    "Kaal Sarp",
+    "Kalsarp"
+   ],
+   "area": "Whole chart (nodal axis)",
+   "formation": {
+    "text": "All seven planets (Sun to Saturn) on one side of the Rahu-Ketu axis, by longitude.",
+    "c": {
+     "t": "kalaSarpa"
+    },
+    "views": [
+     {
+      "s": "S11",
+      "q": "All seven classical grahas (Surya, Chandra, Mangal, Budha, Guru, Shukra, Shani) are placed on one side of the Rahu-Ketu axis."
+     },
+     {
+      "s": "S12",
+      "q": "Kaal Sarp is formed when all seven of the classical planets — Sun, Moon, Mars, Mercury, Jupiter, Venus and Saturn — fall on one side of the axis running between Rahu and Ketu."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "partial-6",
+     "text": "Partial: six planets enclosed, one outside",
+     "c": {
+      "t": "kalaSarpaPartial"
+     },
+     "views": [
+      {
+       "s": "S11",
+       "q": "Partial Kala Sarpa: six grahas within the semicircle with one outlier graha placed on the opposite side. Strict practitioners refuse to call this Kala Sarpa at all."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "kalasarpa",
+    "views": [
+     {
+      "s": "S14",
+      "q": "A âperfect yoga is when (a) Rahu and Ketu occupy their opposing signs and have no association with any other planet; (b) the sapta grahas, Sun to Saturn, lie exclusively within the Rahu/Ketu axis ... and (c) each of the signs holds at least one of the seven planets."
+     },
+     {
+      "s": "S11",
+      "q": "These twelve names are not uniformly attested across sources, and different commentators give different correspondences."
+     },
+     {
+      "s": "S13",
+      "q": "Some astrologers also consider the \"ascending\" form (planets moving from Rahu toward Ketu) as more challenging than the \"descending\" form (planets moving from Ketu toward Rahu)."
+     },
+     {
+      "s": "S15",
+      "q": "When all planets move from Rahu toward Ketu (clockwise in the South Indian chart), it's called Ascending Kaal Sarp Yoga — considered slightly more favorable"
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "lum-node",
+     "text": "Sun or Moon in the same sign as a node",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "same",
+        "a": 0,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 1,
+        "b": [
+         7,
+         8
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S14",
+       "q": "Are the Sun or Moon associated with the nodes? Even in the absence of an eclipse, the alignment of the nodes on either luminary is negative.",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "mars-sat-aspect",
+     "text": "Mars or Saturn aspects a node",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "asp",
+        "a": 2,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "asp",
+        "a": 6,
+        "b": [
+         7,
+         8
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S14",
+       "q": "Do Mars or Saturn aspect the nodes? The influence of malefics has a negative effect, further aggravating the nature of the nodes.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects Rahu or Ketu",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "asp",
+        "a": 4,
+        "b": 7
+       },
+       {
+        "t": "asp",
+        "a": 4,
+        "b": 8
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S11",
+       "q": "Aspect of Guru on the Rahu-Ketu axis, which tempers the yoga substantially.",
+       "e": "reduce"
+      },
+      {
+       "s": "S15",
+       "q": "Kaal Sarp Dosh is cancelled (nullified) when: ... Jupiter aspects Rahu or Ketu directly",
+       "e": "cancel"
+      },
+      {
+       "s": "S13",
+       "q": "If a strong benefic (Jupiter, Venus) aspects Rahu or Ketu, the malefic effects are significantly reduced",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "planet-on-node",
+     "text": "A planet in the same sign as Rahu or Ketu",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "same",
+        "a": 0,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 1,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 2,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 3,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 4,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 5,
+        "b": [
+         7,
+         8
+        ]
+       },
+       {
+        "t": "same",
+        "a": 6,
+        "b": [
+         7,
+         8
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S15",
+       "q": "Kaal Sarp Dosh is cancelled (nullified) when: any planet is conjunct Rahu or Ketu (breaks the hemming)",
+       "e": "cancel"
+      },
+      {
+       "s": "S13",
+       "q": "If any planet is conjunct Rahu or Ketu (in the same sign), some astrologers consider the yoga broken",
+       "e": "cancel"
+      },
+      {
+       "s": "S14",
+       "q": "A âpartialâ yoga is when the seven planets gather exclusively on one side or the other of the Rahu/Ketu axis but one (or more) of the planets is in one (or both) of the signs occupied by the nodes.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "node-exalted",
+     "text": "Rahu in Taurus/Gemini or Ketu in Scorpio/Sagittarius (node 'exaltation' - disputed signs)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inS",
+        "p": 7,
+        "signs": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "inS",
+        "p": 8,
+        "signs": [
+         7,
+         8
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S13",
+       "q": "If Rahu or Ketu are in their exaltation signs, the yoga may actually give positive results — though which signs those are is disputed: the commoner reckoning exalts Rahu in Taurus and Ketu in Scorpio, while other authorities name Gemini and Sagittarius instead",
+       "e": "reduce"
+      },
+      {
+       "s": "S11",
+       "q": "Dignity of Rahu or Ketu in their own or exalted signs (Rahu in Mithuna or Vrishabha; Ketu in Dhanu or Vrischika, with some variation across sources).",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "lagna-lord",
+     "text": "Lagna lord exalted or in own sign",
+     "c": {
+      "t": "dig",
+      "p": {
+       "lord": 1
+      },
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S12",
+       "q": "An exalted or own-sign lagna lord. A strong ascendant lord is read as carrying the chart through the constraint.",
+       "e": "reduce"
+      },
+      {
+       "s": "S13",
+       "q": "If the Lagna lord is very strong (exalted, Vargottama, or in own sign), the native has sufficient strength to overcome Kaal Sarp effects",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "benefic-kendra",
+     "text": "Jupiter or Venus strong in the 1st, 4th, 5th, 7th, 9th or 10th",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 4,
+          "h": [
+           1,
+           4,
+           5,
+           7,
+           9,
+           10
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "dig",
+          "p": 4,
+          "d": [
+           "exalted",
+           "own",
+           "moola"
+          ]
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "inH",
+          "p": 5,
+          "h": [
+           1,
+           4,
+           5,
+           7,
+           9,
+           10
+          ],
+          "from": "lagna"
+         },
+         {
+          "t": "dig",
+          "p": 5,
+          "d": [
+           "exalted",
+           "own",
+           "moola"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S12",
+       "q": "Jupiter or Venus well placed in the 1st, 4th, 5th, 7th, 9th or 10th is held to substantially reduce the effect.",
+       "e": "reduce"
+      }
+     ],
+     "interp": "'Well placed' read as own sign, moolatrikona or exaltation."
+    },
+    {
+     "id": "upachaya",
+     "text": "Rahu or Ketu in the 3rd, 6th or 11th",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "inH",
+        "p": 7,
+        "h": [
+         3,
+         6,
+         11
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": 8,
+        "h": [
+         3,
+         6,
+         11
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S12",
+       "q": "Rahu or Ketu in the 3rd, 6th or 11th. The upachaya houses, where a malefic grows into strength rather than obstruction.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "any-dignified",
+     "text": "Any planet exalted or in own sign",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": 0,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 1,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 2,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 3,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 4,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 5,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 6,
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S15",
+       "q": "any planet is in exaltation or own sign (strength overcomes the serpent's grip)",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "not-classical",
+     "text": "Not named in BPHS or Phaladeepika",
+     "c": null,
+     "views": [
+      {
+       "s": "S15",
+       "q": "Classical texts like Brihat Parashara Hora Shastra and Phaladeepika do not mention it by name",
+       "e": "note"
+      }
+     ],
+     "apply": false
+    }
+   ],
+   "timing": {
+    "dasha": [
+     7,
+     8
+    ],
+    "transit": "nodalReturn",
+    "views": [
+     {
+      "s": "S15",
+      "q": "It activates most strongly during Rahu or Ketu Mahadasha/Antardasha periods, during eclipses (especially those falling on your natal Rahu-Ketu axis), and when transiting Rahu-Ketu return to their natal positions (approximately every 18.6 years)."
+     }
+    ],
+    "notes": [
+     {
+      "text": "Intensity said to fall with age",
+      "c": null,
+      "views": [
+       {
+        "s": "S13",
+        "q": "The yoga's intensity reduces with age — effects are strongest before age 33 and diminish significantly after age 48",
+        "e": "note"
+       }
+      ]
+     }
+    ]
+   },
+   "app_overlap": "The app's core rules include a Kala Sarpa check; GDYE has it under the encyclopedia. Classes, direction naming conflicts and cancellations are shown here."
+  },
+  {
+   "id": "WR-GURUCHANDAL",
+   "name": "Guru Chandal Yoga (Jupiter with Rahu)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Guru Chandal",
+    "Guru Chandala"
+   ],
+   "area": "Beliefs, teachers, ethics, children",
+   "formation": {
+    "text": "Jupiter in the same sign as Rahu.",
+    "c": {
+     "t": "same",
+     "a": 4,
+     "b": 7
+    },
+    "views": [
+     {
+      "s": "S29",
+      "q": "Guru Chandal Yog is Jupiter sharing a sign with Rahu. That is the whole classical condition."
+     },
+     {
+      "s": "S33",
+      "q": "When Jupiter and Rahu occupy the same sign in a natal chart, classical texts call it Guru Chandala Yoga"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "rahu-aspect",
+     "text": "Diluted form: Rahu aspects Jupiter (no conjunction)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "same",
+        "a": 4,
+        "b": 7,
+        "neg": true
+       },
+       {
+        "t": "asp",
+        "a": 7,
+        "b": 4
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S30",
+       "q": "Aspect form: Brihaspati aspected by Rahu (the 5th and 9th aspects of Rahu, per some commentators) without conjunction. This is a diluted form, and some practitioners do not consider it Guru Chandal at all."
+      }
+     ]
+    },
+    {
+     "id": "ketu",
+     "text": "Jupiter with Ketu (several authorities give it a different name and reading)",
+     "c": {
+      "t": "same",
+      "a": 4,
+      "b": 8
+     },
+     "views": [
+      {
+       "s": "S29",
+       "q": "With Ketu several authorities give it a different name and a different reading altogether - Rahu amplifies, Ketu subtracts."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "orb",
+    "a": 4,
+    "b": 7,
+    "bands": [
+     {
+      "s": "S29",
+      "q": "beyond about twelve degrees most astrologers read it as loose",
+      "cuts": [
+       [
+        12,
+        "close (≤12°)"
+       ],
+       [
+        999,
+        "loose (>12°)"
+       ]
+      ]
+     },
+     {
+      "s": "S33",
+      "q": "Within 5 degrees, the conjunction is tight ... Between 5 and 15 degrees in the same sign, the conjunction still functions ... Beyond 15 degrees apart, the conjunction is weak",
+      "cuts": [
+       [
+        5,
+        "tight (≤5°)"
+       ],
+       [
+        15,
+        "functioning (5–15°)"
+       ],
+       [
+        999,
+        "weak (>15°)"
+       ]
+      ]
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "cap",
+     "text": "Jupiter debilitated in Capricorn",
+     "c": {
+      "t": "dig",
+      "p": 4,
+      "d": [
+       "debilitated"
+      ]
+     },
+     "views": [
+      {
+       "s": "S33",
+       "q": "In Capricorn (Jupiter's debilitation), the conjunction is most challenging",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "jup-dignified",
+     "text": "Jupiter in own sign (Sagittarius, Pisces) or exalted (Cancer)",
+     "c": {
+      "t": "dig",
+      "p": 4,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S29",
+       "q": "Guru chandal yog cancellation is not a single rule but four softeners the texts accept: Jupiter in its own sign (Sagittarius, Pisces) or exalted (Cancer)",
+       "e": "reduce"
+      },
+      {
+       "s": "S30",
+       "q": "strong dignity of Guru in its own or exalted sign",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "wide-gap",
+     "text": "Jupiter more than 12° from Rahu",
+     "c": {
+      "t": "sep",
+      "a": 4,
+      "b": 7,
+      "min": 12
+     },
+     "views": [
+      {
+       "s": "S29",
+       "q": "the degree gap beyond twelve",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "d9-strong",
+     "text": "Jupiter own or exalted in the Navamsa",
+     "c": {
+      "t": "d9",
+      "p": 4,
+      "d": [
+       "own",
+       "exalted"
+      ]
+     },
+     "views": [
+      {
+       "s": "S29",
+       "q": "Jupiter’s strength in the Navamsa",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "venus-aspect",
+     "text": "Venus aspects (or joins) the conjunction",
+     "c": {
+      "t": "ca",
+      "a": 5,
+      "b": 4
+     },
+     "views": [
+      {
+       "s": "S29",
+       "q": "a benefic aspect on the conjunction (Venus or a strong Moon)",
+       "e": "reduce"
+      },
+      {
+       "s": "S30",
+       "q": "Traditional cancellation factors for Guru Chandal include the aspect of Shukra",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "trikona",
+     "text": "Conjunction in the 5th or 9th house",
+     "c": {
+      "t": "inH",
+      "p": 4,
+      "h": [
+       5,
+       9
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S30",
+       "q": "placement of the yoga in a trikona house (5, 9) where its dharmic dimension is structurally supported",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "retro",
+     "text": "Jupiter retrograde",
+     "c": {
+      "t": "retro",
+      "p": 4
+     },
+     "views": [
+      {
+       "s": "S30",
+       "q": "a Guru that is retrograde (which some commentators read as allowing the native to work the yoga internally rather than acting it out)",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dashaPairs": [
+     [
+      4,
+      7
+     ],
+     [
+      7,
+      4
+     ]
+    ],
+    "dasha": [
+     4,
+     7
+    ],
+    "views": [
+     {
+      "s": "S33",
+      "q": "The conjunction's full force is felt during the Jupiter mahadasha with Rahu antardasha, or its mirror — the Rahu mahadasha with Jupiter antardasha."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-GRAHAN",
+   "name": "Grahan Dosha (Sun or Moon with Rahu/Ketu)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Grahan",
+    "Grahana"
+   ],
+   "area": "Father / authority (Sun) or mind / mother (Moon)",
+   "each": {
+    "planets": [
+     0,
+     1
+    ],
+    "names": {
+     "0": "Surya Grahan",
+     "1": "Chandra Grahan"
+    }
+   },
+   "formation": {
+    "text": "The Sun or the Moon in the same sign as Rahu or Ketu.",
+    "c": {
+     "t": "same",
+     "a": "X",
+     "b": [
+      7,
+      8
+     ]
+    },
+    "views": [
+     {
+      "s": "S31",
+      "q": "Grahan Dosha is formed when the Sun or Moon is conjoined with Rahu or Ketu in the same sign"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "orb10",
+     "text": "Closer-orb tradition: within 10° of the node",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "sep",
+        "a": "X",
+        "b": 7,
+        "max": 10
+       },
+       {
+        "t": "sep",
+        "a": "X",
+        "b": 8,
+        "max": 10
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S31",
+       "q": "Some traditions specify a closer orb requirement (within 8° or 10° of exact conjunction), while others accept same-sign placement as sufficient."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "orbNode",
+    "bands": [
+     {
+      "s": "S31",
+      "q": "A close conjunction (within 5° to 8° of exact same-degree placement) produces the strongest dosha effects. A wider conjunction (10° to 15° apart but still in the same sign) produces weaker effects.",
+      "cuts": [
+       [
+        8,
+        "strongest (≤8°)"
+       ],
+       [
+        15,
+        "weaker (8–15°)"
+       ],
+       [
+        999,
+        "minimal (>15°)"
+       ]
+      ]
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "dusthana",
+     "text": "In the 6th, 8th or 12th house",
+     "c": {
+      "t": "inH",
+      "p": "X",
+      "h": [
+       6,
+       8,
+       12
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S31",
+       "q": "Grahan Dosha occurring in trikona houses (1st, 5th, 9th) is generally considered weaker in destructive effect than the same conjunction in dussthana houses (6th, 8th, 12th).",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects the luminary",
+     "c": {
+      "t": "asp",
+      "a": 4,
+      "b": "X"
+     },
+     "views": [
+      {
+       "s": "S31",
+       "q": "Jupiter aspecting the Sun (in Surya Grahan Dosha) or the Moon (in Chandra Grahan Dosha) substantially cancels or mitigates the dosha’s effects.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "dignified",
+     "text": "Luminary in own sign or exalted",
+     "c": {
+      "t": "dig",
+      "p": "X",
+      "d": [
+       "own",
+       "exalted",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S31",
+       "q": "The Sun placed in Leo (own sign) or Aries (exaltation) substantially reduces Surya Grahan Dosha effects ... The Moon placed in Cancer (own sign) or Taurus (exaltation, deepest at 3°) substantially reduces Chandra Grahan Dosha effects.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "trikona",
+     "text": "In the 1st, 5th or 9th house",
+     "c": {
+      "t": "inH",
+      "p": "X",
+      "h": [
+       1,
+       5,
+       9
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S31",
+       "q": "Grahan Dosha occurring in trikona houses (1st, 5th, 9th) is generally considered weaker in destructive effect",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     "X",
+     7,
+     8
+    ],
+    "views": [
+     {
+      "s": "S31",
+      "q": "Grahan Dosha typically fructifies during dasha periods involving the planets in the configuration."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-VISH",
+   "name": "Vish Yoga (Saturn with the Moon)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Vish Yoga",
+    "Visha"
+   ],
+   "area": "Mind, emotional life, mother",
+   "formation": {
+    "text": "Saturn and the Moon in the same sign.",
+    "c": {
+     "t": "same",
+     "a": 6,
+     "b": 1
+    },
+    "views": [
+     {
+      "s": "S57",
+      "q": "Saturn and Moon placed in the same sign constitute Vish Yoga regardless of the exact degree separation"
+     },
+     {
+      "s": "S58",
+      "q": "Formation: Moon and Saturn are conjunct in the same sign, or Saturn occupies the Moon's 8th house."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "sat-8-moon",
+     "text": "Saturn in the 8th from the Moon",
+     "c": {
+      "t": "inH",
+      "p": 6,
+      "h": [
+       8
+      ],
+      "from": 1
+     },
+     "views": [
+      {
+       "s": "S58",
+       "q": "or Saturn occupies the Moon's 8th house."
+      }
+     ]
+    },
+    {
+     "id": "sat-aspect",
+     "text": "Saturn aspects the Moon",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "same",
+        "a": 6,
+        "b": 1,
+        "neg": true
+       },
+       {
+        "t": "asp",
+        "a": 6,
+        "b": 1
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S57",
+       "q": "Vish Yoga ... is formed when Saturn and Moon are conjoined in the same sign, or when Saturn closely aspects the Moon."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "orb",
+    "a": 6,
+    "b": 1,
+    "bands": [
+     {
+      "s": "S57",
+      "q": "A close conjunction (within 5° to 10° of exact same-degree placement) produces the strongest effects. A wider conjunction (15° to 25° apart but still in the same sign) produces meaningfully weaker effects.",
+      "cuts": [
+       [
+        10,
+        "strongest (≤10°)"
+       ],
+       [
+        15,
+        "strong (10–15°)"
+       ],
+       [
+        999,
+        "weaker (>15°)"
+       ]
+      ]
+     }
+    ]
+   },
+   "strength": [],
+   "cancel": [
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects the Moon",
+     "c": {
+      "t": "asp",
+      "a": 4,
+      "b": 1
+     },
+     "views": [
+      {
+       "s": "S57",
+       "q": "Jupiter aspecting the Moon or the sign containing the Saturn-Moon conjunction substantially cancels or mitigates Vish Yoga.",
+       "e": "reduce"
+      },
+      {
+       "s": "S58",
+       "q": "Jupiter aspecting the Moon dramatically reduces the Vish Yoga's psychological weight",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "moon-dignified",
+     "text": "Moon in own sign or exalted",
+     "c": {
+      "t": "dig",
+      "p": 1,
+      "d": [
+       "own",
+       "exalted",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S57",
+       "q": "The Moon placed in Cancer (own sign) or Taurus (exaltation, deepest at 3°) substantially reduces Vish Yoga effects",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "sat-dignified",
+     "text": "Saturn in own sign or exalted",
+     "c": {
+      "t": "dig",
+      "p": 6,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S57",
+       "q": "Saturn placed in Capricorn or Aquarius (own signs) or Libra (exaltation, deepest at 20°) also reduces Vish Yoga effects.",
+       "e": "reduce"
+      },
+      {
+       "s": "S58",
+       "q": "Saturn in own sign or exaltation (Capricorn, Aquarius, Libra) functions more functionally, with less emotional toxicity",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "good-houses",
+     "text": "Moon and Saturn in the 9th, 10th or 11th",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inH",
+        "p": 1,
+        "h": [
+         9,
+         10,
+         11
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "inH",
+        "p": 6,
+        "h": [
+         9,
+         10,
+         11
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S58",
+       "q": "If both Moon and Saturn are in favorable houses (11th, 9th, 10th), material circumstances offset the psychological weight",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     1,
+     6
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-ANGARAK",
+   "name": "Angarak Dosha (Mars with Rahu)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Angarak",
+    "Angaraka"
+   ],
+   "area": "Temper, accidents, conflict",
+   "formation": {
+    "text": "Mars and Rahu in the same house.",
+    "c": {
+     "t": "same",
+     "a": 2,
+     "b": 7
+    },
+    "views": [
+     {
+      "s": "S58",
+      "q": "Formation: Mars and Rahu occupy the same house."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [],
+   "cancel": [
+    {
+     "id": "mars-own",
+     "text": "Mars in its own sign (Aries or Scorpio)",
+     "c": {
+      "t": "dig",
+      "p": 2,
+      "d": [
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S58",
+       "q": "Two conditions cancel Angarak Dosha, transforming explosive energy into directed power: 1. Mars in its own sign (Aries or Scorpio)",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects Mars",
+     "c": {
+      "t": "asp",
+      "a": 4,
+      "b": 2
+     },
+     "views": [
+      {
+       "s": "S58",
+       "q": "2. Jupiter aspects Mars: Jupiter's wisdom casts a purifying light on the Angarak combination.",
+       "e": "cancel"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     2,
+     7
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-SHRAPIT",
+   "name": "Shrapit Dosha (Saturn with Rahu)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Shrapit"
+   ],
+   "area": "Delays, burdens",
+   "formation": {
+    "text": "Saturn with Rahu (same sign).",
+    "c": {
+     "t": "same",
+     "a": 6,
+     "b": 7
+    },
+    "views": [
+     {
+      "s": "S32",
+      "q": "Shrapit Dosha is formed by Shani (Saturn) with Rahu. Its name carries the idea of a curse, but the configuration does not show that anyone has cursed you."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [],
+   "cancel": [
+    {
+     "id": "sat-well",
+     "text": "Saturn well placed (own sign or exalted)",
+     "c": {
+      "t": "dig",
+      "p": 6,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S32",
+       "q": "A well-placed Guru in Guru Chandal, or a well-placed Shani in Shrapit, changes how the pairing is read.",
+       "e": "reduce"
+      }
+     ],
+     "interp": "'Well placed' read as own sign, moolatrikona or exaltation."
+    },
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects the pair",
+     "c": {
+      "t": "asp",
+      "a": 4,
+      "b": 6
+     },
+     "views": [
+      {
+       "s": "S32",
+       "q": "Guru's drishti on a difficult yuti is also commonly counted as support.",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     6,
+     7
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-PITRA",
+   "name": "Pitra Dosha (ancestral affliction)",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Pitra",
+    "Pitru"
+   ],
+   "area": "Father, lineage, fortune",
+   "formation": {
+    "text": "At least one recorded indicator: Sun-Rahu, Saturn on the Sun, Rahu in the 9th, a weak 9th lord, or malefics in the 9th.",
+    "c": {
+     "t": "or",
+     "any": [
+      {
+       "t": "same",
+       "a": 0,
+       "b": 7
+      },
+      {
+       "t": "ca",
+       "a": 6,
+       "b": 0
+      },
+      {
+       "t": "inH",
+       "p": 7,
+       "h": [
+        9
+       ],
+       "from": "lagna"
+      },
+      {
+       "t": "or",
+       "any": [
+        {
+         "t": "dig",
+         "p": {
+          "lord": 9
+         },
+         "d": [
+          "debilitated"
+         ]
+        },
+        {
+         "t": "combustApp",
+         "p": {
+          "lord": 9
+         }
+        },
+        {
+         "t": "inH",
+         "p": {
+          "lord": 9
+         },
+         "h": [
+          6,
+          8,
+          12
+         ],
+         "from": "lagna"
+        }
+       ]
+      },
+      {
+       "t": "and",
+       "all": [
+        {
+         "t": "occ",
+         "h": [
+          9
+         ],
+         "from": "lagna",
+         "pool": [
+          0,
+          2,
+          6,
+          7,
+          8
+         ],
+         "min": 2
+        },
+        {
+         "t": "aspH",
+         "a": [
+          3,
+          4,
+          5
+         ],
+         "h": 9,
+         "neg": true
+        }
+       ]
+      }
+     ]
+    },
+    "views": [
+     {
+      "s": "S12",
+      "q": "It is indicated by affliction to the Sun, to the ninth house, or to the ninth lord, most often through conjunction with or aspect from Rahu, Ketu or Saturn."
+     },
+     {
+      "s": "S67",
+      "q": "the named dosha itself is a practice-level assembly of classical chart ingredients rather than a verse-defined condition."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "two-indicators",
+     "text": "Several indicators coincide (some schools require this)",
+     "c": {
+      "t": "countTrue",
+      "items": [
+       {
+        "t": "same",
+        "a": 0,
+        "b": 7
+       },
+       {
+        "t": "ca",
+        "a": 6,
+        "b": 0
+       },
+       {
+        "t": "inH",
+        "p": 7,
+        "h": [
+         9
+        ],
+        "from": "lagna"
+       },
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "dig",
+          "p": {
+           "lord": 9
+          },
+          "d": [
+           "debilitated"
+          ]
+         },
+         {
+          "t": "combustApp",
+          "p": {
+           "lord": 9
+          }
+         },
+         {
+          "t": "inH",
+          "p": {
+           "lord": 9
+          },
+          "h": [
+           6,
+           8,
+           12
+          ],
+          "from": "lagna"
+         }
+        ]
+       },
+       {
+        "t": "and",
+        "all": [
+         {
+          "t": "occ",
+          "h": [
+           9
+          ],
+          "from": "lagna",
+          "pool": [
+           0,
+           2,
+           6,
+           7,
+           8
+          ],
+          "min": 2
+         },
+         {
+          "t": "aspH",
+          "a": [
+           3,
+           4,
+           5
+          ],
+          "h": 9,
+          "neg": true
+         }
+        ]
+       }
+      ],
+      "min": 2
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "Some schools confirm the dosha only when several indicators coincide"
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "count",
+    "views": [
+     {
+      "s": "S66",
+      "q": "Some schools confirm the dosha only when several indicators coincide"
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "sun-rahu",
+     "text": "Sun with Rahu",
+     "c": {
+      "t": "same",
+      "a": 0,
+      "b": 7
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "the Sun-Rahu conjunction, especially in the first, fifth, ninth or tenth house, considered the strongest signal",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "sat-sun",
+     "text": "Saturn conjunct or aspecting the Sun",
+     "c": {
+      "t": "ca",
+      "a": 6,
+      "b": 0
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "Saturn conjunct, aspecting or exchanging with the Sun",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "rahu-9",
+     "text": "Rahu in the 9th",
+     "c": {
+      "t": "inH",
+      "p": 7,
+      "h": [
+       9
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "Rahu in the ninth house",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "l9-weak",
+     "text": "9th lord debilitated, combust or in 6/8/12",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": {
+         "lord": 9
+        },
+        "d": [
+         "debilitated"
+        ]
+       },
+       {
+        "t": "combustApp",
+        "p": {
+         "lord": 9
+        }
+       },
+       {
+        "t": "inH",
+        "p": {
+         "lord": 9
+        },
+        "h": [
+         6,
+         8,
+         12
+        ],
+        "from": "lagna"
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "the ninth lord debilitated, combust or placed in the sixth, eighth or twelfth house",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "mal-9",
+     "text": "Two or more malefics in the 9th without a benefic aspect",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "occ",
+        "h": [
+         9
+        ],
+        "from": "lagna",
+        "pool": [
+         0,
+         2,
+         6,
+         7,
+         8
+        ],
+        "min": 2
+       },
+       {
+        "t": "aspH",
+        "a": [
+         3,
+         4,
+         5
+        ],
+        "h": 9,
+        "neg": true
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "several malefics in the ninth house without a benefic aspect",
+       "e": "support"
+      }
+     ],
+     "interp": "'Several' read as two or more."
+    }
+   ],
+   "cancel": [
+    {
+     "id": "jupiter",
+     "text": "Jupiter aspects the 9th house or the Sun",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "aspH",
+        "a": 4,
+        "h": 9
+       },
+       {
+        "t": "asp",
+        "a": 4,
+        "b": 0
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "Jupiter's aspect on the ninth house or the Sun; benefics in the ninth house; the Sun in its own sign, Leo, or exalted in Aries ... Any of these is said to weaken or void the dosha.",
+       "e": "reduce"
+      },
+      {
+       "s": "S12",
+       "q": "Jupiter aspecting the ninth house or the Sun. Jupiter's aspect is protective here as elsewhere.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "benefic-9",
+     "text": "A benefic in the 9th",
+     "c": {
+      "t": "occ",
+      "h": [
+       9
+      ],
+      "from": "lagna",
+      "pool": [
+       3,
+       4,
+       5
+      ],
+      "min": 1
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "benefics in the ninth house",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "sun-dignified",
+     "text": "Sun in Leo or Aries",
+     "c": {
+      "t": "dig",
+      "p": 0,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S66",
+       "q": "the Sun in its own sign, Leo, or exalted in Aries",
+       "e": "reduce"
+      },
+      {
+       "s": "S12",
+       "q": "An exalted or own-sign Sun. The Sun in Simha or Mesha is not easily afflicted.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "l9-strong",
+     "text": "9th lord strong and unafflicted",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "dig",
+        "p": {
+         "lord": 9
+        },
+        "d": [
+         "exalted",
+         "own",
+         "moola"
+        ]
+       },
+       {
+        "t": "ca",
+        "a": [
+         6,
+         7,
+         8
+        ],
+        "b": {
+         "lord": 9
+        },
+        "neg": true
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S12",
+       "q": "A strong, unafflicted ninth lord. If the lord of the ninth is well placed and free of malefic influence, the affliction is read as substantially reduced.",
+       "e": "reduce"
+      }
+     ],
+     "interp": "Strong = own/moolatrikona/exalted; unafflicted = Saturn, Rahu and Ketu neither join nor aspect it."
+    }
+   ],
+   "timing": {
+    "dasha": [
+     0,
+     7,
+     {
+      "lord": 9
+     }
+    ],
+    "views": [
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-SHAKATA",
+   "name": "Shakata (Sakata) Yoga",
+   "kind": "dosha",
+   "tone": "bad",
+   "aliases": [
+    "Shakata",
+    "Sakata",
+    "Shakat"
+   ],
+   "area": "Fluctuating fortune",
+   "formation": {
+    "text": "The Moon in the 6th, 8th or 12th sign counted from Jupiter.",
+    "c": {
+     "t": "relH",
+     "a": 4,
+     "b": 1,
+     "k": [
+      6,
+      8,
+      12
+     ]
+    },
+    "views": [
+     {
+      "s": "S47",
+      "q": "If the Moon is in the 6th, 8th or 12th sign from Jupiter, Sakata yoga is formed."
+     },
+     {
+      "s": "S48",
+      "q": "Shakat Yoga forms when the Moon is placed in the 6th, 8th, or 12th house from Jupiter's position."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "vaidyanatha",
+     "text": "Moon in the 6th or 8th from Jupiter only",
+     "c": {
+      "t": "relH",
+      "a": 4,
+      "b": 1,
+      "k": [
+       6,
+       8
+      ]
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "According to Indian sage Vaidyanatha Dikshita, the Sakata Yoga arises when the Moon is found in the 6th or the 8th House from Jupiter in a Natal Chart."
+      }
+     ]
+    },
+    {
+     "id": "jup-from-moon",
+     "text": "Jupiter in the 6th, 8th or 12th from the Moon",
+     "c": {
+      "t": "relH",
+      "a": 1,
+      "b": 4,
+      "k": [
+       6,
+       8,
+       12
+      ]
+     },
+     "views": [
+      {
+       "s": "S50",
+       "q": "Jupiter in 6th, 8th, or 12th from Moon."
+      }
+     ]
+    }
+   ],
+   "strength": [
+    {
+     "id": "both-weak",
+     "text": "Jupiter and the Moon both weak (debilitated or Moon waning)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "dig",
+          "p": 4,
+          "d": [
+           "debilitated"
+          ]
+         },
+         {
+          "t": "combustApp",
+          "p": 4
+         }
+        ]
+       },
+       {
+        "t": "or",
+        "any": [
+         {
+          "t": "dig",
+          "p": 1,
+          "d": [
+           "debilitated"
+          ]
+         },
+         {
+          "t": "tithi",
+          "lo": 16,
+          "hi": 30
+         }
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S47",
+       "q": "Stronger when both are weak and the Moon is dark or afflicted.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "moon-kendra",
+     "text": "Moon in a kendra from the Lagna",
+     "c": {
+      "t": "inH",
+      "p": 1,
+      "h": [
+       1,
+       4,
+       7,
+       10
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S47",
+       "q": "Cancelled when the Moon is in a kendra (1st, 4th, 7th, 10th) from the lagna — a rule given in the classical texts.",
+       "e": "cancel"
+      },
+      {
+       "s": "S48",
+       "q": "If the Moon is also placed in a kendra house (1st, 4th, 7th, or 10th) from the ascendant, the Shakat Yoga is cancelled.",
+       "e": "cancel"
+      },
+      {
+       "s": "S49",
+       "q": "The Sakata Yoga does not arise if the Moon is in a Kendra from the Ascendant even if he is in the 6th or the 8th from Jupiter.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "jup-kendra",
+     "text": "Jupiter in a kendra from the Lagna",
+     "c": {
+      "t": "inH",
+      "p": 4,
+      "h": [
+       1,
+       4,
+       7,
+       10
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S50",
+       "q": "Cancelled if Jupiter is in kendra from Lagna (even if in dusthana from Moon).",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "moon-dignity",
+     "text": "Moon exalted, in its own sign or in a sign of Jupiter",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": 1,
+        "d": [
+         "own",
+         "exalted",
+         "moola"
+        ]
+       },
+       {
+        "t": "inS",
+        "p": 1,
+        "signs": [
+         8,
+         11
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "The Moon is in exaltation or in his own House or posited in the Houses owned by Jupiter though placed in the 6th or the 8th House from Jupiter. This planetary position not only nullifies the adverse effects of Sakata Yoga, but also generates the favourable Mukuta Yoga",
+       "e": "cancel"
+      },
+      {
+       "s": "S47",
+       "q": "Weaker when Jupiter or the Moon is in its own or exaltation sign, or the Moon is bright and waxing.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "mars-aspect",
+     "text": "Mars aspects the Moon",
+     "c": {
+      "t": "asp",
+      "a": 2,
+      "b": 1
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "If the Moon posited in the 6th or the 8th from Jupiter is aspected by Mars the Sakata Yoga gets cancelled.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "moon-rahu",
+     "text": "Moon with Rahu",
+     "c": {
+      "t": "same",
+      "a": 1,
+      "b": 7
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "If the Moon is conjunct with Rahu or is aspected by Jupiter when he is placed in the 6th or the 8th House from Jupiter Sakata Yoga gets nullified.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "full-moon",
+     "text": "Full Moon",
+     "c": {
+      "t": "tithi",
+      "lo": 15,
+      "hi": 15
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "The Full Moon in the 6th or the 8th House from Jupiter does not give rise to Sakata Yoga.",
+       "e": "cancel"
+      }
+     ]
+    },
+    {
+     "id": "jup-stronger",
+     "text": "Jupiter stronger than the Moon in Shadbala",
+     "c": {
+      "t": "shadbalaGt",
+      "a": 4,
+      "b": 1
+     },
+     "views": [
+      {
+       "s": "S49",
+       "q": "Jupiter acquiring greater strength in Shadbala than the Moon would result in the cancellation of the Sakata yoga.",
+       "e": "cancel"
+      }
+     ],
+     "interp": "Uses the app's own Shadbala ratio."
+    },
+    {
+     "id": "benefic-moon",
+     "text": "Mercury, Jupiter or Venus joins or aspects the Moon",
+     "c": {
+      "t": "ca",
+      "a": [
+       3,
+       4,
+       5
+      ],
+      "b": 1
+     },
+     "views": [
+      {
+       "s": "S48",
+       "q": "If Jupiter, Venus, or Mercury aspects or conjoins the Moon, the yoga's negative effects are reduced.",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     1,
+     4
+    ],
+    "views": [
+     {
+      "s": "S47",
+      "q": "Felt mainly in Moon or Jupiter periods."
+     },
+     {
+      "s": "S48",
+      "q": "its effects are most prominently felt during Jupiter Mahadasha and Antardasha, and during Moon Mahadasha and Antardasha."
+     }
+    ],
+    "notes": [
+     {
+      "text": "One source says the effects last all life, not only in dashas",
+      "c": null,
+      "views": [
+       {
+        "s": "S49",
+        "q": "the malefic effects the yoga generates persist throughout the life.",
+        "e": "note"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-BUDHADITYA",
+   "name": "Budha-Aditya (Nipuna) Yoga",
+   "kind": "yoga",
+   "tone": "good",
+   "aliases": [
+    "Budhaditya",
+    "Budha-Aditya",
+    "Budha Aditya",
+    "Nipuna"
+   ],
+   "area": "Intelligence, speech, skill",
+   "formation": {
+    "text": "Sun and Mercury in the same sign.",
+    "c": {
+     "t": "same",
+     "a": 0,
+     "b": 3
+    },
+    "views": [
+     {
+      "s": "S51",
+      "q": "Budha Aditya (Nipuna) yoga is the Sun and Mercury in the same sign."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "nipuna-strict",
+     "text": "Nipuna proper: Mercury not combust (more than 14° from the Sun, 12° if retrograde)",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "same",
+        "a": 0,
+        "b": 3
+       },
+       {
+        "t": "notCombustSS",
+        "p": 3
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S52",
+       "q": "Nipuna Yoga specifically requires that the Sun-Mercury combination avoid combustion"
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "orb",
+    "a": 3,
+    "b": 0,
+    "bands": [
+     {
+      "s": "S52",
+      "q": "Mercury within 5 degrees of the Sun is severely combust; Mercury 5-10 degrees is moderately combust; Mercury 10-14 degrees is mildly combust with partial function preserved; Mercury more than 14 degrees is not combust by most readings.",
+      "cuts": [
+       [
+        5,
+        "severely combust (<5°)"
+       ],
+       [
+        10,
+        "moderately combust (5–10°)"
+       ],
+       [
+        14,
+        "mildly combust (10–14°)"
+       ],
+       [
+        999,
+        "not combust (>14°)"
+       ]
+      ]
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "merc-dignified",
+     "text": "Mercury in Gemini or Virgo",
+     "c": {
+      "t": "dig",
+      "p": 3,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S51",
+       "q": "Mercury strong in Gemini or Virgo (own signs; Virgo is also its exaltation), the Sun strong in Leo or Aries.",
+       "e": "support"
+      }
+     ]
+    },
+    {
+     "id": "sun-dignified",
+     "text": "Sun in Leo or Aries",
+     "c": {
+      "t": "dig",
+      "p": 0,
+      "d": [
+       "exalted",
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S51",
+       "q": "the Sun strong in Leo or Aries.",
+       "e": "support"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "merc-deb",
+     "text": "Mercury debilitated (Pisces) or Sun debilitated (Libra)",
+     "c": {
+      "t": "or",
+      "any": [
+       {
+        "t": "dig",
+        "p": 3,
+        "d": [
+         "debilitated"
+        ]
+       },
+       {
+        "t": "dig",
+        "p": 0,
+        "d": [
+         "debilitated"
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S51",
+       "q": "In Pisces Mercury is debilitated, and in Libra the Sun is debilitated; check for cancellation",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "merc-close",
+     "text": "Mercury within 14° of the Sun (12° if retrograde)",
+     "c": {
+      "t": "notCombustSS",
+      "p": 3,
+      "neg": true
+     },
+     "views": [
+      {
+       "s": "S51",
+       "q": "So a Budha Aditya yoga with Mercury 3 degrees from the Sun is weaker than one with Mercury 18 degrees away.",
+       "e": "reduce"
+      },
+      {
+       "s": "S52",
+       "q": "Retrograde Mercury is traditionally considered exempt from combustion even when within these ranges",
+       "e": "note"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     0,
+     3
+    ],
+    "views": [
+     {
+      "s": "S51",
+      "q": "judge it by Mercury's distance from the Sun (combustion), the dignity of both planets, the house it falls in and the running dasa."
+     },
+     {
+      "s": "S28",
+      "q": "Yogas deliver results primarily during the mahadasha or antardasha of the planets that form them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-GANDANTA",
+   "name": "Gandanta (water-fire junction)",
+   "kind": "condition",
+   "tone": "bad",
+   "aliases": [
+    "Gandanta"
+   ],
+   "area": "The planet (or Lagna) at the junction",
+   "each": {
+    "planets": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     "asc"
+    ]
+   },
+   "formation": {
+    "text": "Within 3°20′ either side of the Cancer-Leo, Scorpio-Sagittarius or Pisces-Aries boundary.",
+    "c": {
+     "t": "gandanta",
+     "p": "X",
+     "w": 3.3333333333333335
+    },
+    "views": [
+     {
+      "s": "S41",
+      "q": "A planet is counted as gandanta when it sits within one nakshatra pada, 3 degrees 20 minutes, either side of a junction, the most widely used window"
+     },
+     {
+      "s": "S39",
+      "q": "This guide uses a broad pada-based screen covering the last 3°20' of Cancer, Scorpio, and Pisces and the first 3°20' of Leo, Sagittarius, and Aries."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "48-arcmin",
+     "text": "Narrow: within 48′ of longitude of the junction",
+     "c": {
+      "t": "gandanta",
+      "p": "X",
+      "w": 0.8
+     },
+     "views": [
+      {
+       "s": "S42",
+       "q": "Others say true Nakshatra Gandanta is only 48 minutes of celestial longitude on either side of the water/fire juncture."
+      }
+     ]
+    },
+    {
+     "id": "bphs-ghati",
+     "text": "BPHS core (Moon): within 2 ghatis (48 minutes of time) of the junction",
+     "c": {
+      "t": "gandantaTime",
+      "p": "X",
+      "minutes": 48
+     },
+     "views": [
+      {
+       "s": "S39",
+       "q": "Brihat Parashara Hora Shastra defines a narrower classical core by time: the last two ghatis of Ashlesha, Jyeshtha, and Revati and the first two ghatis of Magha, Mula, and Ashwini."
+      }
+     ],
+     "interp": "Converted with the planet's own daily speed (the Moon's for a Moon gandanta)."
+    }
+   ],
+   "grader": {
+    "type": "gandanta",
+    "views": [
+     {
+      "s": "S41",
+      "q": "The effect is usually read as strongest in the degree on either side of the exact point"
+     }
+    ]
+   },
+   "strength": [
+    {
+     "id": "moon-lagna",
+     "text": "It is the Moon or the Lagna",
+     "c": {
+      "t": "isX",
+      "in": [
+       1,
+       "asc"
+      ]
+     },
+     "views": [
+      {
+       "s": "S39",
+       "q": "In the classical Nakshatra sense, a \"Gandanta birth\" occurs when the natal Moon falls in the narrow time span around one of the three named Nakshatra junctions.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [],
+   "not_encoded": [
+    {
+     "text": "Mitigation by Jupiter's aspect / benefic nakshatra (S40)",
+     "reason": "Only source is S40, rejected as internally inconsistent."
+    }
+   ],
+   "timing": {
+    "dasha": [
+     "X"
+    ],
+    "special": "gandantaMoonDasha",
+    "views": [
+     {
+      "s": "S41",
+      "q": "Because the water side of every knot is a Mercury nakshatra and the fire side a Ketu nakshatra, a gandanta Moon begins life at the handover from Mercury’s Mahadasha to Ketu’s."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-COMBUST",
+   "name": "Combustion (Asta) by the Surya Siddhanta distances",
+   "kind": "condition",
+   "tone": "bad",
+   "aliases": [
+    "Combust",
+    "Asta"
+   ],
+   "area": "The combust planet's significations",
+   "each": {
+    "planets": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "formation": {
+    "text": "Within Moon 12°, Mars 17°, Mercury 14° (12° retrograde), Jupiter 11°, Venus 10° (8° retrograde), Saturn 15° of the Sun.",
+    "c": {
+     "t": "combustSS",
+     "p": "X",
+     "table": "ss"
+    },
+    "views": [
+     {
+      "s": "S43",
+      "q": "The distances, from Surya Siddhanta, are 12° for the Moon, 14° for Mercury (12° when moving backward), 10° for Venus (8° when moving backward), 17° for Mars, 11° for Jupiter and 15° for Saturn."
+     }
+    ]
+   },
+   "variants": [
+    {
+     "id": "santhanam",
+     "text": "Santhanam's note to BPHS 7.28-29 (Saturn 16°, retrograde Mars 8°)",
+     "c": {
+      "t": "combustSS",
+      "p": "X",
+      "table": "santhanam"
+     },
+     "views": [
+      {
+       "s": "S43",
+       "q": "R. Santhanam's note to BPHS 7.28-29 prints a similar table (with Saturn at 16° and a retrograde Mars at 8°) without naming a source."
+      }
+     ]
+    }
+   ],
+   "grader": {
+    "type": "combust",
+    "views": [
+     {
+      "s": "S45",
+      "q": "Combustion within 3 degrees is very tight and the planet's individual expression is substantially suppressed. From 3 to 8 degrees, the effect is moderate. From 8 degrees to the outer orb limit, it is mild."
+     }
+    ]
+   },
+   "strength": [],
+   "cancel": [
+    {
+     "id": "own",
+     "text": "Planet in its own sign",
+     "c": {
+      "t": "dig",
+      "p": "X",
+      "d": [
+       "own",
+       "moola"
+      ]
+     },
+     "views": [
+      {
+       "s": "S46",
+       "q": "Planet in own sign while combust: Significantly less damage (inherent strength)",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "exalted",
+     "text": "Planet exalted",
+     "c": {
+      "t": "dig",
+      "p": "X",
+      "d": [
+       "exalted"
+      ]
+     },
+     "views": [
+      {
+       "s": "S46",
+       "q": "Planet in exaltation while combust: Mild effects - the planet retains dignity",
+       "e": "reduce"
+      },
+      {
+       "s": "S45",
+       "q": "The exaltation strength offsets much of the combustion effect.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "retro",
+     "text": "Planet retrograde",
+     "c": {
+      "t": "retro",
+      "p": "X"
+     },
+     "views": [
+      {
+       "s": "S46",
+       "q": "Retrograde planet within combustion range: Some astrologers consider it partially shielded",
+       "e": "reduce"
+      }
+     ]
+    }
+   ],
+   "timing": {
+    "dasha": [
+     "X"
+    ],
+    "views": [
+     {
+      "s": "S55",
+      "q": "The Dasha of a combust planet gives multiple negative results."
+     }
+    ]
+   },
+   "app_overlap": "Compared with the app's own combustion flag (planet.combust); a disagreement is shown, not resolved."
+  },
+  {
+   "id": "WR-YUDDHA",
+   "name": "Graha Yuddha (planetary war)",
+   "kind": "condition",
+   "tone": "mixed",
+   "aliases": [
+    "Graha Yuddha",
+    "Planetary war"
+   ],
+   "area": "The defeated planet's houses and significations",
+   "each": {
+    "pairs": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "formation": {
+    "text": "Two of Mars, Mercury, Jupiter, Venus, Saturn within 1° of each other (zodiacal longitude used here - approximate).",
+    "c": {
+     "t": "yuddhaX"
+    },
+    "views": [
+     {
+      "s": "S60",
+      "q": "Planetary war, or Yudda, happens when two of the starry Grahas (Mars, Mercucy, Jupiter, Venus and Saturn) are within one degree of apparent longitude with each other (not zodiacal longitude as is commonly thought)."
+     }
+    ]
+   },
+   "variants": [],
+   "grader": {
+    "type": "yuddha",
+    "views": [
+     {
+      "s": "S60",
+      "q": "“At Mars, etc. Venus is the victor whether moving in the north or south and the others are victorious when moving in the north at mutual conjunction.”"
+     },
+     {
+      "s": "S59",
+      "q": "A third rule places the decision on longitude itself, holding that the planet positioned earlier in the sign, at the lower degree, is the winner."
+     },
+     {
+      "s": "S68",
+      "q": "Mars is a special exception, being generally the loser in Graha Yuddha, even when it is situated further north"
+     }
+    ]
+   },
+   "strength": [],
+   "cancel": [],
+   "timing": {
+    "dasha": [
+     "X",
+     "Y"
+    ],
+    "views": [
+     {
+      "s": "S59",
+      "q": "If the losing planet runs a mahadasha or antardasha, the period tends to disappoint relative to what the chart otherwise promises for that planet's significations, house lordships included"
+     }
+    ]
+   },
+   "app_overlap": "The app computes Yuddha Bala inside Shadbala; this section only flags the pair and the competing victory rules."
+  },
+  {
+   "id": "WR-SADESATI",
+   "name": "Sade Sati and Dhaiya (Saturn's transit from the Moon)",
+   "kind": "transit",
+   "tone": "bad",
+   "aliases": [
+    "Sade Sati",
+    "Sadhe Sati",
+    "Dhaiya",
+    "Ashtama Shani",
+    "Kantaka Shani"
+   ],
+   "area": "Whole life (mind, health, career pressure)",
+   "formation": {
+    "text": "Transiting Saturn in the 12th, 1st or 2nd from the natal Moon (Sade Sati); in the 4th or 8th (Dhaiya).",
+    "c": {
+     "t": "always"
+    },
+    "views": [
+     {
+      "s": "S37",
+      "q": "These 3 houses are : the 12th, the 1st and the 2nd from the natal Moon."
+     },
+     {
+      "s": "S38",
+      "q": "ढैया (Dhaiya), often called कण्टक शनि (Kantaka Shani), is a separate two-and-a-half-year pressure that occurs when Saturn transits the 4th or 8th house from your Moon."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [
+    {
+     "id": "moon-dusthana",
+     "text": "Natal Moon in the 6th, 8th or 12th",
+     "c": {
+      "t": "inH",
+      "p": 1,
+      "h": [
+       6,
+       8,
+       12
+      ],
+      "from": "lagna"
+     },
+     "views": [
+      {
+       "s": "S35",
+       "q": "If moon is in Dusthan (6, 8 & 12), Sade Sati effect will be worse.",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "fiery-lagna",
+     "text": "Ascendant in a fiery sign (Aries, Leo, Sagittarius)",
+     "c": {
+      "t": "lagnaIn",
+      "signs": [
+       0,
+       4,
+       8
+      ]
+     },
+     "views": [
+      {
+       "s": "S35",
+       "q": "Simultaneously, Tattwa of Ascendant also be seen. If it belongs to Fiery signs -Aries, Leo or Sagittarius, the Sadhe-sati will be adverse.",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "hard-moon",
+     "text": "Moon in Leo, Cancer, Scorpio or Aries",
+     "c": {
+      "t": "inS",
+      "p": 1,
+      "signs": [
+       4,
+       3,
+       7,
+       0
+      ]
+     },
+     "views": [
+      {
+       "s": "S35",
+       "q": "2 ½ Saturn period and astama sani gives more malefic effects to leo, cancer and scorpio and aries moon signs.",
+       "e": "intensify"
+      }
+     ]
+    },
+    {
+     "id": "cancer-leo-lagna",
+     "text": "Cancer or Leo ascendant",
+     "c": {
+      "t": "lagnaIn",
+      "signs": [
+       3,
+       4
+      ]
+     },
+     "views": [
+      {
+       "s": "S34",
+       "q": "Cancer and Leo ascendants experience the most challenging Sade Sati because Saturn rules their most difficult houses.",
+       "e": "intensify"
+      }
+     ]
+    }
+   ],
+   "cancel": [
+    {
+     "id": "yk-lagna",
+     "text": "Taurus or Libra ascendant (Saturn yogakaraka)",
+     "c": {
+      "t": "lagnaIn",
+      "signs": [
+       1,
+       6
+      ]
+     },
+     "views": [
+      {
+       "s": "S37",
+       "q": "For Taurus and Libra ascendants for whom Saturn is a yogakaraka, Sadhe-sati is generally not adverse.",
+       "e": "reduce"
+      },
+      {
+       "s": "S34",
+       "q": "Taurus and Libra ascendants experience the most productive Sade Sati because Saturn is their Yogakaraka.",
+       "e": "reduce"
+      },
+      {
+       "s": "S35",
+       "q": "Further, if Saturn is yogakaraka in the chart, its sade sati or dhaiya will not be so bad even result will be nice, if things are ideally favourable.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "moon-sign",
+     "text": "Moon sign Taurus, Libra, Capricorn or Aquarius",
+     "c": {
+      "t": "inS",
+      "p": 1,
+      "signs": [
+       1,
+       6,
+       9,
+       10
+      ]
+     },
+     "views": [
+      {
+       "s": "S35",
+       "q": "Transit of Saturn such as 7 ½ Saturn period or astama-sani doesn’t harm people born in Libra and Taurus moon signs because Saturn is the yogakaraka for Libra and Taurus. Transit of Saturn doesn’t harm Capricorn and Aquarius moon signs because Saturn rules Capricorn and Aquarius.",
+       "e": "cancel"
+      },
+      {
+       "s": "S36",
+       "q": "Not challenging or productive Sade Sati shows with Taurus, Libra, Capricorn, and Aquarius Moons.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "moon-nak",
+     "text": "Moon in Pushya, Anuradha or Uttara Bhadrapada (Saturn's nakshatras)",
+     "c": {
+      "t": "nak",
+      "p": 1,
+      "naks": [
+       7,
+       16,
+       25
+      ]
+     },
+     "views": [
+      {
+       "s": "S37",
+       "q": "If the moon belongs to Capricorn or Aquarius rashis and Pushya, Anuradha or U.Bhardrapada nakshatras, then Sadhe-sati is not too stressful.",
+       "e": "reduce"
+      }
+     ]
+    },
+    {
+     "id": "hard-moon-star",
+     "text": "Leo, Cancer, Scorpio or Aries Moon born in a nakshatra of Venus or Saturn",
+     "c": {
+      "t": "and",
+      "all": [
+       {
+        "t": "inS",
+        "p": 1,
+        "signs": [
+         4,
+         3,
+         7,
+         0
+        ]
+       },
+       {
+        "t": "nak",
+        "p": 1,
+        "naks": [
+         1,
+         10,
+         19,
+         7,
+         16,
+         25
+        ]
+       }
+      ]
+     },
+     "views": [
+      {
+       "s": "S35",
+       "q": "2 ½ Saturn period and astama sani gives more malefic effects to leo, cancer and scorpio and aries moon signs. But if they are born in any of the stars of venus or Saturn, it doesn’t harm much.",
+       "e": "reduce"
+      }
+     ],
+     "interp": "Venus's nakshatras: Bharani, Purva Phalguni, Purva Ashadha; Saturn's: Pushya, Anuradha, Uttara Bhadrapada."
+    }
+   ],
+   "timing": {
+    "transit": "sadesati",
+    "views": [
+     {
+      "s": "S35",
+      "q": "If one house has 28 below points then when Saturn will transit that house, the period of 2 ½ years will give undesirable experience. The sign having four or more bindus in Saturn's Bhinnashtakavarga will provide good result during Sade sati."
+     },
+     {
+      "s": "S37",
+      "q": "If the dasha is good, Sadhe-sati can’t be too bad. If the dasha and Sadhe-sati both are bad then only the full force of evil Sadhe-sati is felt."
+     },
+     {
+      "s": "S34",
+      "q": "Many experienced astrologers consider Ashtama Shani (Saturn in the 8th from Moon) more acutely painful than Sade Sati’s peak phase"
+     }
+    ]
+   },
+   "not_encoded": [
+    {
+     "text": "Saturn transiting Venus's or its own nakshatras during Sade Sati harms less (S35)",
+     "reason": "Needs per-nakshatra sub-windows of the transit; not built in this version."
+    }
+   ],
+   "app_overlap": "The app shows the current Sade Sati phase; this section lists every window with the Ashtakavarga grading the sources give."
+  },
+  {
+   "id": "WR-DOUBLETRANSIT",
+   "name": "Double transit for marriage (Jupiter + Saturn on the 7th)",
+   "kind": "transit",
+   "tone": "good",
+   "aliases": [
+    "Double transit"
+   ],
+   "area": "Marriage and partnership",
+   "formation": {
+    "text": "Transiting Jupiter (occupying or aspecting with 5/7/9) and Saturn (3/7/10) both on the 7th house or its lord, at the same time.",
+    "c": {
+     "t": "always"
+    },
+    "views": [
+     {
+      "s": "S61",
+      "q": "an event of a house tends to happen when Jupiter and Saturn, by transit, both influence that house or its lord at the same time, by occupying it or aspecting it. For marriage, the house is the 7th, and many astrologers also check the 7th from the Moon."
+     },
+     {
+      "s": "S61",
+      "q": "This rule was popularised in modern times by the astrologer K. N. Rao; it is not stated in this form in BPHS."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [],
+   "cancel": [],
+   "timing": {
+    "transit": "doubleTransit7",
+    "views": [
+     {
+      "s": "S61",
+      "q": "It is a filter, not a cause: it narrows a dasha window that is already open, and it does nothing on its own."
+     },
+     {
+      "s": "S61",
+      "q": "the 7th lord, and planets placed in or aspecting the 7th house; Venus, and Jupiter"
+     },
+     {
+      "s": "S62",
+      "q": "Transit Saturn should aspect Lagna Lord and / or 7th House - Transit Jupiter should aspect 7th Lord and / or Lagna - Saturn and Jupiter can reverse their role."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-ANTAR",
+   "name": "Antardasha lord counted from the Mahadasha lord (6/8/12, 2/7, 4/10)",
+   "kind": "dasha",
+   "tone": "mixed",
+   "aliases": [],
+   "area": "Quality of each sub-period",
+   "formation": {
+    "text": "For every coming antardasha: the house of the antardasha lord counted from the mahadasha lord.",
+    "c": {
+     "t": "always"
+    },
+    "views": [
+     {
+      "s": "S53",
+      "q": "If the Antardasha lord is placed in the 6th, 8th, or 12th house from the Mahadasha lord, expect challenges, hidden enemies, or health issues during that specific window."
+     },
+     {
+      "s": "S56",
+      "q": "When the dasa and the antar-dasa lords are placed in the 6th/ 8th or 12th from each other, these shows enmity, physical troubles, troubles from unknown sources etc."
+     },
+     {
+      "s": "S54",
+      "q": "Antardasha lord in 6th/8th/12th from mahadasha lord causes \"bhiti\", fear, stress, anxiety."
+     },
+     {
+      "s": "S55",
+      "q": "The Antardasha lord in the 6th, 8th, or 12th house from the Mahadasha lord gives negative results."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [],
+   "cancel": [],
+   "timing": {
+    "special": "antarRel",
+    "views": [
+     {
+      "s": "S56",
+      "q": "If the antar lord is a friend to the dasa lord or the Lagna lord and well placed in the sign, then the trouble would be lessened."
+     },
+     {
+      "s": "S54",
+      "q": "Antardasha lord in 2nd/7th from mahadasha lord is a maraka antardasha."
+     },
+     {
+      "s": "S54",
+      "q": "The best antardashas are those in which the antardasha lord is 4th and 10th from mahadasha lord."
+     },
+     {
+      "s": "S53",
+      "q": "If the Antardasha lord is in the 12th house from the Mahadasha lord (the 2-12 relationship), it signifies loss or expenditure related to that period."
+     }
+    ]
+   }
+  },
+  {
+   "id": "WR-DUSDASHA",
+   "name": "Mahadasha of the 6th, 8th or 12th lord",
+   "kind": "dasha",
+   "tone": "bad",
+   "aliases": [],
+   "area": "Health, debts, losses during that period",
+   "formation": {
+    "text": "Mahadashas of the lords of the 6th, 8th and 12th houses from the Lagna.",
+    "c": {
+     "t": "always"
+    },
+    "views": [
+     {
+      "s": "S56",
+      "q": "The dasa of sixth, eighth or twelfth is troublesome. The trouble is lesser if the lord is well placed in exaltation, mulatrikona, own sign or friend’s sign and would be more if badly placed in its debilitation sign or enemy’s sign."
+     },
+     {
+      "s": "S55",
+      "q": "Lords of the 6th, 8th, and 12th houses give unfavorable results during their periods."
+     }
+    ]
+   },
+   "variants": [],
+   "strength": [],
+   "cancel": [],
+   "timing": {
+    "special": "dusDasha",
+    "views": [
+     {
+      "s": "S53",
+      "q": "If you are running the dasha of the 6th, 8th, or 12th lord, and that planet is also placed in one of those \"dusthana\" houses (6, 8, or 12), the \"evil\" cancels out."
+     }
+    ]
+   }
+  }
+ ],
+ "stats": {
+  "rules": 22,
+  "items": 144,
+  "views": 315,
+  "sources": 68,
+  "sources_cited": 67,
+  "source_kinds": {
+   "web": 60,
+   "document": 4,
+   "social": 3,
+   "wiki": 1
+  }
+ }
+}

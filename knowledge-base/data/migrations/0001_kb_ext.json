@@ -1,0 +1,367 @@
+{
+ "id": "0001_kb_ext",
+ "applied": "2026-12-06T14:28:53Z",
+ "base_file": "MyFuture1.htm (user upload)",
+ "base_sha1": "f3a9fd4c77c376c60ec7419a832cc203c76e8ff3",
+ "result_sha1": "f5fc85b04eb0dfa4ec72af98aded3bac6f23a7ee",
+ "base_bytes": 3810269,
+ "result_bytes": 7512351,
+ "ext_payload_b64_bytes": 2352184,
+ "ext_version": "kb-ext-1",
+ "ext_rules": 6666,
+ "base_rules": 2419,
+ "library_file_bytes": 11504040,
+ "modules": {
+  "kb_ext_module.js": "ceb64c432612",
+  "yoga_timeline_module.js": "e7e7efeb837b",
+  "yoga_encyclopedia_module.js": "ddee4a44f268",
+  "planet_delivery_module.js": "a92511a1de4f",
+  "web_rules_module.js": "c30c9b0cd4ec",
+  "web_bulk_module.js": "440d6913e6a7",
+  "rank_module.js": "406609dfecdb",
+  "perf_module.js": "19ef7688e225"
+ },
+ "compressed_data_blocks": true,
+ "ranking_reference": {
+  "charts": 100000,
+  "failed": 0,
+  "payload_bytes": 306582,
+  "check_first_3000": {
+   "sample_charts_0_2999": 3000,
+   "refq_values": 3000,
+   "identical": false,
+   "differences": 2809,
+   "refq_median": 57.8,
+   "new_median_same_charts": 57.6,
+   "refq_mean": 57.843,
+   "new_mean_same_charts": 57.758,
+   "max_abs_difference_sorted": 1.5,
+   "note": "REFQ was frozen from an earlier version of the scoring code; the current code's GD_buildReference() reproduces the new sample"
+  }
+ },
+ "web_bulk_payload_bytes": 4104169,
+ "web_bulk_payload_sha1": "1a7ee3d6863c",
+ "web_bulk": {
+  "rules_total": 4067,
+  "distinct_natal_conditions": 2714,
+  "by_source": {
+   "SV9": 1262,
+   "VA": 964,
+   "VJ": 1328,
+   "PJ": 376,
+   "NV": 92,
+   "AS": 36,
+   "ND": 9
+  },
+  "by_kind": {
+   "n": 3210,
+   "d": 566,
+   "t": 36,
+   "g": 192,
+   "b": 63
+  },
+  "merged_copies_total": 1303,
+  "not_encoded_total": 669
+ },
+ "planet_delivery_payload_bytes": 52239,
+ "web_rules_payload_bytes": 99522,
+ "web_rules": {
+  "rules": 22,
+  "items": 144,
+  "views": 315,
+  "sources": 68,
+  "sources_cited": 67,
+  "source_kinds": {
+   "web": 60,
+   "document": 4,
+   "social": 3,
+   "wiki": 1
+  }
+ },
+ "yoga_encyclopedia_rules": 458,
+ "yoga_encyclopedia_payload_bytes": 476875,
+ "includes": [
+  "0001 knowledge-base extension (GDKBX)",
+  "0002 yoga timeline, chart evidence, prediction journal (GDYT)",
+  "0003 encyclopedia yoga engine (GDYE); Yoga Library page removed from navigation",
+  "0004 encyclopedia yogas on the summary, dashboard, text report and predictions chip bar; panel moved to the top of Yogas",
+  "0005 planet delivery (GDPD): Shayanadi + all BPHS ch. 45 avasthas, per-planet verse effects, protection / rescue / delay / denial rules, dasha timing",
+  "0006 web-sourced rules (GDWR): 22 cited practitioner rules from websites / social media / shared documents, applied to the chart with rule reference, strength, cancellations and delivery timeframes, in a separate Predictions section",
+  "0007 web rule library (GDWB): 4,000+ rules from open-source Jyotish rule databases (saravali9, VedAstro, VedicJyotish, PyJHora, NakshatraVerse, astro-skill, ndastro) evaluated on the chart with reference, strength, cancellations and delivery timeframe; separate Predictions section after the web-sourced rules",
+  "0008 chart rankings (GDRK): 100,000-chart reference sample; vitality percentile, purushartha and house rankings, a ranking line under every yoga card",
+  "0009 size and speed (GDZ): data blocks stored gzip+base64 and decoded on first use; web rule library, web rules and planet delivery drawn when the browser is idle; faster KB search (cached folds, memoised entity matches)"
+ ],
+ "patches": [
+  {
+   "patch": "insert extension payload + module after the KB loader",
+   "anchor_sha1": "1b540e589af9",
+   "anchor_preview": "  window.__kbReady = window.GD_loadKB();\n})();\n</script>"
+  },
+  {
+   "patch": "records with a repo source path + verse + translation count as cited",
+   "anchor_sha1": "8d17a7ae7052",
+   "anchor_preview": "r.cited = !!(r.verse && r.translation && r.sourceUrl);"
+  },
+  {
+   "patch": "multilingual ranking (falls back to the original scorer if the extension is absent)",
+   "anchor_sha1": "8f68e4411397",
+   "anchor_preview": "  if (terms.length) {\n    const scored = pool.map(r => {"
+  },
+  {
+   "patch": "labels for the new subjects",
+   "anchor_sha1": "4e65316b26c6",
+   "anchor_preview": "subjectLabel: (s) => (SUBJECT_LABELS[s] || s),"
+  },
+  {
+   "patch": "knowledge cards: full citation incl. page for extension records",
+   "anchor_sha1": "a6d567e01e8a",
+   "anchor_preview": "const src = r.cited ? `${r.sourceGrantha} ${r.chapter}.${r.verse}` : `${r.sourceGrantha}`;"
+  },
+  {
+   "patch": "knowledge cards: show the repo path instead of an empty link",
+   "anchor_sha1": "fdef694bf09f",
+   "anchor_preview": "<a href=\"${esc(r.sourceUrl)}\" target=\"_blank\" rel=\"noopener\">${esc(r.sourceUrl)}</a>` : (("
+  },
+  {
+   "patch": "search box hint mentions the supported scripts",
+   "anchor_sha1": "c824f54a584b",
+   "anchor_preview": "placeholder=\"${( 'word, phrase, verse number…' )}\""
+  },
+  {
+   "patch": "classical citations under each detected yoga",
+   "anchor_sha1": "3a1edf678289",
+   "anchor_preview": "<div class=\"hint\">Source: ${esc(y.src || 'Classical texts')}</div></div></details>`;"
+  },
+  {
+   "patch": "mount point for the library / nakshatra panel",
+   "anchor_sha1": "a64023aa97f9",
+   "anchor_preview": "<div id=\"kbsec\"></div></section>"
+  },
+  {
+   "patch": "render the panel together with the knowledge UI",
+   "anchor_sha1": "41167e30da1e",
+   "anchor_preview": "    stEl.textContent = `${st.total} ${w.r} · ${st.cited} ${w.c} · ${st.named} ${w.n} · ${s"
+  },
+  {
+   "patch": "yoga timeline above the detected yogas; encyclopedia panel = automatic detection (GDYE), old panel as fallback",
+   "anchor_sha1": "5d3c5b5066b3",
+   "anchor_preview": "$('yogas').innerHTML = core + encyclopediaYogaPanel(ch);"
+  },
+  {
+   "patch": "core-yoga note points to the new encyclopedia detection",
+   "anchor_sha1": "1a4472cf7cde",
+   "anchor_preview": "This is separate from the encyclopedia scan below, which checks supported formation patter"
+  },
+  {
+   "patch": "Yoga Library removed from the section navigation (user request; data and painter kept)",
+   "anchor_sha1": "fb7fcf21dcca",
+   "anchor_preview": "['s-calib', 'Calibration', null], ['s-yogas-lib', 'Yoga library', null], "
+  },
+  {
+   "patch": "Yoga Library removed from the page map (user request)",
+   "anchor_sha1": "24c660f3e972",
+   "anchor_preview": "        { id: 's-yogas-lib', label: 'Classical Yoga Reference Library', subs: [] },\n"
+  },
+  {
+   "patch": "Yoga Library section marked removed (hidden; markup kept so --revert is trivial)",
+   "anchor_sha1": "22c76b55ced2",
+   "anchor_preview": "<section data-tab=\"predictions\" id=\"s-yogas-lib\">"
+  },
+  {
+   "patch": "Yoga Library listed in the app's own hidden-section list (no chip, no route)",
+   "anchor_sha1": "597b90f1f88b",
+   "anchor_preview": "window.MF_HIDDEN_SECTIONS = [];"
+  },
+  {
+   "patch": "summary page: encyclopedia yogas under 'Notable combinations'",
+   "anchor_sha1": "1078419855d2",
+   "anchor_preview": "<div class=\"chips\">${ym || '<span class=\"hint\">None detected</span>'}</div></div>"
+  },
+  {
+   "patch": "dashboard: encyclopedia yoga count chip",
+   "anchor_sha1": "12ef5a34f6cc",
+   "anchor_preview": "${chip(( 'Yogas' ), String(yogasGood.length), yogasGood.slice(0,3).map(y=>y.name).join(', "
+  },
+  {
+   "patch": "text report: encyclopedia yogas section",
+   "anchor_sha1": "fa6cdeeb0293",
+   "anchor_preview": "hr('Yogas and doshas'); ch.yogas.forEach(y => L.push(`- ${y.name}: ${y.why}`));"
+  },
+  {
+   "patch": "stop repainting the hidden Yoga Library on every tick",
+   "anchor_sha1": "098ee580f835",
+   "anchor_preview": "      if (typeof yogasLibUI === 'function') yogasLibUI();\n      if (typeof renderTransitSt"
+  },
+  {
+   "patch": "mount point for chart evidence + journal in the Ask tab",
+   "anchor_sha1": "af12eae3669e",
+   "anchor_preview": "<div id=\"ask\"></div></section>"
+  },
+  {
+   "patch": "render chart evidence with the Ask tab",
+   "anchor_sha1": "d1970ee94ad8",
+   "anchor_preview": "  const clr = $('askClear'); if (clr) clr.addEventListener('click', () => { askTurns = [];"
+  },
+  {
+   "patch": "evidence follows the life area of the last question",
+   "anchor_sha1": "73a2e54acf22",
+   "anchor_preview": "const res = window.Jy.ask.ask(ch, q, ref);"
+  },
+  {
+   "patch": "planet delivery section in the Strength tab, after Deeptadi",
+   "anchor_sha1": "77e6fcd96bb1",
+   "anchor_preview": "<div id=\"deepta\"></div></section>"
+  },
+  {
+   "patch": "render planet delivery together with the Deeptadi avasthas",
+   "anchor_sha1": "854e96c11c95",
+   "anchor_preview": "function renderDeepta() {\n  const el = $('deepta'); if (!el || !ch) return;"
+  },
+  {
+   "patch": "page map / report builder: planet delivery section",
+   "anchor_sha1": "76a74a3f60ff",
+   "anchor_preview": "        { id: 's-deepta', label: 'Deeptadi Avasthas', subs: [] }\n"
+  },
+  {
+   "patch": "summary page: planet delivery signals under the encyclopedia yogas",
+   "anchor_sha1": "f26fa1e8d466",
+   "anchor_preview": "    ${window.GDYE ? window.GDYE.summaryHTML(ch, ref) : ''}"
+  },
+  {
+   "patch": "text report: planet delivery section",
+   "anchor_sha1": "38e1bc934d9d",
+   "anchor_preview": "window.GDYE.reportLines(ch, typeof ref !== 'undefined' ? ref : Date.now()).forEach(x => L."
+  },
+  {
+   "patch": "web-sourced rules section in the Predictions tab, after Yogas and doshas",
+   "anchor_sha1": "d47e99e581cb",
+   "anchor_preview": "<div id=\"yogas\"></div></section>"
+  },
+  {
+   "patch": "render web-sourced rules together with the yogas",
+   "anchor_sha1": "66e1a2e788a3",
+   "anchor_preview": "function renderYogas() {\n  const cats = {};"
+  },
+  {
+   "patch": "page map / report builder: web-sourced rules section",
+   "anchor_sha1": "2759142d5638",
+   "anchor_preview": "        { id: 's-yogas', label: 'Detected Yogas & Doshas', subs: [] },\n"
+  },
+  {
+   "patch": "predictions chip bar: web-sourced rules chip",
+   "anchor_sha1": "64c59e6d7e4c",
+   "anchor_preview": "['s-yogas', 'Encyclopedia yogas', null], "
+  },
+  {
+   "patch": "summary page: web-sourced rules after planet delivery",
+   "anchor_sha1": "40f19a6fa1ab",
+   "anchor_preview": "    ${window.GDPD ? window.GDPD.summaryHTML(ch, typeof ref !== 'undefined' ? ref : Date.no"
+  },
+  {
+   "patch": "text report: web-sourced rules section",
+   "anchor_sha1": "aa8a32850f93",
+   "anchor_preview": "window.GDPD.reportLines(ch, typeof ref !== 'undefined' ? ref : Date.now()).forEach(x => L."
+  },
+  {
+   "patch": "web rule library section after the web-sourced rules",
+   "anchor_sha1": "cd0260edda75",
+   "anchor_preview": "<div id=\"gdWebRules\"></div></section>"
+  },
+  {
+   "patch": "render the web rule library together with the yogas",
+   "anchor_sha1": "6bdd6efc4c86",
+   "anchor_preview": "  if (window.GDWR) { try { window.GDWR.render(ch, Date.now()); } catch (e) { if (window.GD"
+  },
+  {
+   "patch": "page map / report builder: web rule library section",
+   "anchor_sha1": "0f353faab64f",
+   "anchor_preview": "        { id: 's-webrules', label: 'Web-sourced Rules (reference, strength, cancellations,"
+  },
+  {
+   "patch": "predictions chip bar: web rule library chip",
+   "anchor_sha1": "303f60cb4928",
+   "anchor_preview": "['s-webrules', 'Web-sourced rules', null], "
+  },
+  {
+   "patch": "summary page: web rule library after the web-sourced rules",
+   "anchor_sha1": "1a50ce1dff4a",
+   "anchor_preview": "    ${window.GDWR ? window.GDWR.summaryHTML(ch, typeof ref !== 'undefined' ? ref : Date.no"
+  },
+  {
+   "patch": "text report: web rule library section",
+   "anchor_sha1": "f9cf7a3ce7c5",
+   "anchor_preview": "window.GDWR.reportLines(ch, typeof ref !== 'undefined' ? ref : Date.now()).forEach(x => L."
+  },
+  {
+   "patch": "vitality percentile reads the 100,000-chart distribution (REFQ kept for comparison)",
+   "anchor_sha1": "a5181a7a9303",
+   "anchor_preview": "function percentile(v) {\n  if (!REFQ.length) return 50;"
+  },
+  {
+   "patch": "vitality card: sample size in the headline",
+   "anchor_sha1": "f7675b7dfbe2",
+   "anchor_preview": "of 3,000 randomly generated charts (1900 to 2020, Indian latitudes) scored by this same co"
+  },
+  {
+   "patch": "vitality card: sample size in the explanation",
+   "anchor_sha1": "c0e98167a899",
+   "anchor_preview": "The percentile is against 3,000 charts scored by this same code"
+  },
+  {
+   "patch": "overview: purushartha ranking card under the vitality card",
+   "anchor_sha1": "7a9f7bb47513",
+   "anchor_preview": "It is not a ranking of people.\"}</p></div>`;"
+  },
+  {
+   "patch": "rankings section before Yogas and doshas",
+   "anchor_sha1": "b96bd68c4104",
+   "anchor_preview": "<section data-tab=\"predictions\" id=\"s-yogas\">"
+  },
+  {
+   "patch": "render the rankings together with the yogas",
+   "anchor_sha1": "5871777a066f",
+   "anchor_preview": "  if (window.GDWB) { try { window.GDWB.render(ch, Date.now()); } catch (e) { if (window.GD"
+  },
+  {
+   "patch": "yoga ranking summary at the top of Yogas and doshas",
+   "anchor_sha1": "0994cfb1c6a6",
+   "anchor_preview": "$('yogas').innerHTML = ((window.GDYE"
+  },
+  {
+   "patch": "ranking line under every core yoga with a strength %",
+   "anchor_sha1": "2be105b638d4",
+   "anchor_preview": "<div class=\"eff\">${esc(y.effect)}</div>${bar}${why}${timing}${meta}</div>`;"
+  },
+  {
+   "patch": "ranking line under every pattern yoga",
+   "anchor_sha1": "440009b5fb67",
+   "anchor_preview": "so no strength percentage or period is given.</div>${meta}</div>`;"
+  },
+  {
+   "patch": "ranking line in every Yoga Phala deep-reading card",
+   "anchor_sha1": "4c6e671fae36",
+   "anchor_preview": "<div class=\"in\" style=\"padding:10px;display:grid;gap:8px\">${r.sections.map(secHTML).join('"
+  },
+  {
+   "patch": "page map / report builder: rankings section",
+   "anchor_sha1": "2759142d5638",
+   "anchor_preview": "        { id: 's-yogas', label: 'Detected Yogas & Doshas', subs: [] },\n"
+  },
+  {
+   "patch": "predictions chip bar: rankings chip",
+   "anchor_sha1": "64c59e6d7e4c",
+   "anchor_preview": "['s-yogas', 'Encyclopedia yogas', null], "
+  },
+  {
+   "patch": "summary page: purushartha ranking",
+   "anchor_sha1": "abe524ca7630",
+   "anchor_preview": "    ${window.GDWB ? window.GDWB.summaryHTML(ch, typeof ref !== 'undefined' ? ref : Date.no"
+  },
+  {
+   "patch": "text report: rankings section",
+   "anchor_sha1": "6f7d0b063dc3",
+   "anchor_preview": "window.GDWB.reportLines(ch, typeof ref !== 'undefined' ? ref : Date.now()).forEach(x => L."
+  }
+ ],
+ "rollback": "python knowledge-base/pipeline/integrate_app.py --revert  (or use the untouched original upload)"
+}

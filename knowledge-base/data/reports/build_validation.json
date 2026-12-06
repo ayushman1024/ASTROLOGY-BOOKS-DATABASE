@@ -1,0 +1,147 @@
+{
+ "generated": "2026-12-03T19:12:14Z",
+ "rules_built": 6666,
+ "by_source": {
+  "Brihat Parashara Hora Shastra (BPHS 1.HTM edition)": 1595,
+  "Phaladeepika": 741,
+  "Saravali": 1399,
+  "Jataka Parijata (Vol. 1)": 39,
+  "Jataka Parijata (Vol. 2)": 45,
+  "Jataka Parijata (Vol. 3)": 65,
+  "Uttara Kalamrita": 184,
+  "Brihat Jataka": 386,
+  "Sarvartha Chintamani": 623,
+  "Prasna Marga (Part I)": 895,
+  "Sanketanidhi": 340,
+  "Stri Jataka (Female Horoscopy)": 174,
+  "Satya Jataka": 53,
+  "Three Hundred Important Combinations": 127
+ },
+ "by_subject": {
+  "general": 925,
+  "yoga": 836,
+  "planet-nature": 926,
+  "nakshatra": 63,
+  "house": 1171,
+  "strength": 89,
+  "upagraha": 62,
+  "house-lord": 240,
+  "varga": 281,
+  "longevity": 279,
+  "dasha": 716,
+  "aspect": 265,
+  "remedy": 130,
+  "wealth": 140,
+  "ashtakavarga": 91,
+  "arudha": 26,
+  "transit": 15,
+  "karakatva": 59,
+  "female": 191,
+  "muhurta": 3,
+  "avastha": 28,
+  "prashna": 62,
+  "spirituality": 41,
+  "sign-nature": 27
+ },
+ "yoga_formation_status": {
+  "yoga-named-no-condition": 162,
+  "formation-in-verse": 322,
+  "yoga-context": 225,
+  "no-definition-read": 22,
+  "formation-stated": 105
+ },
+ "excluded_passages": {
+  "BPHS-ALT": {
+   "not a numbered verse/entry": 14
+  },
+  "PHALADEEPIKA": {
+   "not a numbered verse/entry": 50,
+   "too short": 2
+  },
+  "SARAVALI": {
+   "not a numbered verse/entry": 23,
+   "too short": 8
+  },
+  "JATAKA-PARIJATA-1": {
+   "not a numbered verse/entry": 48,
+   "page awaiting OCR": 4
+  },
+  "JATAKA-PARIJATA-2": {
+   "not a numbered verse/entry": 4,
+   "page awaiting OCR": 5
+  },
+  "JATAKA-PARIJATA-3": {
+   "not a numbered verse/entry": 28,
+   "garbled text layer": 2,
+   "page awaiting OCR": 3
+  },
+  "UTTARA-KALAMRITA": {
+   "not a numbered verse/entry": 4,
+   "page awaiting OCR": 1,
+   "garbled text layer": 2
+  },
+  "BRIHAT-JATAKA": {
+   "not a numbered verse/entry": 10,
+   "garbled text layer": 1,
+   "no readable English left after removing garbled lines": 5
+  },
+  "SARVARTHA-CHINTAMANI": {
+   "not a numbered verse/entry": 182,
+   "garbled text layer": 64
+  },
+  "PRASNA-MARGA": {
+   "not a numbered verse/entry": 17,
+   "no readable English left after removing garbled lines": 2,
+   "too short": 7
+  },
+  "SANKETANIDHI": {
+   "not a numbered verse/entry": 1,
+   "too short": 4
+  },
+  "STRI-JATAKA": {
+   "not a numbered verse/entry": 34,
+   "too short": 76
+  },
+  "SATYA-JATAKA": {
+   "not a numbered verse/entry": 3,
+   "too short": 8
+  },
+  "RAMAN-300": {
+   "not a numbered verse/entry": 14,
+   "garbled text layer": 5,
+   "too short": 19
+  }
+ },
+ "verification": {
+  "source-text-extracted": 6666
+ },
+ "with_original_devanagari": 0,
+ "chapter_from_heading": 5193,
+ "with_planets": 3952,
+ "with_houses": 2774,
+ "yogas_with_parallel_sources": 76,
+ "chart_conditions": {
+  "ext_rules_with_clauses": 1254,
+  "ext_clauses": 1960,
+  "ext_clauses_with_unchecked_extra_conditions": 878,
+  "ext_condition_kinds": {
+   "ph": 1391,
+   "lh": 331,
+   "ps": 560
+  },
+  "base_rules_with_clauses": 192,
+  "base_clauses": 194,
+  "note": "ph = planet in house, lh = lord of house in house, ps = planet in sign; houses counted from the Lagna only. Aspects/dignity/strength are not parsed; x=1 marks clauses whose sentence states them."
+ },
+ "library": {
+  "docs": 184,
+  "passages": 17410
+ },
+ "checks": {
+  "no_ruleId_collision_with_existing": true,
+  "existing_rules_modified": 0,
+  "all_rules_have_source_path": true,
+  "all_rules_have_page": true,
+  "translations_nonempty": true
+ }
+}
